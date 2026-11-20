@@ -1,0 +1,2157 @@
+{
+  "mode": "excel-numbers",
+  "base": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\baseline_81_70\\submission.xlsx",
+  "base_sha256": "738b80e8e7f4d0bab7dc6b7a4893975ca304355d51782bbd296ee4cd83656c69",
+  "changed_questions": 356,
+  "unaltered_questions": 552,
+  "output": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\candidate_81_70_excel_numbers\\submission.xlsx",
+  "api_requests": 0,
+  "platform_score": 81.7,
+  "sha256": "8bfbcc10daf86471d7089d5bc04d2bcc9c788ffc99ee36128019b0f9d039599b",
+  "submission_check": {
+    "rows": 908,
+    "nonempty": 906,
+    "blank": 2,
+    "format_valid": true
+  },
+  "changes": [
+    {
+      "id": "3",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "4",
+      "before": "3",
+      "after": "3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "6",
+      "before": "18945194.71",
+      "after": "18945194.71",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "10",
+      "before": "13",
+      "after": "13",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "11",
+      "before": "18",
+      "after": "18",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "12",
+      "before": "13",
+      "after": "13",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "13",
+      "before": "200037797.59",
+      "after": "200037797.59",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "16",
+      "before": "942209081.95",
+      "after": "942209081.95",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "20",
+      "before": "223689870.83",
+      "after": "223689870.83",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "28",
+      "before": "-19920438.75",
+      "after": "-19920438.75",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "29",
+      "before": "-3713312.66",
+      "after": "-3713312.66",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "30",
+      "before": "-18037722.89",
+      "after": "-18037722.89",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "31",
+      "before": "-18099563.84",
+      "after": "-18099563.84",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "34",
+      "before": "32239502.3",
+      "after": "32239502.3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "37",
+      "before": "30650191.7",
+      "after": "30650191.7",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "39",
+      "before": "2704881.02",
+      "after": "2704881.02",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "40",
+      "before": "2704881.02",
+      "after": "2704881.02",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "41",
+      "before": "-27003325.59",
+      "after": "-27003325.59",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "45",
+      "before": "1987509.8",
+      "after": "1987509.8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "46",
+      "before": "7586126.44",
+      "after": "7586126.44",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "48",
+      "before": "57.94",
+      "after": "57.94",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "49",
+      "before": "2321245.42",
+      "after": "2321245.42",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "52",
+      "before": "79954740.25",
+      "after": "79954740.25",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "53",
+      "before": "386382973.78",
+      "after": "386382973.78",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "55",
+      "before": "120704863.24",
+      "after": "120704863.24",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "56",
+      "before": "5",
+      "after": "5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "62",
+      "before": "92197.53",
+      "after": "92197.53",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "64",
+      "before": "956363.02",
+      "after": "956363.02",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "65",
+      "before": "3",
+      "after": "3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "67",
+      "before": "140330.21",
+      "after": "140330.21",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "68",
+      "before": "28066.04",
+      "after": "28066.04",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "69",
+      "before": "2",
+      "after": "2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "70",
+      "before": "105000.00",
+      "after": "105000.00",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "74",
+      "before": "30",
+      "after": "30",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "78",
+      "before": "120",
+      "after": "120",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "79",
+      "before": "0.5",
+      "after": "0.5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "81",
+      "before": "4",
+      "after": "4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "84",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "91",
+      "before": "120",
+      "after": "120",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "92",
+      "before": "90",
+      "after": "90",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "97",
+      "before": "4",
+      "after": "4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "101",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "105",
+      "before": "3",
+      "after": "3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "111",
+      "before": "11",
+      "after": "11",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "121",
+      "before": "5",
+      "after": "5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "131",
+      "before": "2",
+      "after": "2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "134",
+      "before": "200",
+      "after": "200",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "135",
+      "before": "150",
+      "after": "150",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "136",
+      "before": "50",
+      "after": "50",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "137",
+      "before": "100",
+      "after": "100",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "141",
+      "before": "2",
+      "after": "2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "146",
+      "before": "12",
+      "after": "12",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "151",
+      "before": "2",
+      "after": "2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "161",
+      "before": "5",
+      "after": "5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "171",
+      "before": "3",
+      "after": "3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "174",
+      "before": "10200",
+      "after": "10200",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "175",
+      "before": "16000",
+      "after": "16000",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "176",
+      "before": "10000",
+      "after": "10000",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "177",
+      "before": "2",
+      "after": "2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "181",
+      "before": "3",
+      "after": "3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "185",
+      "before": "8.0",
+      "after": "8.0",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "187",
+      "before": "6.0",
+      "after": "6.0",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "191",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "194",
+      "before": "22429",
+      "after": "22429",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "195",
+      "before": "21572",
+      "after": "21572",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "196",
+      "before": "0",
+      "after": "0",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "197",
+      "before": "2169",
+      "after": "2169",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "201",
+      "before": "3",
+      "after": "3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "211",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "214",
+      "before": "12884",
+      "after": "12884",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "215",
+      "before": "13178",
+      "after": "13178",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "216",
+      "before": "7615",
+      "after": "7615",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "217",
+      "before": "5563",
+      "after": "5563",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "219",
+      "before": "36.6",
+      "after": "36.6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "221",
+      "before": "9",
+      "after": "9",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "224",
+      "before": "4992",
+      "after": "4992",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "225",
+      "before": "20827",
+      "after": "20827",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "226",
+      "before": "5045",
+      "after": "5045",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "227",
+      "before": "10189",
+      "after": "10189",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "231",
+      "before": "7",
+      "after": "7",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "234",
+      "before": "236",
+      "after": "236",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "235",
+      "before": "65",
+      "after": "65",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "237",
+      "before": "61",
+      "after": "61",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "247",
+      "before": "597",
+      "after": "597",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "251",
+      "before": "8",
+      "after": "8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "254",
+      "before": "11",
+      "after": "11",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "255",
+      "before": "30",
+      "after": "30",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "256",
+      "before": "12",
+      "after": "12",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "257",
+      "before": "8",
+      "after": "8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "261",
+      "before": "8",
+      "after": "8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "264",
+      "before": "94.6",
+      "after": "94.6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "265",
+      "before": "94.0",
+      "after": "94.0",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "266",
+      "before": "96.5",
+      "after": "96.5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "267",
+      "before": "85.2",
+      "after": "85.2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "271",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "279",
+      "before": "3",
+      "after": "3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "281",
+      "before": "3",
+      "after": "3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "284",
+      "before": "33",
+      "after": "33",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "285",
+      "before": "60",
+      "after": "60",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "286",
+      "before": "61",
+      "after": "61",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "287",
+      "before": "10",
+      "after": "10",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "291",
+      "before": "4",
+      "after": "4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "294",
+      "before": "8",
+      "after": "8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "301",
+      "before": "4",
+      "after": "4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "304",
+      "before": "9.3",
+      "after": "9.3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "305",
+      "before": "9.4",
+      "after": "9.4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "306",
+      "before": "10",
+      "after": "10",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "307",
+      "before": "10",
+      "after": "10",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "311",
+      "before": "5",
+      "after": "5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "315",
+      "before": "91",
+      "after": "91",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "316",
+      "before": "93",
+      "after": "93",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "319",
+      "before": "116.03",
+      "after": "116.03",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "321",
+      "before": "2",
+      "after": "2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "331",
+      "before": "8",
+      "after": "8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "341",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "344",
+      "before": "4",
+      "after": "4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "351",
+      "before": "10",
+      "after": "10",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "354",
+      "before": "121.75",
+      "after": "121.75",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "361",
+      "before": "7",
+      "after": "7",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "371",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "381",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "385",
+      "before": "0.048",
+      "after": "0.048",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "386",
+      "before": "0.0999",
+      "after": "0.0999",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "389",
+      "before": "132",
+      "after": "132",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "391",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "394",
+      "before": "938",
+      "after": "938",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "395",
+      "before": "962",
+      "after": "962",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "396",
+      "before": "343",
+      "after": "343",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "397",
+      "before": "363",
+      "after": "363",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "401",
+      "before": "8",
+      "after": "8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "411",
+      "before": "3",
+      "after": "3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "414",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "421",
+      "before": "7",
+      "after": "7",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "431",
+      "before": "4",
+      "after": "4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "434",
+      "before": "98.63",
+      "after": "98.63",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "435",
+      "before": "98.21",
+      "after": "98.21",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "436",
+      "before": "90.1",
+      "after": "90.1",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "437",
+      "before": "95.1",
+      "after": "95.1",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "441",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "451",
+      "before": "8",
+      "after": "8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "461",
+      "before": "3",
+      "after": "3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "464",
+      "before": "5288011738.39",
+      "after": "5288011738.39",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "465",
+      "before": "2629981089.49",
+      "after": "2629981089.49",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "466",
+      "before": "389409537.65",
+      "after": "389409537.65",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "467",
+      "before": "509510514.92",
+      "after": "509510514.92",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "471",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "481",
+      "before": "9",
+      "after": "9",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "491",
+      "before": "9",
+      "after": "9",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "501",
+      "before": "2",
+      "after": "2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "506",
+      "before": "25",
+      "after": "25",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "511",
+      "before": "4",
+      "after": "4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "521",
+      "before": "13",
+      "after": "13",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "531",
+      "before": "7",
+      "after": "7",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "534",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "541",
+      "before": "5",
+      "after": "5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "545",
+      "before": "30.1",
+      "after": "30.1",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "546",
+      "before": "4986.6",
+      "after": "4986.6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "547",
+      "before": "1.8",
+      "after": "1.8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "553",
+      "before": "73.5",
+      "after": "73.5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "555",
+      "before": "44.7",
+      "after": "44.7",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "556",
+      "before": "8.0",
+      "after": "8.0",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "558",
+      "before": "183.9",
+      "after": "183.9",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "561",
+      "before": "3206",
+      "after": "3206",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "562",
+      "before": "90.2",
+      "after": "90.2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "563",
+      "before": "75.1",
+      "after": "75.1",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "564",
+      "before": "1619",
+      "after": "1619",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "565",
+      "before": "40.7",
+      "after": "40.7",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "566",
+      "before": "4.2",
+      "after": "4.2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "567",
+      "before": "60.9",
+      "after": "60.9",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "568",
+      "before": "82.80",
+      "after": "82.80",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "571",
+      "before": "16.2",
+      "after": "16.2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "572",
+      "before": "10453",
+      "after": "10453",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "573",
+      "before": "289",
+      "after": "289",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "574",
+      "before": "28.5",
+      "after": "28.5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "575",
+      "before": "61.5",
+      "after": "61.5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "576",
+      "before": "377",
+      "after": "377",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "577",
+      "before": "218",
+      "after": "218",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "578",
+      "before": "368",
+      "after": "368",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "581",
+      "before": "73.29",
+      "after": "73.29",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "582",
+      "before": "98",
+      "after": "98",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "583",
+      "before": "68",
+      "after": "68",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "584",
+      "before": "40.0",
+      "after": "40.0",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "585",
+      "before": "3170",
+      "after": "3170",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "586",
+      "before": "188",
+      "after": "188",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "588",
+      "before": "642",
+      "after": "642",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "590",
+      "before": "836",
+      "after": "836",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "591",
+      "before": "26.67",
+      "after": "26.67",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "593",
+      "before": "76.79",
+      "after": "76.79",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "594",
+      "before": "52.17",
+      "after": "52.17",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "596",
+      "before": "515",
+      "after": "515",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "598",
+      "before": "591",
+      "after": "591",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "600",
+      "before": "8700",
+      "after": "8700",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "602",
+      "before": "100",
+      "after": "100",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "603",
+      "before": "0.64",
+      "after": "0.64",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "604",
+      "before": "1504",
+      "after": "1504",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "605",
+      "before": "17",
+      "after": "17",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "606",
+      "before": "2940",
+      "after": "2940",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "608",
+      "before": "8673",
+      "after": "8673",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "610",
+      "before": "21",
+      "after": "21",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "611",
+      "before": "78",
+      "after": "78",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "612",
+      "before": "100",
+      "after": "100",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "614",
+      "before": "69",
+      "after": "69",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "616",
+      "before": "-9",
+      "after": "-9",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "618",
+      "before": "59.5",
+      "after": "59.5",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "620",
+      "before": "21021",
+      "after": "21021",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "621",
+      "before": "2764",
+      "after": "2764",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "622",
+      "before": "0.63",
+      "after": "0.63",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "624",
+      "before": "8.4",
+      "after": "8.4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "626",
+      "before": "3580",
+      "after": "3580",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "627",
+      "before": "8163",
+      "after": "8163",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "636",
+      "before": "29.3",
+      "after": "29.3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "637",
+      "before": "1.1",
+      "after": "1.1",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "638",
+      "before": "8163",
+      "after": "8163",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "640",
+      "before": "39270",
+      "after": "39270",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "641",
+      "before": "21021",
+      "after": "21021",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "642",
+      "before": "4897",
+      "after": "4897",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "643",
+      "before": "2155",
+      "after": "2155",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "644",
+      "before": "22388",
+      "after": "22388",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "645",
+      "before": "16050",
+      "after": "16050",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "646",
+      "before": "16882",
+      "after": "16882",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "647",
+      "before": "3580",
+      "after": "3580",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "648",
+      "before": "13270",
+      "after": "13270",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "650",
+      "before": "81.6",
+      "after": "81.6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "651",
+      "before": "71.2",
+      "after": "71.2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "652",
+      "before": "92.3",
+      "after": "92.3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "653",
+      "before": "52.6",
+      "after": "52.6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "654",
+      "before": "49.9",
+      "after": "49.9",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "655",
+      "before": "73.1",
+      "after": "73.1",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "656",
+      "before": "1.4",
+      "after": "1.4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "658",
+      "before": "17.4",
+      "after": "17.4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "660",
+      "before": "61.1",
+      "after": "61.1",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "661",
+      "before": "66.7",
+      "after": "66.7",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "663",
+      "before": "75.9",
+      "after": "75.9",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "664",
+      "before": "61.0",
+      "after": "61.0",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "666",
+      "before": "6.3",
+      "after": "6.3",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "668",
+      "before": "0.1",
+      "after": "0.1",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "671",
+      "before": "5.55",
+      "after": "5.55",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "672",
+      "before": "46",
+      "after": "46",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "673",
+      "before": "194.8",
+      "after": "194.8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "675",
+      "before": "9.82",
+      "after": "9.82",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "676",
+      "before": "157.8",
+      "after": "157.8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "678",
+      "before": "5.35",
+      "after": "5.35",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "686",
+      "before": "0.30",
+      "after": "0.30",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "690",
+      "before": "2",
+      "after": "2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "697",
+      "before": "4",
+      "after": "4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "700",
+      "before": "13",
+      "after": "13",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "707",
+      "before": "4",
+      "after": "4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "716",
+      "before": "110.00",
+      "after": "110.00",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "717",
+      "before": "110.00",
+      "after": "110.00",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "718",
+      "before": "118.80",
+      "after": "118.80",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "720",
+      "before": "100000",
+      "after": "100000",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "725",
+      "before": "888889",
+      "after": "888889",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "726",
+      "before": "1000000",
+      "after": "1000000",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "727",
+      "before": "9000000",
+      "after": "9000000",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "728",
+      "before": "20000000",
+      "after": "20000000",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "730",
+      "before": "900",
+      "after": "900",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "731",
+      "before": "100",
+      "after": "100",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "732",
+      "before": "1000",
+      "after": "1000",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "733",
+      "before": "-100",
+      "after": "-100",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "734",
+      "before": "200",
+      "after": "200",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "736",
+      "before": "900",
+      "after": "900",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "737",
+      "before": "-700",
+      "after": "-700",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "740",
+      "before": "7804784",
+      "after": "7804784",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "741",
+      "before": "749988",
+      "after": "749988",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "742",
+      "before": "5541352",
+      "after": "5541352",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "743",
+      "before": "2.03",
+      "after": "2.03",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "744",
+      "before": "1155741",
+      "after": "1155741",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "745",
+      "before": "797957",
+      "after": "797957",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "746",
+      "before": "1602068",
+      "after": "1602068",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "747",
+      "before": "3108513",
+      "after": "3108513",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "748",
+      "before": "3894904",
+      "after": "3894904",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "750",
+      "before": "118573",
+      "after": "118573",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "751",
+      "before": "41322",
+      "after": "41322",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "752",
+      "before": "107006",
+      "after": "107006",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "753",
+      "before": "111934",
+      "after": "111934",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "754",
+      "before": "2371",
+      "after": "2371",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "755",
+      "before": "6.15",
+      "after": "6.15",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "756",
+      "before": "4106",
+      "after": "4106",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "757",
+      "before": "6000",
+      "after": "6000",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "758",
+      "before": "59280",
+      "after": "59280",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "760",
+      "before": "14557",
+      "after": "14557",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "761",
+      "before": "18434",
+      "after": "18434",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "762",
+      "before": "-7756",
+      "after": "-7756",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "763",
+      "before": "-27819",
+      "after": "-27819",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "764",
+      "before": "9860",
+      "after": "9860",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "765",
+      "before": "20522",
+      "after": "20522",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "766",
+      "before": "1188",
+      "after": "1188",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "767",
+      "before": "1642",
+      "after": "1642",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "768",
+      "before": "23765",
+      "after": "23765",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "769",
+      "before": "181210",
+      "after": "181210",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "770",
+      "before": "181210",
+      "after": "181210",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "771",
+      "before": "158311",
+      "after": "158311",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "772",
+      "before": "2474",
+      "after": "2474",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "773",
+      "before": "295951",
+      "after": "295951",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "774",
+      "before": "37505",
+      "after": "37505",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "775",
+      "before": "293627",
+      "after": "293627",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "776",
+      "before": "99736",
+      "after": "99736",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "777",
+      "before": "13239",
+      "after": "13239",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "781",
+      "before": "65",
+      "after": "65",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "783",
+      "before": "45",
+      "after": "45",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "784",
+      "before": "82",
+      "after": "82",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "786",
+      "before": "105",
+      "after": "105",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "787",
+      "before": "165",
+      "after": "165",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "793",
+      "before": "2.238",
+      "after": "2.238",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "795",
+      "before": "82809",
+      "after": "82809",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "796",
+      "before": "12786",
+      "after": "12786",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "797",
+      "before": "16196.00",
+      "after": "16196.00",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "800",
+      "before": "35184",
+      "after": "35184",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "801",
+      "before": "2",
+      "after": "2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "802",
+      "before": "0.26",
+      "after": "0.26",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "803",
+      "before": "20",
+      "after": "20",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "804",
+      "before": "63",
+      "after": "63",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "805",
+      "before": "81714",
+      "after": "81714",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "806",
+      "before": "201",
+      "after": "201",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "807",
+      "before": "25636",
+      "after": "25636",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "811",
+      "before": "4535.26",
+      "after": "4535.26",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "812",
+      "before": "250.0",
+      "after": "250.0",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "814",
+      "before": "95.91",
+      "after": "95.91",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "816",
+      "before": "4899.30",
+      "after": "4899.30",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "818",
+      "before": "205",
+      "after": "205",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "821",
+      "before": "244.97",
+      "after": "244.97",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "822",
+      "before": "61.67",
+      "after": "61.67",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "824",
+      "before": "11026.43",
+      "after": "11026.43",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "826",
+      "before": "36.49",
+      "after": "36.49",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "827",
+      "before": "33761.56",
+      "after": "33761.56",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "837",
+      "before": "11",
+      "after": "11",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "840",
+      "before": "0.91",
+      "after": "0.91",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "841",
+      "before": "0.86",
+      "after": "0.86",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "842",
+      "before": "0.28",
+      "after": "0.28",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "843",
+      "before": "0.87",
+      "after": "0.87",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "844",
+      "before": "0.18",
+      "after": "0.18",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "845",
+      "before": "0.87",
+      "after": "0.87",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "846",
+      "before": "0.76",
+      "after": "0.76",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "848",
+      "before": "0.73",
+      "after": "0.73",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "856",
+      "before": "2",
+      "after": "2",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "857",
+      "before": "44",
+      "after": "44",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "858",
+      "before": "27",
+      "after": "27",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "875",
+      "before": "8",
+      "after": "8",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "876",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "878",
+      "before": "4",
+      "after": "4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "880",
+      "before": "34",
+      "after": "34",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "881",
+      "before": "9",
+      "after": "9",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "882",
+      "before": "6",
+      "after": "6",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "883",
+      "before": "35",
+      "after": "35",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "884",
+      "before": "85.4",
+      "after": "85.4",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "885",
+      "before": "85.0",
+      "after": "85.0",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "886",
+      "before": "84",
+      "after": "84",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "887",
+      "before": "69",
+      "after": "69",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "891",
+      "before": "16000000",
+      "after": "16000000",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "892",
+      "before": "500000",
+      "after": "500000",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "893",
+      "before": "32",
+      "after": "32",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "894",
+      "before": "-1108907",
+      "after": "-1108907",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "896",
+      "before": "8999997.75",
+      "after": "8999997.75",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "897",
+      "before": "3150574",
+      "after": "3150574",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "906",
+      "before": "7",
+      "after": "7",
+      "excel_cell_type": "number"
+    },
+    {
+      "id": "907",
+      "before": "5",
+      "after": "5",
+      "excel_cell_type": "number"
+    }
+  ],
+  "platform_score_source": "用户明确反馈 Excel 数值版得分 81.7",
+  "platform_score_delta_from_baseline": 0.0
+}

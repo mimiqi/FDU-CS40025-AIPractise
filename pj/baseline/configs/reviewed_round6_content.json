@@ -1,0 +1,304 @@
+{
+  "006.pdf": {
+    "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+    "questions": {
+      "48": {
+        "question": "单项计提坏账准备表，新疆蓝海新能源有限公司和新疆海联三邦投资有限公司合计后，计提比例是多少？",
+        "answer": "57.94",
+        "evidence": "第2页单项计提表，以两行的坏账准备之和5264881.02+1987509.80除以账面余额之和10529762.03+1987509.80，换算百分比并保留两位。"
+      }
+    }
+  },
+  "023.png": {
+    "source_sha256": "137b7a2d06df847dfa2e8ed6d6d0ca97b68a255941ced36e170abffa1b280865",
+    "questions": {
+      "226": {
+        "question": "请提取“Total Malaria visit ITN user”对应的值。",
+        "answer": "5045",
+        "evidence": "最下方 Total 行，Malaria visit-ITN user 列显示计数5045，其下一行是占比33.1。"
+      },
+      "227": {
+        "question": "请提取“Total Non-malaria visit ITN user”对应的值。",
+        "answer": "10189",
+        "evidence": "最下方 Total 行，Non-malaria visit ITN user 列显示计数10189，其下一行是占比66.9。"
+      }
+    }
+  },
+  "025.png": {
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "questions": {
+      "241": {
+        "question": "“Three or more times a year”这一行中，住宅客户 Mild 列的值是什么？",
+        "answer": "",
+        "verified_blank": true,
+        "evidence": "Residential Customers 下的 Mild 列在该行印着双横线，缺少数值。其左右两格均为 1%，属于 Inland 和 Total。"
+      }
+    }
+  },
+  "028.jpg": {
+    "source_sha256": "565ad3cd1c183141d27033296e825d814dfcf76b21f826965e8708ecfb719e68",
+    "questions": {
+      "269": {
+        "question": "该文件中主表或主区域的标题是什么？",
+        "answer": "20 -20 学期第 学期课程表",
+        "evidence": "课表上方留有未填学年、学期，保留可见原文。"
+      },
+      "270": {
+        "question": "该表主要使用哪种语言或语言组合？",
+        "answer": "中文",
+        "evidence": "时间表轴、元数据和课程名称以中文书写，windows 是单一课程术语。"
+      },
+      "271": {
+        "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+        "answer": "6",
+        "evidence": "表首行含时间加星期一至星期五，合计6列。"
+      },
+      "272": {
+        "question": "该表最左侧的表头或字段名是什么？",
+        "answer": "时间",
+        "evidence": "星期一左边的首列表头是时间。"
+      },
+      "273": {
+        "question": "该表最右侧的表头或字段名是什么？",
+        "answer": "星期五",
+        "evidence": "表首行的最后一个星期列是星期五。"
+      },
+      "274": {
+        "question": "请提取“院系”对应的值。",
+        "answer": "计算机网络工程",
+        "evidence": "表头上方左边有院系及其对应文本。"
+      },
+      "275": {
+        "question": "请提取“专业”对应的值。",
+        "answer": "计算机网络技术",
+        "evidence": "表头上方中间有专业及其对应文本。"
+      },
+      "276": {
+        "question": "请提取“班级”对应的值。",
+        "answer": "XX网络1班",
+        "evidence": "表头上方右边有班级及其对应文本。"
+      },
+      "277": {
+        "question": "请提取“星期一第一二节”对应的值。",
+        "answer": "windows网络服务搭建配置与管理(1-15周)",
+        "evidence": "星期一第1、2节均为同一门课，文字换行，周数为1–15。"
+      },
+      "278": {
+        "question": "请按表中顺序列出以下字段的答案：星期三第一二节、星期五第九十节、午休行文本、每周列数。",
+        "answer": "[\"大学生心理健康教育(1-4周)\",\"网络设备及应用(1-16周)\",\"\",5]",
+        "evidence": "星期三最上两课时与星期五最下两课时分别读同一课程。上午第四节后直接接第五节，午休文本为空。星期列从一到五。"
+      }
+    }
+  },
+  "031.png": {
+    "source_sha256": "551a00e2b6607c305012ac3889d5dbb3d0c8f300be9fe9c2987f8671d327028f",
+    "questions": {
+      "299": {
+        "question": "该文件中主表或主区域的标题是什么？",
+        "answer": "Grupo Especial - Carnaval 2016.2 - Sábado",
+        "evidence": "主表上方黑底标题有 Grupo Especial、Carnaval 2016.2、Sábado 三段。"
+      },
+      "300": {
+        "question": "该表主要使用哪种语言或语言组合？",
+        "answer": "葡萄牙语",
+        "evidence": "Agremiação、Notas por Extenso 和文字数字 NOVE、DEZ 都为葡萄牙语。"
+      },
+      "302": {
+        "question": "该表最左侧的表头或字段名是什么？",
+        "answer": "Agremiação",
+        "evidence": "黑底最左列组的可见标题为 Agremiação。"
+      },
+      "303": {
+        "question": "该表最右侧的表头或字段名是什么？",
+        "answer": "Notas por Extenso",
+        "evidence": "灰底表头最右写着 Notas por Extenso。"
+      },
+      "304": {
+        "question": "请提取“Império da Formiga nota”对应的值。",
+        "answer": "9.3",
+        "evidence": "第一行队伍右侧的 Nota 列原文 9,3，使用十进制小数点。"
+      },
+      "305": {
+        "question": "请提取“Goianos da Folia nota”对应的值。",
+        "answer": "9.4",
+        "evidence": "第二行队伍右侧的 Nota 列原文 9,4，使用十进制小数点。"
+      },
+      "306": {
+        "question": "请提取“Polinônios da Vila nota”对应的值。",
+        "answer": "10",
+        "evidence": "Polinônios da Vila 的 Nota 显示 10。"
+      },
+      "307": {
+        "question": "请提取“Ninho do Yata nota”对应的值。",
+        "answer": "10",
+        "evidence": "Ninho do Yata 的 Nota 显示 10。"
+      }
+    }
+  },
+  "032.jpg": {
+    "source_sha256": "41d1f786352ce884a0f2805800f2007274732f59e9986c91b1f354bebef91508",
+    "questions": {
+      "316": {
+        "question": "请提取“最高分”对应的值。",
+        "answer": "93",
+        "evidence": "11条成绩的最高一项是第7条成绩93。"
+      },
+      "317": {
+        "question": "请提取“最高分姓名”对应的值。",
+        "answer": "江风",
+        "evidence": "最高分93与江风在同一行。"
+      },
+      "318": {
+        "question": "请按表中顺序列出以下字段的答案：最低分、最低分姓名、计应10班分数、记录人数。",
+        "answer": "[\"70\",\"黄小云\",\"82\",11]",
+        "evidence": "最低分70与同一行姓名对应，计应10班对应82。扣除标题及表头，表内共11条姓名记录。"
+      }
+    }
+  },
+  "035.png": {
+    "source_sha256": "9b39f21f42aff33eeaaeb1fd73375169c1e8187d2d43cd9676b7c43defff519b",
+    "questions": {
+      "345": {
+        "question": "请提取“Full document control 不支持工具”对应的值。",
+        "answer": "AsciiDoc, MDX",
+        "evidence": "Full document control 行的红叉分别出现在 AsciiDoc 与 MDX 列。"
+      }
+    }
+  },
+  "038.png": {
+    "source_sha256": "26c9ea2646186eb13203d9d4cfb6fe1df39280a8bd9fb6b40b54cc9f971b8dce",
+    "questions": {
+      "369": {
+        "question": "x3对应的因子名称是什么？",
+        "answer": "Initial dye concentration (mg L-1)",
+        "evidence": "上方原发表中 x3 对应跨两行的 Initial dye concentration，单位 mg L⁻¹。"
+      },
+      "370": {
+        "question": "该表主要使用哪种语言或语言组合？",
+        "answer": "English",
+        "evidence": "四个可见表区的列名、因素名和指标均用英文。"
+      },
+      "371": {
+        "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+        "answer": "6",
+        "evidence": "发布版实验因素表含 Complete name、Coded name、Range、−1、0、1 六列。"
+      },
+      "372": {
+        "question": "该表最左侧的表头或字段名是什么？",
+        "answer": "Factor",
+        "evidence": "发布版上方总表头的最左部分为 Factor，跨两个下层字段。"
+      },
+      "374": {
+        "question": "请提取“Temperature levels”对应的值。",
+        "answer": "25–35",
+        "evidence": "发布版 Temperature 行与 Range 列交叉处为25–35。"
+      },
+      "375": {
+        "question": "请提取“pH levels”对应的值。",
+        "answer": "4–8",
+        "evidence": "发布版 pH 行与 Range 列交叉处为4–8。"
+      },
+      "376": {
+        "question": "请提取“Initial dye concentration levels”对应的值。",
+        "answer": "4–8",
+        "evidence": "发布版 Initial dye concentration 行与 Range 列交叉处为4–8。"
+      },
+      "377": {
+        "question": "请提取“Mesh size levels”对应的值。",
+        "answer": "50-150",
+        "evidence": "发布版 Mesh size 行与 Range 列交叉处为50–150。"
+      },
+      "378": {
+        "question": "请按表中顺序列出以下字段的答案：HCMRM total pore volume、HCMRM average particle size、编码列名、设计因素数量。",
+        "answer": "[\"8.635\",\"84.172\",\"Coded name\",4]",
+        "evidence": "吸附剂表只有 HCMM 一条，题干的 HCMRM 指向这一行。对应孔容8.635、粒径84.172，上方因素表有 Coded name 和四条因素。"
+      }
+    }
+  },
+  "043.jpg": {
+    "source_sha256": "b2a0499fa988c86112e3a1c479f007b433936bed939384ba592d35ea86d50c44",
+    "questions": {
+      "415": {
+        "question": "请提取“产品能力下一级”对应的值。",
+        "answer": "模型能力、工具平台能力、开放性",
+        "evidence": "产品能力的大合并格覆盖一级列中的三个相邻项目，按表内顺序读取。"
+      }
+    }
+  },
+  "047.jpg": {
+    "source_sha256": "02b514f783eff460336d62eeaa19ad1b387a43ff4e4c262a2a68da356d4d8117",
+    "questions": {
+      "449": {
+        "question": "联系电话有几位是加密的？",
+        "answer": "4",
+        "evidence": "基本信息区的联系电话尾部有四个遮盖字符，逐字计数。"
+      },
+      "450": {
+        "question": "该表主要使用哪种语言或语言组合？",
+        "answer": "中文",
+        "evidence": "基本信息、教育、经历与技能区域以中文为主，个别单位和软件名为英文。"
+      },
+      "452": {
+        "question": "该表最左侧的表头或字段名是什么？",
+        "answer": "姓名",
+        "evidence": "基本信息首行最左字段名称为姓名。"
+      },
+      "454": {
+        "question": "请提取“姓名”对应的值。",
+        "answer": "雅资",
+        "evidence": "基本信息首行姓名右邻值格。"
+      },
+      "455": {
+        "question": "请提取“性别”对应的值。",
+        "answer": "男",
+        "evidence": "基本信息首行性别右邻值格。"
+      },
+      "456": {
+        "question": "请提取“出生日期”对应的值。",
+        "answer": "1992.5",
+        "evidence": "基本信息首行出生日期右邻值格。"
+      },
+      "457": {
+        "question": "请提取“籍贯”对应的值。",
+        "answer": "湖北",
+        "evidence": "基本信息第二行籍贯右邻值格。"
+      },
+      "458": {
+        "question": "请按表中顺序列出以下字段的答案：学历、毕业院校、联系电话、求职意向。",
+        "answer": "[\"专科\",\"三峡大学\",\"1534914xxxx\",\"园林设计师\"]",
+        "evidence": "基本信息第三行读学历与院校，下面两行读联系电话原有遮盖形式和求职意向。"
+      }
+    }
+  },
+  "048.jpg": {
+    "source_sha256": "295a7fa9cf28bb59fc8174c8239fa99a777baa5988848b68c3ef3d4f32cd0164",
+    "questions": {
+      "459": {
+        "question": "该文件中主表或主区域的标题是什么？",
+        "answer": "",
+        "verified_blank": true,
+        "evidence": "可见区域从项目、期末余额、年初余额三个表头开始，上方没有可辨认的主表标题。"
+      }
+    }
+  },
+  "065.pdf": {
+    "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "questions": {
+      "625": {
+        "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：合理估值区间。",
+        "answer": "6.50 - 7.00元",
+        "evidence": "第1页右侧的合理估值标签下是6.50–7.00元。"
+      }
+    }
+  },
+  "092.jpg": {
+    "source_sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+    "questions": {
+      "897": {
+        "question": "请计算 Rework 行 Shortfall/Surplus 减 2016-17 行 Shortfall/Surplus。",
+        "answer": "3150574",
+        "evidence": "最右 SHORTFALL / SURPLUS 列的 Rework 为2041667，2016-17为−1108907。保留负号相减。"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "600",
+    "q02": "601",
+    "q03": "602",
+    "q04": "603",
+    "q05": "604",
+    "q06": "605",
+    "q07": "606",
+    "q08": "607",
+    "q09": "608"
+  },
+  "response": {
+    "id": "chatcmpl-c042a0fd-27da-9f37-9055-5e08fb952202",
+    "object": "chat.completion",
+    "created": 1795087368,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"8700\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1, row Traralgon Ck (Vic), column Area (ha)\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"P. radiata\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1, row Redhill (NSW), column Species\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": \"100\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1, row Pine Ck (Vic), column % Area planted\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"0.64\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1, row Glendhu 2 (NZ), column BFI\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"1504\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1, row Cathedral Peak 3 (SA), column Mean annual rainfall (mm)\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"17\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1, row Lambrechtbos B (SA), column Pre-treatment (years)\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"2940\",\n    \"calculations\": [\n      {\n        \"index\": null,\n        \"expression\": \"1436+1504\",\n        \"decimals\": null,\n        \"suffix\": \"\"\n      }\n    ],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1, rows Cathedral Peak 2 (SA) and Cathedral Peak 3 (SA), column Mean annual rainfall (mm)\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"Lambrechtbos B (SA)\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1, column BFI, max value 0.87 in row Lambrechtbos B (SA)\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": \"8673\",\n    \"calculations\": [\n      {\n        \"index\": null,\n        \"expression\": \"8700-27\",\n        \"decimals\": null,\n        \"suffix\": \"\"\n      }\n    ],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1, rows Traralgon Ck (Vic) and Biesievlei (SA), column Area (ha)\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6407,
+      "total_tokens": 7205,
+      "completion_tokens": 798,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 2438,
+        "text_tokens": 3969
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

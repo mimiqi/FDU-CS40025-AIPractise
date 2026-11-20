@@ -1,0 +1,44 @@
+{
+  "requested_keys": {
+    "q01": "39",
+    "q02": "40",
+    "q03": "41",
+    "q04": "42",
+    "q05": "44",
+    "q06": "45",
+    "q07": "46",
+    "q08": "47",
+    "q09": "48",
+    "q10": "49",
+    "q11": "50"
+  },
+  "response": {
+    "id": "chatcmpl-7908b2ad-bfd9-9942-a4b7-fc455b5c8829",
+    "object": "chat.completion",
+    "created": 1795087033,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":2704881.02,\"calculations\":[{\"index\":null,\"expression\":\"7586126.44-4881245.42\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"按坏账准备计提方法分类披露表，单项计提坏账准备的应收账款，坏账准备金额期末7,586,126.44、期初4,881,245.42\"}},{\"key\":\"q02\",\"answer\":2704881.02,\"calculations\":[{\"index\":null,\"expression\":\"7586126.44-4881245.42\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"按坏账准备计提方法分类披露表，单项计提坏账准备的应收账款，坏账准备金额期末7,586,126.44、期初4,881,245.42\"}},{\"key\":\"q03\",\"answer\":-27003325.59,\"calculations\":[{\"index\":null,\"expression\":\"187427014.64-214430340.23\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"按组合计提坏账准备的应收账款，账面余额金额期末187,427,014.64、期初214,430,340.23\"}},{\"key\":\"q04\",\"answer\":[\"单项计提坏账准备的应收账款\",\"按组合计提坏账准备的应收账款\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"按坏账准备计提方法分类披露表类别列：单项计提坏账准备的应收账款、按组合计提坏账准备的应收账款（其中信用风险特征组合）\"}},{\"key\":\"q05\",\"answer\":[\"新疆蓝海新能源有限公司\",\"新疆海联三邦投资有限公司\",\"昌吉市御足堂康体有限公司\",\"昌吉市金海快捷宾馆\"],\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"单项计提坏账准备的应收账款表单位名称列四行\"}},{\"key\":\"q06\",\"answer\":1987509.8,\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"新疆海联三邦投资有限公司行，坏账准备1,987,509.80\"}},{\"key\":\"q07\",\"answer\":7586126.44,\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"单项计提坏账准备表合计行坏账准备7,586,126.44\"}},{\"key\":\"q08\",\"answer\":\"新疆蓝海新能源有限公司\",\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"坏账准备最高为新疆蓝海新能源有限公司5,264,881.02\"}},{\"key\":\"q09\",\"answer\":57.94,\"calculations\":[{\"index\":null,\"expression\":\"(5264881.02+1987509.80)/(10529762.03+1987509.80)*100\",\"decimals\":2,\"suffix\":\"%\"}],\"evidence\":{\"page\":2,\"anchor\":\"蓝海账面10,529,762.03坏账5,264,881.02；海联三邦账面1,987,509.80坏账1,987,509.80\"}},{\"key\":\"q10\",\"answer\":2321245.42,\"calculations\":[{\"index\":null,\"expression\":\"1987509.80+38095.24+295640.38\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":2,\"anchor\":\"计提理由预计无法收回的三行坏账准备1,987,509.80、38,095.24、295,640.38\"}},{\"key\":\"q11\",\"answer\":[\"新疆海联三邦投资有限公司\",\"昌吉市御足堂康体有限公司\",\"昌吉市金海快捷宾馆\"],\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"计提理由为预计无法收回的单位名称\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10246,
+      "total_tokens": 11209,
+      "completion_tokens": 963,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 6208,
+        "text_tokens": 4038
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

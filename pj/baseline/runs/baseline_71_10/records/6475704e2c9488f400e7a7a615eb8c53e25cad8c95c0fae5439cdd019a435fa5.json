@@ -1,0 +1,14 @@
+{
+  "id": "879",
+  "question_type": "structure",
+  "fingerprint": "6475704e2c9488f400e7a7a615eb8c53e25cad8c95c0fae5439cdd019a435fa5",
+  "cached": false,
+  "answer": "{\"row_count\":5,\"col_count\":9,\"cells\":[{\"text\":\"\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"Predicted\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":8},{\"text\":\"Count\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":2},{\"text\":\"Overall Percent\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":2},{\"text\":\"Row Percent\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":2},{\"text\":\"Column Percent\",\"row\":1,\"col\":7,\"rowspan\":1,\"colspan\":2},{\"text\":\"Actual\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fail\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pass\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fail\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pass\",\"row\":2,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fail\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pass\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fail\",\"row\":2,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pass\",\"row\":2,\"col\":8,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 13.688,
+  "attempts": 3,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

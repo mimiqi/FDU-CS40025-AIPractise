@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-0e2b2995-ac33-9526-9887-15a857fbc534",
+  "object": "chat.completion",
+  "created": 1794982200,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"texts\":{\"a\":\"合金牌号\",\"b\":\"名义化学成分\",\"c\":\"主要成分\",\"d\":\"杂质，不大于\",\"e\":\"Ti\",\"f\":\"Al\",\"g\":\"Si\",\"h\":\"V\",\"i\":\"Mn\",\"j\":\"Fe\",\"k\":\"Ni\",\"l\":\"Cu\",\"m\":\"Zr\",\"n\":\"Nb\",\"o\":\"Mo\",\"p\":\"Ru\",\"q\":\"Pd\",\"r\":\"Sn\",\"s\":\"Ta\",\"t\":\"Nd\",\"u\":\"Fe\",\"v\":\"C\",\"w\":\"N\",\"x\":\"H\",\"y\":\"O\",\"z\":\"其他元素\",\"A\":\"单一\",\"B\":\"总和\"},\"grid\":[{\"row\":0,\"cells\":[\"a\",\"b\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},{\"row\":1,\"cells\":[null,null,\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"d\",\"d\",\"d\",\"d\"]},{\"row\":2,\"cells\":[null,null,\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\",\"u\",\"v\",\"w\",\"x\",\"y\",\"z\"]}]}\n}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4048,
+    "total_tokens": 4320,
+    "completion_tokens": 272,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 944
+    },
+    "completion_tokens_details": {
+      "text_tokens": 272
+    }
+  },
+  "_pipeline_stage": "grid_v2"
+}

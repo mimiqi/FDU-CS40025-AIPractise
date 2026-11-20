@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-adb80a84-0a9b-94c5-9939-cf4bd0c7ff79",
+  "object": "chat.completion",
+  "created": 1794972707,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":9,\"col_count\":5,\"cells\":[{\"text\":\"Method\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"GPU\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"MDE/s¹\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"FPS²\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Error³\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3665,
+    "total_tokens": 3797,
+    "completion_tokens": 132,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 2978,
+      "text_tokens": 687
+    },
+    "completion_tokens_details": {
+      "text_tokens": 132
+    }
+  },
+  "_pipeline_stage": "cells"
+}

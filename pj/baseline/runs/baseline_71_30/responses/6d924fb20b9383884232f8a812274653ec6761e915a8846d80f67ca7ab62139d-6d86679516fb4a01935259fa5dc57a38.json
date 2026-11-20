@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-a0b9ad48-cfbc-9d1c-b84a-9d250d734ef7",
+  "object": "chat.completion",
+  "created": 1794982177,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"header_rows\":3,\"row_labels\":[\"Invoice #123456789 | 14 January 2025\",\"Pay to: Acme Billing Co. ... | Customer: John Smith ...\",\"Name / Description | Qty. | @ | Cost\",\"Paperclips | 1000 | 0.01 | 10.00\",\"Staples (box) | 100 | 1.00 | 100.00\",\"Subtotal | 110.00\",\"Tax | 8% | 8.80\",\"Grand Total | $ 118.80\"],\"column_labels\":[\"Name / Description\",\"Qty.\",\"@\",\"Cost\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 769,
+    "total_tokens": 928,
+    "completion_tokens": 159,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 442,
+      "text_tokens": 327
+    },
+    "completion_tokens_details": {
+      "text_tokens": 159
+    }
+  },
+  "_pipeline_stage": "plan_v2"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-e022a7c9-3bad-9e70-8dc5-ceebbe0240c2",
+  "object": "chat.completion",
+  "created": 1794982228,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[{\"text\":\"FUNNEL MANAGEMENT PLAN BASED ON INDIVIDUAL CONVERSION RATES\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":13},{\"text\":\"Account Manager\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":6},{\"text\":\"Debaljit Mukherjee\",\"row\":1,\"col\":6,\"rowspan\":1,\"colspan\":7},{\"text\":\"1\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"3\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"4\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"5\",\"row\":2,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"6\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"7\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"8\",\"row\":2,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"9\",\"row\":2,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"10\",\"row\":2,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"11\",\"row\":2,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"12\",\"row\":2,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":12,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 896,
+    "total_tokens": 1279,
+    "completion_tokens": 383,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 314,
+      "text_tokens": 582
+    },
+    "completion_tokens_details": {
+      "text_tokens": 383
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

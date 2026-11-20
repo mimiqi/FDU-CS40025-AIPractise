@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "189",
+    "q02": "190",
+    "q03": "191",
+    "q04": "192",
+    "q05": "193",
+    "q06": "194",
+    "q07": "195",
+    "q08": "196",
+    "q09": "197",
+    "q10": "198"
+  },
+  "response": {
+    "id": "chatcmpl-53f72fc7-430a-9c71-afcf-1c20bc55f975",
+    "object": "chat.completion",
+    "created": 1795087151,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"Program 1.1: Food regulatory activity and services to the Minister and Parliament\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"主表左侧跨行标题：Program 1.1: Food regulatory activity and services to the Minister and Parliament\"}},\n{\"key\":\"q02\",\"answer\":\"英语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头 Estimated actual/Budget/Forward year 及行标签 Revenue from Government 等均为英文\"}},\n{\"key\":\"q03\",\"answer\":6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"列：行标签列 + 2011-12、2012-13、2013-14、2014-15、2015-16 共6列\"}},\n{\"key\":\"q04\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列为行标签列，无可见表头文字（左上角空白）\"}},\n{\"key\":\"q05\",\"answer\":\"2015-16 Forward year 3\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头：2015-16 / Forward year 3\"}},\n{\"key\":\"q06\",\"answer\":22429,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total for Program 1.1 行 × 2011-12 列 = 22,429\"}},\n{\"key\":\"q07\",\"answer\":21572,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total expenses for Outcome 1 行 × 2012-13 列 = 21,572\"}},\n{\"key\":\"q08\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Operating deficit (surplus) 行 × 2013-14 列显示为“-”，无数值\"}},\n{\"key\":\"q09\",\"answer\":2169,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Revenues from independent sources（own-source income）行 × 2015-16 列 = 2,169\"}},\n{\"key\":\"q10\",\"answer\":[\"129\",\"129\",\"$'000\",5],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"底部 Average staffing level (number)：2011-12=129、2012-13=129；单位行 $'000；年度列 2011-12 至 2015-16 共5列\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4176,
+      "total_tokens": 4795,
+      "completion_tokens": 619,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 146,
+        "text_tokens": 4030
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-d1a71c1e-3848-9ad4-9cb7-56d4608e256d",
+  "object": "chat.completion",
+  "created": 1794982137,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\": {\"header_rows\": 3, \"row_labels\": [\"类别\", \"金额\", \"比例(%)\", \"单项计提坏账准备的应收账款\", \"按组合计提坏账准备的应收账款\", \"其中：信用风险特征组合\", \"合计\"], \"column_labels\": [\"类别\", \"账面余额-金额\", \"账面余额-比例(%)\", \"坏账准备-金额\", \"坏账准备-计提比例(%)\", \"账面价值\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6535,
+    "total_tokens": 6628,
+    "completion_tokens": 93,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 6208,
+      "text_tokens": 327
+    },
+    "completion_tokens_details": {
+      "text_tokens": 93
+    }
+  },
+  "_pipeline_stage": "plan_v2"
+}

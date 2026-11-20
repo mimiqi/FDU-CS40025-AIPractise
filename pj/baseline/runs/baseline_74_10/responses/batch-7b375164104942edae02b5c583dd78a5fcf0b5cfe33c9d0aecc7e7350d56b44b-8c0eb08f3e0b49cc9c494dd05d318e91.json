@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "119",
+    "q02": "120",
+    "q03": "121",
+    "q04": "122",
+    "q05": "123",
+    "q06": "124",
+    "q07": "125",
+    "q08": "126",
+    "q09": "127",
+    "q10": "128"
+  },
+  "response": {
+    "id": "chatcmpl-412d09ff-9693-9637-9252-a50f1ece6d75",
+    "object": "chat.completion",
+    "created": 1795087107,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"Air condition 2 ton\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Item Name column header value\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"English\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"All table headers and content text\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": 6,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Columns: Item No, Item Name, Component & Specification (sub-columns), Qty, Notes\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"Item No\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Leftmost column header\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"Notes\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Rightmost column header\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"Air condition 2 ton\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Item Name row value\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"Each\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Qty column unit value\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"可以\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Operating temperature Outdoor unit Cooling range (18)C°-(55)C° includes 17°C? Wait, 17 is below 18. Let me recheck.\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": \"Rotary\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Compressor type row value\"\n    }\n  },\n  {\n    \"key\": \"q10\",\n    \"answer\": [\n      \"AC≥(220)V/(50)Hz\",\n      \"Available\",\n      \"\",\n      \"Compressor (5) Year. Other parts: ≥(2) Year\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Rated voltage, Filter, Indoor unit color (not listed), Warranty rows\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3965,
+      "total_tokens": 4686,
+      "completion_tokens": 721,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 496,
+        "text_tokens": 3469
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

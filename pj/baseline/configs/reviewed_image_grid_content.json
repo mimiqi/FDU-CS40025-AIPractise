@@ -1,0 +1,9 @@
+{
+  "121": {
+    "file": "013.jpg",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "answer": "5",
+    "evidence": "013.jpg 的主表从左到右有四个 Component & Specification 底层列和一个 Notes 列。Operating temperature 的室内机、室外机行可见五列边界；顶部 Item No、Qty、Each 属于规格表外的信息条。"
+  }
+}

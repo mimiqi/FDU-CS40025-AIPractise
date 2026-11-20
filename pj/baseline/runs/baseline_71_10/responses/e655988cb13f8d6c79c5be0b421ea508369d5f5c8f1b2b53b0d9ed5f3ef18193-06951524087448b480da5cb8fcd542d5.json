@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-84b86c99-088b-9b0b-a7fa-ccac0b48f22a",
+  "object": "chat.completion",
+  "created": 1794972857,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":17,\"col_count\":9,\"header_rows\":2,\"row_labels\":[\"表头行：Chemicals by producer, Status, Planned, Produced, Ordered, Sold, Europe, Sold, Asia, Sold, Americas, Sold, Total\",\"单位行：MT, MT, MT, M$, M$, M$, M$\",\"DowDuPont (Warning, 244.97, 281.46...)\",\"Ammonium Persulfate (Normal, 38.48, 61.67...)\",\"Caustic Potash (Warning, 89.97, 37.14...)\",\"Polyaluminum Chloride (Warning, 75.13, 62.20...)\",\"Mono Ammonium Phosphate (Normal, 84.91, 16.43...)\",\"Formosa (Normal, 191.89, 194.80...)\",\"Ferric Nitrate (Normal, 28.90, 33.14...)\",\"n-Pentane (Normal, 58.93, 14.56...)\",\"Glycol Ether PM (Normal, 46.17, 49.40...)\",\"LG Chem. (Risk, 212.62, 224.14...)\",\"Paraformaldehyde (Normal, 30.13, 33.75...)\",\"Propyl Hydroxybenzoate (Risk, 71.21, 23.12...)\",\"EDTA Plant (Risk, 76.51, 99.05...)\",\"EDTA-Ca-10 (Warning, 97.44, 35.92...)\",\"EDTA-Na2.2H2O (Normal, 48.22, 54.21...)\"],\"column_labels\":[\"化学品/生产商\",\"状态\",\"计划量(MT)\",\"产量(MT)\",\"订购量(MT)\",\"欧洲销量(M$)\",\"亚洲销量(M$)\",\"美洲销量(M$)\",\"总销量(M$)\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3192,
+    "total_tokens": 3662,
+    "completion_tokens": 470,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 2852,
+      "text_tokens": 340
+    },
+    "completion_tokens_details": {
+      "text_tokens": 470
+    }
+  },
+  "_pipeline_stage": "plan"
+}

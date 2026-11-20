@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-fa9ffbdb-fa58-9323-a326-c6d8c892b81e",
+  "object": "chat.completion",
+  "created": 1794972532,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":10,\"col_count\":3,\"header_rows\":1,\"row_labels\":[\"账龄 | 期末余额 | 期初余额\",\"1年以内 | 160,112,139.83 | 180,032,578.58\",\"1-2年 | 14,971,288.67 | 13,088,572.81\",\"2-3年 | 5,320,416.74 | 5,382,257.69\",\"3-4年 | 4,067,754.23 | 2,733,810.53\",\"4-5年 | 2,335,456.06 | 890,086.82\",\"5年以上 | 13,470,966.56 | 17,184,279.22\",\"小计 | 200,278,022.09 | 219,311,585.65\",\"减：坏账准备 | 32,239,502.30 | 30,650,191.70\",\"合计 | 168,038,519.79 | 188,661,393.95\"],\"column_labels\":[\"账龄\",\"期末余额\",\"期初余额\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6550,
+    "total_tokens": 6902,
+    "completion_tokens": 352,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 6208,
+      "text_tokens": 342
+    },
+    "completion_tokens_details": {
+      "text_tokens": 352
+    }
+  },
+  "_pipeline_stage": "plan"
+}

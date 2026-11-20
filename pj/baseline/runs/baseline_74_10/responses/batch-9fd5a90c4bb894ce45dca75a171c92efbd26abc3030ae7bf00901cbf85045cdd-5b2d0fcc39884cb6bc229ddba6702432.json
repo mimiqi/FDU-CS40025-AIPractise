@@ -1,0 +1,38 @@
+{
+  "requested_keys": {
+    "q01": "16",
+    "q02": "17",
+    "q03": "18",
+    "q04": "19",
+    "q05": "20"
+  },
+  "response": {
+    "id": "chatcmpl-ac8c5f90-fd70-9a91-b733-d6509e48d44e",
+    "object": "chat.completion",
+    "created": 1795087014,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"key\":\"q01\",\"answer\":942209081.95,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"合并利润表，营业成本行，本期金额列\"}},\n  {\"key\":\"q02\",\"answer\":[-5323072.70,-9220946.25],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"合并利润表，信用减值损失行，本期金额与上期金额列\"}},\n  {\"key\":\"q03\",\"answer\":[40864602.30,44567844.56],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"合并利润表，管理费用行（注释39），本期金额与上期金额列\"}},\n  {\"key\":\"q04\",\"answer\":[\"营业收入\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"合并利润表，一、营业总收入下仅列示营业收入一项，无利息收入、手续费及佣金收入等子项\"}},\n  {\"key\":\"q05\",\"answer\":223689870.83,\"calculations\":[{\"index\":null,\"expression\":\"236222873.52-12533002.69\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"净利润本期236,222,873.52减去投资收益本期12,533,002.69\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4143,
+      "total_tokens": 4490,
+      "completion_tokens": 347,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 3104,
+        "text_tokens": 1039
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

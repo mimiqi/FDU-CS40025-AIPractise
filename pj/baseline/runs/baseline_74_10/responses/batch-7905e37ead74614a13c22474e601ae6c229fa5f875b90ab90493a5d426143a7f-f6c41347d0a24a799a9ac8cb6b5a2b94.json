@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "169",
+    "q02": "170",
+    "q03": "171",
+    "q04": "172",
+    "q05": "173",
+    "q06": "174",
+    "q07": "175",
+    "q08": "176",
+    "q09": "177",
+    "q10": "178"
+  },
+  "response": {
+    "id": "chatcmpl-ef3319a6-8333-931c-97fe-09940931f750",
+    "object": "chat.completion",
+    "created": 1795087140,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":\"ART. 03.- DATOS DE CONSUMO ESTIMADOS\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"页面中部横跨多列的标题 ART. 03.- DATOS DE CONSUMO ESTIMADOS\"}},{\"key\":\"q02\",\"answer\":\"西班牙语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头 DEPENDENCIA / SITUACION / CAPACIDAD DEL DEPOSITO 及 Partida/Servicio/Consumo 均为西班牙语\"}},{\"key\":\"q03\",\"answer\":4,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"主表 SERVICIOS GENERALES：DEPENDENCIA、SITUACION、CAPACIDAD DEL DEPOSITO(数值)、单位 litros 共4列\"}},{\"key\":\"q04\",\"answer\":\"DEPENDENCIA\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"SERVICIOS GENERALES 表最左列表头 DEPENDENCIA\"}},{\"key\":\"q05\",\"answer\":\"CAPACIDAD DEL DEPOSITO\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"SERVICIOS GENERALES 表最右列表头 CAPACIDAD DEL DEPOSITO（含 litros 单位）\"}},{\"key\":\"q06\",\"answer\":10200,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"底部消耗表 Teatro Principal 行 Consumo=10.200 litros\"}},{\"key\":\"q07\",\"answer\":16000,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"底部消耗表 Casa Consistorial 行 Consumo=16.000\"}},{\"key\":\"q08\",\"answer\":10000,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"底部消耗表 Nuevas oficinas 行 Consumo=10.000\"}},{\"key\":\"q09\",\"answer\":2,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Servicios generales 分组下含 Casa Consistorial、Nuevas oficinas 两项\"}},{\"key\":\"q10\",\"answer\":[\"Teatro Principal\",\"Servicios generales\",\"Página 5 de 14\",\"PCT gasóleo C\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"标黄行 Teatro Principal；标蓝分组 Servicios generales；页脚 Página 5 de 14；页脚主题 PCT gasóleo C\"}}]}]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4664,
+      "total_tokens": 5193,
+      "completion_tokens": 529,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 496,
+        "text_tokens": 4168
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

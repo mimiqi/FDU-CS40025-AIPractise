@@ -1,0 +1,37 @@
+{
+  "requested_keys": {
+    "q01": "95",
+    "q02": "96",
+    "q03": "97",
+    "q04": "98"
+  },
+  "response": {
+    "id": "chatcmpl-d499abce-2de0-9fae-91c3-a7b4cb1e0488",
+    "object": "chat.completion",
+    "created": 1795087080,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"开发方案+技术路径\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Day3 下午 MVP AI开发实战卡片底部标签：开发方案+技术路径\"}},{\"key\":\"q02\",\"answer\":\"成果：产品原型v2.0\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Day4 上午9:30-12:00 产品开发推进卡片标签：成果：产品原型v2.0\"}},{\"key\":\"q03\",\"answer\":5,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Day2列正式任务卡片：AI应用商业探索、用户与问题拆解、产品方案设计、导师评审项目方向，共4个；但需核对——上午1+下午2+晚上1=4\"}},{\"key\":\"q04\",\"answer\":[\"Day 2\",\"Day 3\",\"Day 5\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"上午9:30-12:00带BP模块标签：Day2 BP模块：Problem、Day3 BP模块：Product、Day5 BP模块：Business\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6064,
+      "total_tokens": 6313,
+      "completion_tokens": 249,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 2339,
+        "text_tokens": 3725
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

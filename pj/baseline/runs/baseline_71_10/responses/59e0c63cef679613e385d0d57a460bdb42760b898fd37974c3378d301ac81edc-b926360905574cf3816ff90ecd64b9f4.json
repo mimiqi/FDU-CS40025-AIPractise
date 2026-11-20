@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-31a9deff-2e2e-9d7b-8526-23334a67b9dc",
+  "object": "chat.completion",
+  "created": 1794972563,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":28,\"col_count\":7,\"header_rows\":1,\"row_labels\":[\"表头行：项目, 房屋及建筑物, 管网设备, 机器设备, 运输工具, 办公电子及其他设备, 合计\",\"一. 账面原值 (跨页续表，第1页底部)\",\"1. 期初余额\",\"2. 本期增加金额\",\"购置\",\"在建工程转入\",\"其他\",\"3. 本期减少金额\",\"处置或报废\",\"其他\",\"4. 期末余额\",\"二. 累计折旧\",\"1. 期初余额\",\"2. 本期增加金额\",\"本期计提\",\"3. 本期减少金额\",\"处置或报废\",\"4. 期末余额\",\"三. 减值准备\",\"1. 期初余额\",\"2. 本期增加金额\",\"重分类\",\"本期计提\",\"3. 本期减少金额\",\"处置或报废\",\"4. 期末余额\",\"四. 账面价值\",\"1. 期末账面价值\",\"2. 期初账面价值\"],\"column_labels\":[\"项目\",\"房屋及建筑物\",\"管网设备\",\"机器设备\",\"运输工具\",\"办公电子及其他设备\",\"合计\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6548,
+    "total_tokens": 6787,
+    "completion_tokens": 239,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 6208,
+      "text_tokens": 340
+    },
+    "completion_tokens_details": {
+      "text_tokens": 239
+    }
+  },
+  "_pipeline_stage": "plan"
+}

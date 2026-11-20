@@ -1,0 +1,21 @@
+{
+  "row_count": 8,
+  "col_count": 4,
+  "header_rows": 3,
+  "row_labels": [
+    "Invoice #123456789 | 14 January 2025",
+    "Pay to: Acme Billing Co. ... | Customer: John Smith ...",
+    "Name / Description | Qty. | @ | Cost",
+    "Paperclips | 1000 | 0.01 | 10.00",
+    "Staples (box) | 100 | 1.00 | 100.00",
+    "Subtotal | 110.00",
+    "Tax | 8% | 8.80",
+    "Grand Total | $ 118.80"
+  ],
+  "column_labels": [
+    "Name / Description",
+    "Qty.",
+    "@",
+    "Cost"
+  ]
+}

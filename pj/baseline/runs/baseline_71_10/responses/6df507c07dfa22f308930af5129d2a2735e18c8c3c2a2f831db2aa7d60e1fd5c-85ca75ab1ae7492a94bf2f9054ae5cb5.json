@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-3ab3ee04-3237-94e9-966a-b105815e15bf",
+  "object": "chat.completion",
+  "created": 1794972588,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":28,\"col_count\":6,\"cells\":[{\"text\":\"\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Benchmark (Metric)\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"# Shots\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"DeepSeek-V3.2 Base\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"DeepSeek-V4-Flash Base\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"DeepSeek-V4-Pro Base\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4650,
+    "total_tokens": 4818,
+    "completion_tokens": 168,
+    "prompt_tokens_details": {
+      "cached_tokens": 4352,
+      "image_tokens": 3104,
+      "text_tokens": 1546
+    },
+    "completion_tokens_details": {
+      "text_tokens": 168
+    }
+  },
+  "_pipeline_stage": "cells"
+}

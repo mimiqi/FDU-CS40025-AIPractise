@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "219",
+    "q02": "220",
+    "q03": "221",
+    "q04": "222",
+    "q05": "223",
+    "q06": "224",
+    "q07": "225",
+    "q08": "226",
+    "q09": "227",
+    "q10": "228"
+  },
+  "response": {
+    "id": "chatcmpl-f56b899b-ce11-946d-b296-b88168eeb35a",
+    "object": "chat.completion",
+    "created": 1795087166,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":36.6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Area 10 Visits=6652 (max), Malaria prevalence=36.6\"}},{\"key\":\"q02\",\"answer\":\"English\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Headers: Areas, Children, Visits, Malaria visit-ITN user n (%)\"}},{\"key\":\"q03\",\"answer\":9,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Areas | Children | Visits | Malaria visit-ITN user | Non-malaria visit ITN user | Malaria visit non-user | Non-malaria visit non-user | Malaria prevalence | aOR (95% CI)#\"}},{\"key\":\"q04\",\"answer\":\"Areas\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Leftmost column header row: Areas\"}},{\"key\":\"q05\",\"answer\":\"aOR (95% CI)#\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Rightmost column header: aOR (95% CI)#\"}},{\"key\":\"q06\",\"answer\":4992,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total row, Children column = 4992\"}},{\"key\":\"q07\",\"answer\":20827,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total row, Visits column = 20827\"}},{\"key\":\"q08\",\"answer\":\"5045 (33.1)\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total row, Malaria visit-ITN user n (%) = 5045 (33.1)\"}},{\"key\":\"q09\",\"answer\":\"10189 (66.9)\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total row, Non-malaria visit ITN user n (%) = 10189 (66.9)\"}},{\"key\":\"q10\",\"answer\":[\"2175 (38.9)\",\"3418 (61.1)\",34.7,21],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total row: Malaria visit non-user=2175(38.9), Non-malaria visit non-user=3418(61.1), Malaria prevalence=34.7; Area rows 1–21\"}}]}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 8981,
+      "total_tokens": 9532,
+      "completion_tokens": 551,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 401,
+        "text_tokens": 8580
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

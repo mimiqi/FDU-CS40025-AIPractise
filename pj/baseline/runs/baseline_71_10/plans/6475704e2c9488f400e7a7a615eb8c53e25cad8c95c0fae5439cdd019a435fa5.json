@@ -1,0 +1,23 @@
+{
+  "row_count": 5,
+  "col_count": 9,
+  "header_rows": 3,
+  "row_labels": [
+    "第0行摘要：跨列合并表头 'Predicted'",
+    "第1行摘要：子表头 'Count', 'Overall Percent', 'Row Percent', 'Column Percent'",
+    "第2行摘要：左侧表头 'Actual' 及数据列标签 'Fail', 'Pass' (重复4次)",
+    "第3行摘要：实际类别 'Fail' 对应的混淆矩阵计数与百分比数据行",
+    "第4行摘要：实际类别 'Pass' 对应的混淆矩阵计数与百分比数据行"
+  ],
+  "column_labels": [
+    "第0列含义：实际结果类别 (Actual)",
+    "第1列含义：预测为 Fail 的计数 (Count Fail)",
+    "第2列含义：预测为 Pass 的计数 (Count Pass)",
+    "第3列含义：整体百分比-预测 Fail (Overall Percent Fail)",
+    "第4列含义：整体百分比-预测 Pass (Overall Percent Pass)",
+    "第5列含义：行百分比-预测 Fail (Row Percent Fail)",
+    "第6列含义：行百分比-预测 Pass (Row Percent Pass)",
+    "第7列含义：列百分比-预测 Fail (Column Percent Fail)",
+    "第8列含义：列百分比-预测 Pass (Column Percent Pass)"
+  ]
+}

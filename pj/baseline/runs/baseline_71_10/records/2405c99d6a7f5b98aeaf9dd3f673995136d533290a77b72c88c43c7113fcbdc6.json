@@ -1,0 +1,14 @@
+{
+  "id": "1",
+  "question_type": "structure",
+  "fingerprint": "2405c99d6a7f5b98aeaf9dd3f673995136d533290a77b72c88c43c7113fcbdc6",
+  "cached": false,
+  "answer": "{\"row_count\":11,\"col_count\":4,\"cells\":[{\"text\":\"公司名称\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"工具名称\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"国别\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"功能\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"OpenAI\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"AgentKit\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"OpenAI\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Agent SDK\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"OpenAI\",\"row\":3,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Responses API\",\"row\":3,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":3,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"CrewAI\",\"row\":4,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"CrewAI\",\"row\":4,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":4,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"LangChain\",\"row\":5,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"LangChain\",\"row\":5,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":5,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"微软\",\"row\":6,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"AutoGen\",\"row\":6,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":6,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"字节跳动\",\"row\":7,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"扣子\",\"row\":7,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"中国\",\"row\":7,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"百度\",\"row\":8,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"AgentBuilder\",\"row\":8,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"中国\",\"row\":8,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"腾讯\",\"row\":9,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"元器智能体平台\",\"row\":9,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"中国\",\"row\":9,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"华为\",\"row\":10,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Versatile-AI\",\"row\":10,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"中国\",\"row\":10,\"col\":2,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 17.89,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

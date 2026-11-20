@@ -1,0 +1,16 @@
+{
+  "111": {
+    "file": "012.jpg",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "answer": "11",
+    "evidence": "同组第 112、113 题用 Course of Study 和 Remarks 标识 TGT 表。数学表位于原图归一化框 [119,395,952,542]，与稳定网格的 12 道纵向边界吻合。课程列、空表头序号列、三个年度各两列、总分、满分、备注共 11 列。科学与社会科学表同样为 11 列。顶部 Co-Scholastic 三列表属于另一张表。"
+  },
+  "112": {
+    "file": "012.jpg",
+    "question": "请给出该表可见主表的最左侧的表头或字段名是什么？",
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "answer": "Course of Study",
+    "evidence": "TGT 数学、科学和社会科学表的最左表头逐行印有 Course、of、Study。中间的窄序号列位于该字段右侧。"
+  }
+}

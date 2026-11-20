@@ -1,0 +1,45 @@
+{
+  "requested_keys": {
+    "q01": "71",
+    "q02": "72",
+    "q03": "73",
+    "q04": "74",
+    "q05": "75",
+    "q06": "76",
+    "q07": "77",
+    "q08": "78",
+    "q09": "79",
+    "q10": "80",
+    "q11": "81",
+    "q12": "82"
+  },
+  "response": {
+    "id": "chatcmpl-fb1f5ba0-1c5b-9eaf-84e5-8aac88cef1dd",
+    "object": "chat.completion",
+    "created": 1795087066,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"晚间休息\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"22:00 行：晚间休息\"}},{\"key\":\"q02\",\"answer\":\"机会发现\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Day 1 列标题下方主题标签：机会发现\"}},{\"key\":\"q03\",\"answer\":\"产品开发推进\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Day 4 列 9:30-12:00 卡片标题：产品开发推进\"}},{\"key\":\"q04\",\"answer\":30,\"calculations\":[{\"index\":null,\"expression\":\"(22*60)-(21*60+30)\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"阶段复盘+明确次日目标 时段 21:30–22:00，共30分钟\"}},{\"key\":\"q05\",\"answer\":[\"发布成果与成长\",\"家长结营交接\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Day 6 列 14:00-17:30 两张卡片：发布成果与成长、家长结营交接\"}},{\"key\":\"q06\",\"answer\":\"产品原型v1.0\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Day 3 列 19:00-21:00 MVP开发推进卡片产出标签：产品原型v1.0\"}},{\"key\":\"q07\",\"answer\":\"Day 6\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Day 6 列 9:30-12:00 卡片标题：项目路演\"}},{\"key\":\"q08\",\"answer\":120,\"calculations\":[{\"index\":null,\"expression\":\"(14*60)-(12*60)\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"自由调整+午餐 时段 12:00–14:00，共120分钟\"}},{\"key\":\"q09\",\"answer\":0.5,\"calculations\":[{\"index\":null,\"expression\":\"((22*60)-(21*60+30))/60\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"阶段复盘+明确次日目标 时段 21:30–22:00，共0.5小时\"}},{\"key\":\"q10\",\"answer\":\"晚间休息\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"22:00 行横跨所有天：晚间休息\"}},{\"key\":\"q11\",\"answer\":4,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Day 2 正式任务卡片：AI应用商业探索(上午)、用户与问题拆解(下午上)、产品方案设计(下午下)、导师评审项目方向(晚上)，共4张\"}},{\"key\":\"q12\",\"answer\":[\"Day 2\",\"Day 4\",\"Day 5\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"评审记录标签出现在 Day 2 导师评审项目方向、Day 4 产品评审、Day 5 路演演练的19:00-21:00卡片中\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6318,
+      "total_tokens": 7039,
+      "completion_tokens": 721,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 2339,
+        "text_tokens": 3979
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

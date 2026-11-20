@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "750",
+    "q02": "751",
+    "q03": "752",
+    "q04": "753",
+    "q05": "754",
+    "q06": "755",
+    "q07": "756",
+    "q08": "757",
+    "q09": "758"
+  },
+  "response": {
+    "id": "chatcmpl-d929abd4-cdfd-9719-8558-65963cfb6f03",
+    "object": "chat.completion",
+    "created": 1795087444,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"118573\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Net product sales row, 2017 column\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"41322\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Net service sales row, 2016 column\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": \"107006\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Total net sales row, 2015 column\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"111934\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Cost of sales row, 2017 column\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"2371\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Net income row, 2016 column\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"6.15\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Diluted earnings per share row, 2017 column\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"4106\",\n    \"calculations\": [\n      {\n        \"index\": null,\n        \"expression\": \"177866-173760\",\n        \"decimals\": null,\n        \"suffix\": \"\"\n      }\n    ],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Total net sales (177,866) minus Total operating expenses (173,760) for 2017\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"6000\",\n    \"calculations\": [\n      {\n        \"index\": null,\n        \"expression\": \"596+2371+3033\",\n        \"decimals\": null,\n        \"suffix\": \"\"\n      }\n    ],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Net income row: 2015 (596), 2016 (2,371), 2017 (3,033)\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": \"59280\",\n    \"calculations\": [\n      {\n        \"index\": null,\n        \"expression\": \"118573-59293\",\n        \"decimals\": null,\n        \"suffix\": \"\"\n      }\n    ],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"2017 Net product sales (118,573) minus Net service sales (59,293)\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5861,
+      "total_tokens": 6716,
+      "completion_tokens": 855,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 842,
+        "text_tokens": 5019
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

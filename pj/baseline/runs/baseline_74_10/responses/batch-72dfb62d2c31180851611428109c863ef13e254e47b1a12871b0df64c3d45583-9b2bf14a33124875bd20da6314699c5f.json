@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "299",
+    "q02": "300",
+    "q03": "301",
+    "q04": "302",
+    "q05": "303",
+    "q06": "304",
+    "q07": "305",
+    "q08": "306",
+    "q09": "307",
+    "q10": "308"
+  },
+  "response": {
+    "id": "chatcmpl-9a582875-a008-9833-b93d-7ef73198a016",
+    "object": "chat.completion",
+    "created": 1795087208,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"answer\":\"Grupo Especial - Carnaval 2016.2 - Sábado\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"顶部标题\"}},\n  {\"answer\":\"葡萄牙语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头 Agremiação, Nota, Notas por Extenso\"}},\n  {\"answer\":4,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"旗帜列、Agremiação、Nota、Notas por Extenso\"}},\n  {\"answer\":\"Agremiação\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头\"}},\n  {\"answer\":\"Notas por Extenso\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头\"}},\n  {\"answer\":9.3,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Império da Formiga 行 Nota 列\"}},\n  {\"answer\":9.4,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Goianos da Folia 行 Nota 列\"}},\n  {\"answer\":10,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Polinônios da Vila 行 Nota 列\"}},\n  {\"answer\":10,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Ninho do Yata 行 Nota 列\"}},\n  {\"answer\":[10,3,10,9.3],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Borboleta Transgênero nota=10；满分(10)队伍：Polinônios da Vila、Ninho do Yata、Borboleta Transgênero 共3；最高分10；最低分9,3\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3498,
+      "total_tokens": 3891,
+      "completion_tokens": 393,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 629,
+        "text_tokens": 2869
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

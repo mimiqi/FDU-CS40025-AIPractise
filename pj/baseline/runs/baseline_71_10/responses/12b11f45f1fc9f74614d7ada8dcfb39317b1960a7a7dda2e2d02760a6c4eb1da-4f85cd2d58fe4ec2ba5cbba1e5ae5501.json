@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-1df62d9f-b1ab-9c6c-9b8b-41e33b1bd77e",
+  "object": "chat.completion",
+  "created": 1794972879,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\": {\"row_count\": 6, \"col_count\": 13, \"header_rows\": 1, \"row_labels\": [\"Fruit\", \"Apple\", \"Banana\", \"Grapes\", \"Mango\", \"Orange\"], \"column_labels\": [\"Fruit\", \"Data1-Precision\", \"Data1-Recall\", \"Data1-F1\", \"Data2-Orig-Precision\", \"Data2-Orig-Recall\", \"Data2-Orig-F1\", \"Data2-Exp3-Precision\", \"Data2-Exp3-Recall\", \"Data2-Exp3-F1\", \"Data2-Exp4-Precision\", \"Data2-Exp4-Recall\", \"Data2-Exp4-F1\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3719,
+    "total_tokens": 3881,
+    "completion_tokens": 162,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3377,
+      "text_tokens": 342
+    },
+    "completion_tokens_details": {
+      "text_tokens": 162
+    }
+  },
+  "_pipeline_stage": "plan"
+}

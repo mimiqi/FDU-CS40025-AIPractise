@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-29137472-14c5-92db-bfee-a444117b1f55",
+  "object": "chat.completion",
+  "created": 1794972555,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":7,\"col_count\":5,\"header_rows\":2,\"row_labels\":[\"表头：单位名称 | 期末余额\",\"表头：账面余额 | 坏账准备 | 计提比例(%) | 计提理由\",\"新疆蓝海新能源有限公司 | 10,529,762.03 | 5,264,881.02 | 50.00 | 逾期涉诉，已强制执行冻结资金\",\"新疆海联三邦投资有限公司 | 1,987,509.80 | 1,987,509.80 | 100.00 | 预计无法收回\",\"昌吉市御足堂康体有限公司 | 38,095.24 | 38,095.24 | 100.00 | 预计无法收回\",\"昌吉市金海快捷宾馆 | 295,640.38 | 295,640.38 | 100.00 | 预计无法收回\",\"合计 | 12,851,007.45 | 7,586,126.44 | 59.03 |\"],\"column_labels\":[\"单位名称\",\"账面余额\",\"坏账准备\",\"计提比例(%)\",\"计提理由\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6893,
+    "total_tokens": 7189,
+    "completion_tokens": 296,
+    "prompt_tokens_details": {
+      "cached_tokens": 5376,
+      "image_tokens": 6208,
+      "text_tokens": 685
+    },
+    "completion_tokens_details": {
+      "text_tokens": 296
+    }
+  },
+  "_pipeline_stage": "plan"
+}

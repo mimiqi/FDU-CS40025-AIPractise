@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-0608ed6c-0db3-9bb7-be7a-6d768177c177",
+  "object": "chat.completion",
+  "created": 1794982168,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"header_rows\":2,\"row_labels\":[\"Before Perturb / After Perturb\",\"dev test testsimple testcomplex testsmall | test testsimple testcomplex testsmall\",\"Eisenschlos et al. (2020)\",\"Eisenschlos et al. (2021)\",\"TAPASBASE\",\"TABLEFORMERBASE\",\"TAPASLARGE\",\"TABLEFORMERLARGE\",\"TAPASBASE inter\",\"TABLEFORMERBASE inter\",\"TAPASLARGE inter\",\"TABLEFORMERLARGE inter\"],\"column_labels\":[\"Model\",\"Before Perturb dev\",\"Before Perturb test\",\"Before Perturb testsimple\",\"Before Perturb testcomplex\",\"Before Perturb testsmall\",\"After Perturb test\",\"After Perturb testsimple\",\"After Perturb testcomplex\",\"After Perturb testsmall\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3426,
+    "total_tokens": 3594,
+    "completion_tokens": 168,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 322
+    },
+    "completion_tokens_details": {
+      "text_tokens": 168
+    }
+  },
+  "_pipeline_stage": "plan_v2"
+}

@@ -1,0 +1,229 @@
+{
+  "32": {
+    "file": "006.pdf",
+    "question": "坏账表中，恢复前2行和第一列的表格结构",
+    "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+    "kind": "pdf",
+    "table": "p1t3",
+    "top_rows": 2,
+    "left_cols": 1,
+    "evidence": "006.pdf 第1页“按坏账准备计提方法分类披露”下第一张表以期末余额为表头，共7行6列。类别跨3行，前2行与第一列采用并集。"
+  },
+  "599": {
+    "file": "063.pdf",
+    "question": "请恢复 63.pdf 中“Table 1 catchment site characteristics”的表头行结构。",
+    "source_sha256": "8e6caf836c84a37e7ff64dc584367d2ac9bea51b5b47c29be05dc242a61e4114",
+    "kind": "reviewed_grid",
+    "row_count": 11,
+    "col_count": 11,
+    "merges": [],
+    "top_rows": 1,
+    "left_cols": 0,
+    "labels": [
+      [
+        0,
+        0,
+        ""
+      ],
+      [
+        0,
+        1,
+        "Area (ha)"
+      ],
+      [
+        0,
+        2,
+        "Species"
+      ],
+      [
+        0,
+        3,
+        "% Area planted"
+      ],
+      [
+        0,
+        4,
+        "Mean annual rainfall (mm)"
+      ],
+      [
+        0,
+        5,
+        "*Rain distrib."
+      ],
+      [
+        0,
+        6,
+        "Pre-treatment (years)"
+      ],
+      [
+        0,
+        7,
+        "Forest age (years)"
+      ],
+      [
+        0,
+        8,
+        "Mean soil depth (m)"
+      ],
+      [
+        0,
+        9,
+        "BFI"
+      ],
+      [
+        0,
+        10,
+        "Key references"
+      ]
+    ],
+    "evidence": "063.pdf 左侧 Table 1 转正后有1行表头和10条流域数据。首列只列流域名称，表头原位置为空。"
+  },
+  "619": {
+    "file": "065.pdf",
+    "question": "请恢复 65.pdf 中“盈利预测和财务指标”的表头行结构。",
+    "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "kind": "reviewed_grid",
+    "row_count": 11,
+    "col_count": 6,
+    "merges": [],
+    "top_rows": 1,
+    "left_cols": 0,
+    "labels": [
+      [
+        0,
+        0,
+        "盈利预测和财务指标"
+      ],
+      [
+        0,
+        1,
+        "2022"
+      ],
+      [
+        0,
+        2,
+        "2023"
+      ],
+      [
+        0,
+        3,
+        "2024E"
+      ],
+      [
+        0,
+        4,
+        "2025E"
+      ],
+      [
+        0,
+        5,
+        "2026E"
+      ]
+    ],
+    "evidence": "065.pdf 页面下方：1行标题兼年度列头，加10行指标到市净率(PB)。摊薄每股收益说明在底边之外。"
+  },
+  "749": {
+    "file": "078.png",
+    "question": "请恢复 78.png 中“Amazon consolidated statements of operations”的表头行结构。",
+    "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+    "kind": "reviewed_grid",
+    "row_count": 27,
+    "col_count": 4,
+    "merges": [
+      [
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        3
+      ]
+    ],
+    "top_rows": 2,
+    "left_cols": 0,
+    "labels": [
+      [
+        0,
+        0,
+        ""
+      ],
+      [
+        0,
+        1,
+        "Year Ended December 31,"
+      ],
+      [
+        1,
+        1,
+        "2015"
+      ],
+      [
+        1,
+        2,
+        "2016"
+      ],
+      [
+        1,
+        3,
+        "2017"
+      ]
+    ],
+    "evidence": "078.png 第1页：财务表有2层年份表头和25条行标签。Year Ended December 31, 左侧为空白，没有“项目”字样。"
+  },
+  "759": {
+    "file": "079.png",
+    "question": "请恢复 79.png 中“Amazon consolidated statements of cash flows”的表头行结构。",
+    "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+    "kind": "reviewed_grid",
+    "row_count": 40,
+    "col_count": 4,
+    "merges": [
+      [
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        3
+      ]
+    ],
+    "top_rows": 2,
+    "left_cols": 0,
+    "labels": [
+      [
+        0,
+        0,
+        ""
+      ],
+      [
+        0,
+        1,
+        "Year Ended December 31,"
+      ],
+      [
+        1,
+        1,
+        "2015"
+      ],
+      [
+        1,
+        2,
+        "2016"
+      ],
+      [
+        1,
+        3,
+        "2017"
+      ]
+    ],
+    "evidence": "079.png 第1页：财务表有2层年份表头和38条逻辑行。两处长行名换行仍各算1行，年份表头左侧为空。"
+  }
+}

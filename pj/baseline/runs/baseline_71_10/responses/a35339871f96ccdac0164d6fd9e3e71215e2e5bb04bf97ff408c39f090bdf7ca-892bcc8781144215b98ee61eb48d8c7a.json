@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-276ecb9b-a9a8-9ca1-a670-e7ac6b026b08",
+  "object": "chat.completion",
+  "created": 1794972801,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":17,\"col_count\":12,\"header_rows\":3,\"row_labels\":[\"Company / Pro Forma Capitalization Table / Prepared by Yourname / Date (Top Header Block)\",\"Common Stock / Investor Rounds / Exit (Group Headers)\",\"Founders' Shares / Stock Options / Round 1 / Round 2 / $20,000,000 / Multiple (Sub-headers)\",\"Shares / % / Shares / % / $ / Shares / % / $ / Shares / % / (Empty) / (Empty) (Leaf Headers)\",\"Common\",\"Founders\",\"Founder 1\",\"Founder 2\",\"Total Founders\",\"Stock Options\",\"Total Common\",\"Investor Rounds\",\"Round 1\",\"Total Round 1\",\"Round 2\",\"Total Round 2\",\"Total Investor Rounds\",\"Total\",\"Pre-money Valuation\",\"Post-money Valuation\"],\"column_labels\":[\"Row Labels\",\"Founders' Shares: Shares\",\"Founders' Shares: %\",\"Stock Options: Shares\",\"Stock Options: %\",\"Round 1: $\",\"Round 1: Shares\",\"Round 1: %\",\"Round 2: $\",\"Round 2: Shares\",\"Round 2: %\",\"Exit: Value\",\"Exit: Multiple\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1186,
+    "total_tokens": 1441,
+    "completion_tokens": 255,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 842,
+      "text_tokens": 344
+    },
+    "completion_tokens_details": {
+      "text_tokens": 255
+    }
+  },
+  "_pipeline_stage": "plan"
+}

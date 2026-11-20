@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "329",
+    "q02": "330",
+    "q03": "331",
+    "q04": "332",
+    "q05": "333",
+    "q06": "334",
+    "q07": "335",
+    "q08": "336",
+    "q09": "337",
+    "q10": "338"
+  },
+  "response": {
+    "id": "chatcmpl-761351e6-5c7a-91ac-ab31-a8639abf4839",
+    "object": "chat.completion",
+    "created": 1795087218,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"员工信息表\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"页面顶部标题：员工信息表\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"中文\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"表头及主要内容均为中文，如“姓名”、“身份证号”、“联系方式”等\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": 8,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"底部“任职记录”子表列数最多，包含起始日期、结束日期、职位、职级、所在部门、所属公司、时任主管、备注共8列\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"姓名\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"主表第一行最左侧字段名为“姓名”\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"备注\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"底部“任职记录”子表最右侧列名为“备注”，为全表最右边界\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"王嵩\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"基本信息区第一行，“姓名”对应值为“王嵩”\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"WS WANG SONG\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"基本信息区第一行，“姓名拼音”对应值为“WS WANG SONG”\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"男\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"基本信息区第二行，“性别”对应值为“男”\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": \"2000-04-03\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"基本信息区第七行，“出生日期”对应值为“2000-04-03”\"\n    }\n  },\n  {\n    \"key\": \"q10\",\n    \"answer\": [\n      \"13902167523\",\n      \"wangsong@wuyuan.com\",\n      \"重庆因瀚信息技术有限公司\",\n      \"5\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"联系方式区手机：13902167523，电子邮件：wangsong@wuyuan.com；任职信息区入职公司：重庆因瀚信息技术有限公司，职级：5\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5288,
+      "total_tokens": 6104,
+      "completion_tokens": 816,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 761,
+        "text_tokens": 4527
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

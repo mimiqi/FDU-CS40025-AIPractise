@@ -1,0 +1,1555 @@
+{
+  "checked_questions": 14,
+  "counts": {
+    "agrees": 13,
+    "multiple_results": 1
+  },
+  "review_ids": [
+    "817"
+  ],
+  "submission_sha256": "738b80e8e7f4d0bab7dc6b7a4893975ca304355d51782bbd296ee4cd83656c69",
+  "layout_sha256": "b6c979d68d58b19563a2e7f9fd28b34f24098a0d1a899c3df624d1ad30f0986e",
+  "api_requests": 0,
+  "report": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\offline\\ranking_source_audit_738b80e8e7f4.json",
+  "results": [
+    {
+      "id": "47",
+      "file": "006.pdf",
+      "question": "单项计提坏账准备表，坏账准备最高的是哪家公司?",
+      "submitted": "新疆蓝海新能源有限公司",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "page": 2,
+      "operation": "max",
+      "kind": "pdf_native",
+      "status": "agrees",
+      "source_answer": "新疆蓝海新能源有限公司",
+      "matched_indexes": [
+        0
+      ],
+      "operands": [
+        {
+          "label": "新疆蓝海新能源有限公司",
+          "y": 331.9,
+          "metric_cell": [
+            546,
+            618,
+            "5,264,881.02"
+          ],
+          "amount": "5264881.02"
+        },
+        {
+          "label": "新疆海联三邦投资有限公司",
+          "y": 356.4,
+          "metric_cell": [
+            546,
+            618,
+            "1,987,509.80"
+          ],
+          "amount": "1987509.80"
+        },
+        {
+          "label": "昌吉市御足堂康体有限公司",
+          "y": 377.2,
+          "metric_cell": [
+            563,
+            618,
+            "38,095.24"
+          ],
+          "amount": "38095.24"
+        },
+        {
+          "label": "昌吉市金海快捷宾馆",
+          "y": 397.9,
+          "metric_cell": [
+            556,
+            618,
+            "295,640.38"
+          ],
+          "amount": "295640.38"
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "file": "007.pdf",
+      "question": "固定资产期末账面价值最高的资产类别是什么？",
+      "submitted": "管网设备",
+      "source_sha256": "9b406186166cb81c1b57492688a0aa7ff70ebbf60d1d7fc568f85750fee6d189",
+      "page": 2,
+      "operation": "max",
+      "kind": "pdf_native",
+      "status": "agrees",
+      "source_answer": "管网设备",
+      "matched_indexes": [
+        1
+      ],
+      "operands": [
+        {
+          "label": "房屋及建筑物",
+          "y": 853.7,
+          "metric_cell": [
+            240,
+            326,
+            "161,545,571.17"
+          ],
+          "amount": "161545571.17"
+        },
+        {
+          "label": "管网设备",
+          "y": 853.7,
+          "metric_cell": [
+            367,
+            453,
+            "429,265,075.91"
+          ],
+          "amount": "429265075.91"
+        },
+        {
+          "label": "机器设备",
+          "y": 853.7,
+          "metric_cell": [
+            474,
+            560,
+            "224,837,402.61"
+          ],
+          "amount": "224837402.61"
+        },
+        {
+          "label": "运输工具",
+          "y": 853.7,
+          "metric_cell": [
+            595,
+            668,
+            "6,325,800.60"
+          ],
+          "amount": "6325800.60"
+        },
+        {
+          "label": "办公电子及其他设备",
+          "y": 853.7,
+          "metric_cell": [
+            703,
+            775,
+            "6,157,921.76"
+          ],
+          "amount": "6157921.76"
+        }
+      ]
+    },
+    {
+      "id": "219",
+      "file": "023.png",
+      "question": "就诊次数最多的城市，患病率是多少？",
+      "submitted": "36.6",
+      "source_sha256": "137b7a2d06df847dfa2e8ed6d6d0ca97b68a255941ced36e170abffa1b280865",
+      "page": 1,
+      "operation": "max",
+      "kind": "image_ocr",
+      "ocr_sha256": "9b933d6de385eba02616bb5f1b9b360c0778ce7d36d793b4b9788a71e43e4ccc",
+      "status": "agrees",
+      "source_answer": "36.6",
+      "matched_indexes": [
+        9
+      ],
+      "operands": [
+        {
+          "label": null,
+          "y": 132.5,
+          "metric_cell": [
+            220,
+            239,
+            "9"
+          ],
+          "amount": "9",
+          "related_cell": [
+            779,
+            822,
+            "22.2"
+          ]
+        },
+        {
+          "label": null,
+          "y": 163.0,
+          "metric_cell": [
+            216,
+            243,
+            "11"
+          ],
+          "amount": "11",
+          "related_cell": [
+            779,
+            822,
+            "18.2"
+          ]
+        },
+        {
+          "label": null,
+          "y": 193.5,
+          "metric_cell": [
+            221,
+            238,
+            "4"
+          ],
+          "amount": "4",
+          "related_cell": [
+            783,
+            818,
+            "0.0"
+          ]
+        },
+        {
+          "label": null,
+          "y": 224.5,
+          "metric_cell": [
+            215,
+            243,
+            "11"
+          ],
+          "amount": "11",
+          "related_cell": [
+            778,
+            824,
+            "45.5"
+          ]
+        },
+        {
+          "label": null,
+          "y": 261.0,
+          "metric_cell": [
+            210,
+            249,
+            "872"
+          ],
+          "amount": "872",
+          "related_cell": [
+            778,
+            823,
+            "42.6"
+          ]
+        },
+        {
+          "label": null,
+          "y": 307.5,
+          "metric_cell": [
+            206,
+            252,
+            "3159"
+          ],
+          "amount": "3159",
+          "related_cell": [
+            779,
+            823,
+            "38.8"
+          ]
+        },
+        {
+          "label": null,
+          "y": 346.5,
+          "metric_cell": [
+            220,
+            239,
+            "3"
+          ],
+          "amount": "3",
+          "related_cell": [
+            783,
+            818,
+            "0.0"
+          ]
+        },
+        {
+          "label": null,
+          "y": 383.5,
+          "metric_cell": [
+            210,
+            250,
+            "258"
+          ],
+          "amount": "258",
+          "related_cell": [
+            779,
+            823,
+            "29.8"
+          ]
+        },
+        {
+          "label": null,
+          "y": 429.0,
+          "metric_cell": [
+            210,
+            250,
+            "164"
+          ],
+          "amount": "164",
+          "related_cell": [
+            779,
+            822,
+            "31.1"
+          ]
+        },
+        {
+          "label": null,
+          "y": 475.0,
+          "metric_cell": [
+            206,
+            252,
+            "6652"
+          ],
+          "amount": "6652",
+          "related_cell": [
+            779,
+            823,
+            "36.6"
+          ]
+        },
+        {
+          "label": null,
+          "y": 520.0,
+          "metric_cell": [
+            206,
+            253,
+            "1037"
+          ],
+          "amount": "1037",
+          "related_cell": [
+            778,
+            824,
+            "50.2"
+          ]
+        },
+        {
+          "label": null,
+          "y": 558.5,
+          "metric_cell": [
+            215,
+            245,
+            "28"
+          ],
+          "amount": "28",
+          "related_cell": [
+            778,
+            824,
+            "21.4"
+          ]
+        },
+        {
+          "label": null,
+          "y": 595.5,
+          "metric_cell": [
+            210,
+            250,
+            "836"
+          ],
+          "amount": "836",
+          "related_cell": [
+            778,
+            822,
+            "17.3"
+          ]
+        },
+        {
+          "label": null,
+          "y": 641.0,
+          "metric_cell": [
+            211,
+            250,
+            "790"
+          ],
+          "amount": "790",
+          "related_cell": [
+            779,
+            823,
+            "35.7"
+          ]
+        },
+        {
+          "label": null,
+          "y": 687.0,
+          "metric_cell": [
+            205,
+            254,
+            "2547"
+          ],
+          "amount": "2547",
+          "related_cell": [
+            779,
+            823,
+            "28.4"
+          ]
+        },
+        {
+          "label": null,
+          "y": 732.0,
+          "metric_cell": [
+            205,
+            253,
+            "2061"
+          ],
+          "amount": "2061",
+          "related_cell": [
+            779,
+            823,
+            "35.4"
+          ]
+        },
+        {
+          "label": null,
+          "y": 770.5,
+          "metric_cell": [
+            215,
+            245,
+            "34"
+          ],
+          "amount": "34",
+          "related_cell": [
+            778,
+            824,
+            "26.5"
+          ]
+        },
+        {
+          "label": null,
+          "y": 808.5,
+          "metric_cell": [
+            210,
+            250,
+            "127"
+          ],
+          "amount": "127",
+          "related_cell": [
+            779,
+            822,
+            "44.9"
+          ]
+        },
+        {
+          "label": null,
+          "y": 853.5,
+          "metric_cell": [
+            206,
+            252,
+            "1361"
+          ],
+          "amount": "1361",
+          "related_cell": [
+            779,
+            822,
+            "24.7"
+          ]
+        },
+        {
+          "label": null,
+          "y": 899.5,
+          "metric_cell": [
+            211,
+            250,
+            "860"
+          ],
+          "amount": "860",
+          "related_cell": [
+            779,
+            822,
+            "28.1"
+          ]
+        },
+        {
+          "label": null,
+          "y": 936.5,
+          "metric_cell": [
+            221,
+            238,
+            "3"
+          ],
+          "amount": "3",
+          "related_cell": [
+            778,
+            823,
+            "33.3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "557",
+      "file": "058.pdf",
+      "question": "请判断 AGIEval (EM) 三个模型中分数最高的模型名称。",
+      "submitted": "DeepSeek-V4-Pro Base",
+      "source_sha256": "e912aa0906e21cc5be7f4f752bf605bc0f2a9cad8566fea37a343bd572c06775",
+      "page": 1,
+      "operation": "max",
+      "kind": "pdf_native",
+      "status": "agrees",
+      "source_answer": "DeepSeek-V4-Pro Base",
+      "matched_indexes": [
+        2
+      ],
+      "operands": [
+        {
+          "label": "DeepSeek-V3.2 Base",
+          "y": 269.1,
+          "metric_cell": [
+            512,
+            539,
+            "80.1"
+          ],
+          "amount": "80.1"
+        },
+        {
+          "label": "DeepSeek-V4-Flash Base",
+          "y": 269.1,
+          "metric_cell": [
+            647,
+            673,
+            "82.6"
+          ],
+          "amount": "82.6"
+        },
+        {
+          "label": "DeepSeek-V4-Pro Base",
+          "y": 269.1,
+          "metric_cell": [
+            790,
+            816,
+            "83.1"
+          ],
+          "amount": "83.1"
+        }
+      ]
+    },
+    {
+      "id": "567",
+      "file": "059.pdf",
+      "question": "请找出 Apex (Pass@1) 六个模型中的最高分。",
+      "submitted": "60.9",
+      "source_sha256": "bddd7af90f61c3025aab95b5e1c842ed31e8dc386412a4def25852019e8299c2",
+      "page": 1,
+      "operation": "max",
+      "kind": "pdf_native",
+      "status": "agrees",
+      "source_answer": "60.9",
+      "matched_indexes": [
+        2
+      ],
+      "operands": [
+        {
+          "label": "Apex (Pass@1)",
+          "y": 353.0,
+          "metric_cell": [
+            373,
+            404,
+            "34.5"
+          ],
+          "amount": "34.5"
+        },
+        {
+          "label": "Apex (Pass@1)",
+          "y": 353.0,
+          "metric_cell": [
+            446,
+            476,
+            "54.1"
+          ],
+          "amount": "54.1"
+        },
+        {
+          "label": "Apex (Pass@1)",
+          "y": 353.0,
+          "metric_cell": [
+            544,
+            575,
+            "60.9"
+          ],
+          "amount": "60.9"
+        },
+        {
+          "label": "Apex (Pass@1)",
+          "y": 353.0,
+          "metric_cell": [
+            649,
+            680,
+            "24.0"
+          ],
+          "amount": "24.0"
+        },
+        {
+          "label": "Apex (Pass@1)",
+          "y": 353.0,
+          "metric_cell": [
+            730,
+            761,
+            "11.5"
+          ],
+          "amount": "11.5"
+        },
+        {
+          "label": "Apex (Pass@1)",
+          "y": 353.0,
+          "metric_cell": [
+            817,
+            848,
+            "38.3"
+          ],
+          "amount": "38.3"
+        }
+      ]
+    },
+    {
+      "id": "587",
+      "file": "061.pdf",
+      "question": "请找出 Everyday Writing 已列子类中 DS% 最高的子类。",
+      "submitted": "Review (介绍评价)",
+      "source_sha256": "6d49335e03a4fcc5f301e3dd7e9dea0cc540fc7490d99813430eea95f59ed2aa",
+      "page": 1,
+      "operation": "max",
+      "kind": "pdf_native",
+      "status": "agrees",
+      "source_answer": "Review (介绍评价)",
+      "matched_indexes": [
+        3
+      ],
+      "operands": [
+        {
+          "label": "Congratulatory (祝贺文本)",
+          "y": 505.1,
+          "metric_cell": [
+            742,
+            780,
+            "53.47"
+          ],
+          "amount": "53.47"
+        },
+        {
+          "label": "Communication (沟通回复)",
+          "y": 519.4,
+          "metric_cell": [
+            742,
+            780,
+            "71.00"
+          ],
+          "amount": "71.00"
+        },
+        {
+          "label": "Reflection (心得感想)",
+          "y": 533.7,
+          "metric_cell": [
+            742,
+            780,
+            "75.56"
+          ],
+          "amount": "75.56"
+        },
+        {
+          "label": "Review (介绍评价)",
+          "y": 547.9,
+          "metric_cell": [
+            742,
+            780,
+            "80.00"
+          ],
+          "amount": "80.00"
+        },
+        {
+          "label": "Comment (评论)",
+          "y": 562.1,
+          "metric_cell": [
+            742,
+            780,
+            "77.27"
+          ],
+          "amount": "77.27"
+        }
+      ]
+    },
+    {
+      "id": "597",
+      "file": "062.pdf",
+      "question": "请找出指令遵循 DS% 低于 30% 的已列子类名称。",
+      "submitted": "Lyrics (歌词)",
+      "source_sha256": "c057c53f4b9d73e25132da6704a03e58a1c932d0eb645da6bf3e47c8a631b210",
+      "page": 1,
+      "operation": "below",
+      "kind": "pdf_native",
+      "status": "agrees",
+      "source_answer": "Lyrics (歌词)",
+      "matched_indexes": [
+        10
+      ],
+      "operands": [
+        {
+          "label": "Fiction (小说故事)",
+          "y": 272.9,
+          "metric_cell": [
+            503,
+            537,
+            "60.58"
+          ],
+          "amount": "60.58"
+        },
+        {
+          "label": "General Fiction (泛小说故事)",
+          "y": 285.9,
+          "metric_cell": [
+            503,
+            537,
+            "55.67"
+          ],
+          "amount": "55.67"
+        },
+        {
+          "label": "Fan Fiction (同人文)",
+          "y": 299.0,
+          "metric_cell": [
+            503,
+            537,
+            "62.32"
+          ],
+          "amount": "62.32"
+        },
+        {
+          "label": "General Fan Fic. (泛同人文)",
+          "y": 312.0,
+          "metric_cell": [
+            503,
+            537,
+            "54.95"
+          ],
+          "amount": "54.95"
+        },
+        {
+          "label": "Narrative (记叙文)",
+          "y": 325.0,
+          "metric_cell": [
+            503,
+            537,
+            "67.25"
+          ],
+          "amount": "67.25"
+        },
+        {
+          "label": "General Prose (泛散文)",
+          "y": 338.0,
+          "metric_cell": [
+            503,
+            537,
+            "66.94"
+          ],
+          "amount": "66.94"
+        },
+        {
+          "label": "Prose (散文)",
+          "y": 351.0,
+          "metric_cell": [
+            503,
+            537,
+            "66.07"
+          ],
+          "amount": "66.07"
+        },
+        {
+          "label": "Writing Style (文笔)",
+          "y": 364.0,
+          "metric_cell": [
+            503,
+            537,
+            "72.32"
+          ],
+          "amount": "72.32"
+        },
+        {
+          "label": "Classical Poetry (古诗文)",
+          "y": 377.1,
+          "metric_cell": [
+            503,
+            537,
+            "50.00"
+          ],
+          "amount": "50.00"
+        },
+        {
+          "label": "Modern Poetry (现代诗)",
+          "y": 390.1,
+          "metric_cell": [
+            503,
+            537,
+            "53.49"
+          ],
+          "amount": "53.49"
+        },
+        {
+          "label": "Lyrics (歌词)",
+          "y": 403.1,
+          "metric_cell": [
+            503,
+            537,
+            "26.67"
+          ],
+          "amount": "26.67"
+        },
+        {
+          "label": "Literary Appreciation (赏析)",
+          "y": 416.1,
+          "metric_cell": [
+            503,
+            537,
+            "74.07"
+          ],
+          "amount": "74.07"
+        },
+        {
+          "label": "General Argument. (泛议论文)",
+          "y": 429.1,
+          "metric_cell": [
+            503,
+            537,
+            "62.50"
+          ],
+          "amount": "62.50"
+        },
+        {
+          "label": "General Narrative (泛记叙文)",
+          "y": 442.1,
+          "metric_cell": [
+            503,
+            537,
+            "47.83"
+          ],
+          "amount": "47.83"
+        },
+        {
+          "label": "General Classical (泛古文诗歌)",
+          "y": 455.2,
+          "metric_cell": [
+            503,
+            537,
+            "55.56"
+          ],
+          "amount": "55.56"
+        },
+        {
+          "label": "Creative Writing (创意写作)",
+          "y": 468.2,
+          "metric_cell": [
+            503,
+            537,
+            "33.33"
+          ],
+          "amount": "33.33"
+        },
+        {
+          "label": "Argumentative (议论文)",
+          "y": 481.2,
+          "metric_cell": [
+            495,
+            537,
+            "100.00"
+          ],
+          "amount": "100.00"
+        },
+        {
+          "label": "General Mod. Poetry (泛现代诗)",
+          "y": 494.2,
+          "metric_cell": [
+            503,
+            537,
+            "50.00"
+          ],
+          "amount": "50.00"
+        }
+      ]
+    },
+    {
+      "id": "657",
+      "file": "068.pdf",
+      "question": "请找出 WTQ 表中 test 最高的模型。",
+      "submitted": "TABLEFORMERLARGE inter-sqa",
+      "source_sha256": "0a12df1990402a3f95884b2fa59362e0f30a95fc31a0c18e2f27e7726692a613",
+      "page": 1,
+      "operation": "max",
+      "kind": "pdf_native",
+      "status": "agrees",
+      "source_answer": "TABLEFORMERLARGE inter-sqa",
+      "matched_indexes": [
+        9
+      ],
+      "operands": [
+        {
+          "label": "Herzig et al. (2020)",
+          "y": 384.8,
+          "metric_cell": [
+            417,
+            443,
+            "48.8"
+          ],
+          "amount": "48.8"
+        },
+        {
+          "label": "Eisenschlos et al. (2021)",
+          "y": 396.6,
+          "metric_cell": [
+            417,
+            443,
+            "51.5"
+          ],
+          "amount": "51.5"
+        },
+        {
+          "label": "TAPASBASE",
+          "y": 414.4,
+          "metric_cell": [
+            417,
+            443,
+            "24.1"
+          ],
+          "amount": "24.1"
+        },
+        {
+          "label": "TABLEFORMERBASE",
+          "y": 427.1,
+          "metric_cell": [
+            417,
+            443,
+            "34.8"
+          ],
+          "amount": "34.8"
+        },
+        {
+          "label": "TAPASLARGE",
+          "y": 445.7,
+          "metric_cell": [
+            417,
+            443,
+            "41.7"
+          ],
+          "amount": "41.7"
+        },
+        {
+          "label": "TABLEFORMERLARGE",
+          "y": 457.5,
+          "metric_cell": [
+            417,
+            443,
+            "43.9"
+          ],
+          "amount": "43.9"
+        },
+        {
+          "label": "TAPASBASE inter-sqa",
+          "y": 476.1,
+          "metric_cell": [
+            417,
+            443,
+            "45.1"
+          ],
+          "amount": "45.1"
+        },
+        {
+          "label": "TABLEFORMERBASE inter-sqa",
+          "y": 488.0,
+          "metric_cell": [
+            417,
+            443,
+            "46.5"
+          ],
+          "amount": "46.5"
+        },
+        {
+          "label": "TAPASLARGE inter-sqa",
+          "y": 506.6,
+          "metric_cell": [
+            417,
+            443,
+            "50.4"
+          ],
+          "amount": "50.4"
+        },
+        {
+          "label": "TABLEFORMERLARGE inter-sqa",
+          "y": 518.4,
+          "metric_cell": [
+            417,
+            443,
+            "52.6"
+          ],
+          "amount": "52.6"
+        }
+      ]
+    },
+    {
+      "id": "667",
+      "file": "069.pdf",
+      "question": "请找出表中 VP 最高的模型。",
+      "submitted": "TAPASLARGE",
+      "source_sha256": "c768e1c1d84f899604e06b2e441889cae6fd9d161dfdb15258a7fb601327c035",
+      "page": 1,
+      "operation": "max",
+      "kind": "pdf_native",
+      "status": "agrees",
+      "source_answer": "TAPASLARGE",
+      "matched_indexes": [
+        2
+      ],
+      "operands": [
+        {
+          "label": "TAPASBASE",
+          "y": 172.7,
+          "metric_cell": [
+            829,
+            859,
+            "14.0%"
+          ],
+          "amount": "14.0%"
+        },
+        {
+          "label": "TABLEFORMERBASE",
+          "y": 182.2,
+          "metric_cell": [
+            831,
+            857,
+            "0.2%"
+          ],
+          "amount": "0.2%"
+        },
+        {
+          "label": "TAPASLARGE",
+          "y": 198.4,
+          "metric_cell": [
+            829,
+            859,
+            "15.1%"
+          ],
+          "amount": "15.1%"
+        },
+        {
+          "label": "TABLEFORMERLARGE",
+          "y": 207.9,
+          "metric_cell": [
+            831,
+            857,
+            "0.1%"
+          ],
+          "amount": "0.1%"
+        },
+        {
+          "label": "TAPASBASE inter",
+          "y": 224.2,
+          "metric_cell": [
+            829,
+            859,
+            "14.3%"
+          ],
+          "amount": "14.3%"
+        },
+        {
+          "label": "TABLEFORMERBASE inter",
+          "y": 233.6,
+          "metric_cell": [
+            831,
+            857,
+            "0.1%"
+          ],
+          "amount": "0.1%"
+        },
+        {
+          "label": "TAPASLARGE inter",
+          "y": 249.9,
+          "metric_cell": [
+            829,
+            859,
+            "10.8%"
+          ],
+          "amount": "10.8%"
+        },
+        {
+          "label": "TABLEFORMERLARGE inter",
+          "y": 259.3,
+          "metric_cell": [
+            831,
+            857,
+            "0.1%"
+          ],
+          "amount": "0.1%"
+        }
+      ]
+    },
+    {
+      "id": "677",
+      "file": "070.pdf",
+      "question": "请找出 FPS 最高的方法。",
+      "submitted": "Our Method",
+      "source_sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+      "page": 1,
+      "operation": "max",
+      "kind": "pdf_native",
+      "status": "agrees",
+      "source_answer": "Our Method",
+      "matched_indexes": [
+        0
+      ],
+      "operands": [
+        {
+          "label": "Our Method",
+          "y": 303.1,
+          "metric_cell": [
+            834,
+            847,
+            "90"
+          ],
+          "amount": "90"
+        },
+        {
+          "label": "CostFilter [10]",
+          "y": 314.9,
+          "metric_cell": [
+            834,
+            847,
+            "24"
+          ],
+          "amount": "24"
+        },
+        {
+          "label": "FastBilateral [7]",
+          "y": 326.7,
+          "metric_cell": [
+            834,
+            847,
+            "21"
+          ],
+          "amount": "21"
+        },
+        {
+          "label": "RealtimeBFV [8]",
+          "y": 338.5,
+          "metric_cell": [
+            834,
+            847,
+            "46"
+          ],
+          "amount": "46"
+        },
+        {
+          "label": "RealtimeBP [21]",
+          "y": 350.4,
+          "metric_cell": [
+            837,
+            843,
+            "8"
+          ],
+          "amount": "8"
+        },
+        {
+          "label": "ESAW [6]",
+          "y": 362.2,
+          "metric_cell": [
+            834,
+            847,
+            "79"
+          ],
+          "amount": "79"
+        },
+        {
+          "label": "RealTimeGPU [5]",
+          "y": 374.0,
+          "metric_cell": [
+            834,
+            847,
+            "21"
+          ],
+          "amount": "21"
+        },
+        {
+          "label": "DCBGrid [19]",
+          "y": 385.8,
+          "metric_cell": [
+            834,
+            847,
+            "10"
+          ],
+          "amount": "10"
+        }
+      ]
+    },
+    {
+      "id": "678",
+      "file": "070.pdf",
+      "question": "请计算表中 Error 最低值和最高值的差值。",
+      "submitted": "5.35",
+      "source_sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+      "page": 1,
+      "operation": "range",
+      "kind": "pdf_native",
+      "status": "agrees",
+      "source_answer": "5.35",
+      "matched_indexes": [
+        1,
+        7
+      ],
+      "operands": [
+        {
+          "label": "Our Method",
+          "y": 303.1,
+          "metric_cell": [
+            874,
+            897,
+            "6.20"
+          ],
+          "amount": "6.20"
+        },
+        {
+          "label": "CostFilter [10]",
+          "y": 314.9,
+          "metric_cell": [
+            874,
+            897,
+            "5.55"
+          ],
+          "amount": "5.55"
+        },
+        {
+          "label": "FastBilateral [7]",
+          "y": 326.7,
+          "metric_cell": [
+            874,
+            897,
+            "7.31"
+          ],
+          "amount": "7.31"
+        },
+        {
+          "label": "RealtimeBFV [8]",
+          "y": 338.5,
+          "metric_cell": [
+            874,
+            897,
+            "7.65"
+          ],
+          "amount": "7.65"
+        },
+        {
+          "label": "RealtimeBP [21]",
+          "y": 350.4,
+          "metric_cell": [
+            874,
+            897,
+            "7.69"
+          ],
+          "amount": "7.69"
+        },
+        {
+          "label": "ESAW [6]",
+          "y": 362.2,
+          "metric_cell": [
+            874,
+            897,
+            "8.21"
+          ],
+          "amount": "8.21"
+        },
+        {
+          "label": "RealTimeGPU [5]",
+          "y": 374.0,
+          "metric_cell": [
+            874,
+            897,
+            "9.82"
+          ],
+          "amount": "9.82"
+        },
+        {
+          "label": "DCBGrid [19]",
+          "y": 385.8,
+          "metric_cell": [
+            871,
+            900,
+            "10.90"
+          ],
+          "amount": "10.90"
+        }
+      ]
+    },
+    {
+      "id": "808",
+      "file": "083.png",
+      "question": "请找出 %age 最高的表单名称。",
+      "submitted": "Breast pathology",
+      "source_sha256": "2d3b32ae900621eb61e53d4bf6e8dcd82dd7bf92c621e1d190405ab673e47a06",
+      "page": 1,
+      "operation": "max",
+      "kind": "image_ocr",
+      "ocr_sha256": "6a95ab03a64fd8d809f03235f375381aebc52643ffc02a52f97aa62dadcf68b3",
+      "status": "agrees",
+      "source_answer": "Breast pathology",
+      "matched_indexes": [
+        0
+      ],
+      "operands": [
+        {
+          "label": "Breast pathology",
+          "y": 385.0,
+          "metric_cell": [
+            808,
+            854,
+            "0.53"
+          ],
+          "amount": "0.53"
+        },
+        {
+          "label": "Clinical follow-up",
+          "y": 461.0,
+          "metric_cell": [
+            808,
+            854,
+            "0.01"
+          ],
+          "amount": "0.01"
+        },
+        {
+          "label": "Patient consent",
+          "y": 566.5,
+          "metric_cell": [
+            808,
+            854,
+            "0.26"
+          ],
+          "amount": "0.26"
+        },
+        {
+          "label": "Demographics",
+          "y": 721.0,
+          "metric_cell": [
+            808,
+            854,
+            "0.13"
+          ],
+          "amount": "0.13"
+        },
+        {
+          "label": "Specimen accession",
+          "y": 792.5,
+          "metric_cell": [
+            809,
+            853,
+            "0.34"
+          ],
+          "amount": "0.34"
+        }
+      ]
+    },
+    {
+      "id": "817",
+      "file": "084.png",
+      "question": "请找出可见行中 Resistance index 最高的化学品。",
+      "submitted": "Stearalkonium Chloride",
+      "source_sha256": "8bf8dc5e4b87f0a5aea44f4813ec2af5b9fe42bc428ab0971588e281d5eafb98",
+      "page": 1,
+      "operation": "max",
+      "kind": "image_ocr",
+      "ocr_sha256": "f110994ff61a44f046dd2f16a8480e77c282741e432172e0da793f418b8bf393",
+      "status": "multiple_results",
+      "source_answer": null,
+      "matched_indexes": [
+        7,
+        12
+      ],
+      "operands": [
+        {
+          "label": "Ammonium Persulfate",
+          "y": 269.5,
+          "metric_cell": [
+            413,
+            448,
+            "0.4435"
+          ],
+          "amount": "0.4435"
+        },
+        {
+          "label": "Caustic Potash",
+          "y": 309.5,
+          "metric_cell": [
+            413,
+            447,
+            "0.7622"
+          ],
+          "amount": "0.7622"
+        },
+        {
+          "label": "Dimethylaminopropylamino",
+          "y": 349.0,
+          "metric_cell": [
+            413,
+            448,
+            "0.4630"
+          ],
+          "amount": "0.4630"
+        },
+        {
+          "label": "Mono Ammonium Phosphate",
+          "y": 389.0,
+          "metric_cell": [
+            412,
+            447,
+            "0.5171"
+          ],
+          "amount": "0.5171"
+        },
+        {
+          "label": "Ferric Nitrate",
+          "y": 429.0,
+          "metric_cell": [
+            413,
+            448,
+            "0.1131"
+          ],
+          "amount": "0.1131"
+        },
+        {
+          "label": "n-Pentane",
+          "y": 470.0,
+          "metric_cell": [
+            413,
+            447,
+            "0.6979"
+          ],
+          "amount": "0.6979"
+        },
+        {
+          "label": "Glycol Ether PM",
+          "y": 509.5,
+          "metric_cell": [
+            413,
+            448,
+            "0.1099"
+          ],
+          "amount": "0.1099"
+        },
+        {
+          "label": "Stearalkonium Chloride",
+          "y": 549.5,
+          "metric_cell": [
+            412,
+            447,
+            "0.9658"
+          ],
+          "amount": "0.9658"
+        },
+        {
+          "label": "Zinc Oxide USP",
+          "y": 589.5,
+          "metric_cell": [
+            413,
+            448,
+            "0.4140"
+          ],
+          "amount": "0.4140"
+        },
+        {
+          "label": "Ortho-Dichlorobenzene",
+          "y": 629.5,
+          "metric_cell": [
+            413,
+            448,
+            "0.3720"
+          ],
+          "amount": "0.3720"
+        },
+        {
+          "label": "Ethoxylated Fatty Acid",
+          "y": 669.0,
+          "metric_cell": [
+            413,
+            448,
+            "0.5171"
+          ],
+          "amount": "0.5171"
+        },
+        {
+          "label": "Thidiazuron",
+          "y": 709.5,
+          "metric_cell": [
+            413,
+            448,
+            "0.6976"
+          ],
+          "amount": "0.6976"
+        },
+        {
+          "label": "Guar Gum",
+          "y": 749.5,
+          "metric_cell": [
+            413,
+            448,
+            "0.9658"
+          ],
+          "amount": "0.9658"
+        },
+        {
+          "label": "Phosphoric Acid 85%",
+          "y": 789.5,
+          "metric_cell": [
+            413,
+            448,
+            "0.2059"
+          ],
+          "amount": "0.2059"
+        },
+        {
+          "label": "Propylene Carbonate",
+          "y": 829.0,
+          "metric_cell": [
+            412,
+            447,
+            "0.4848"
+          ],
+          "amount": "0.4848"
+        }
+      ]
+    },
+    {
+      "id": "828",
+      "file": "085.png",
+      "question": "请找出可见汇总行中 Planned 最大的生产商。",
+      "submitted": "DowDuPont",
+      "source_sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+      "page": 1,
+      "operation": "max",
+      "kind": "image_ocr",
+      "ocr_sha256": "8dc5821a046b2dddc4042ac1afbc1967637e2cd306e6ea29aa38ddb612542b20",
+      "status": "agrees",
+      "source_answer": "DowDuPont",
+      "matched_indexes": [
+        0
+      ],
+      "operands": [
+        {
+          "label": "DowDuPont",
+          "y": 229.0,
+          "metric_cell": [
+            450,
+            484,
+            "244.97"
+          ],
+          "amount": "244.97"
+        },
+        {
+          "label": "Formosa",
+          "y": 430.0,
+          "metric_cell": [
+            450,
+            484,
+            "191.89"
+          ],
+          "amount": "191.89"
+        },
+        {
+          "label": "LG Chem.",
+          "y": 589.0,
+          "metric_cell": [
+            450,
+            484,
+            "212.62"
+          ],
+          "amount": "212.62"
+        }
+      ]
+    }
+  ]
+}

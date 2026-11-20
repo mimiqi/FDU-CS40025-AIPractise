@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "560",
+    "q02": "561",
+    "q03": "562",
+    "q04": "563",
+    "q05": "564",
+    "q06": "565",
+    "q07": "566",
+    "q08": "567",
+    "q09": "568"
+  },
+  "response": {
+    "id": "chatcmpl-a9ef4c5a-1020-966a-9e11-5da84e47039e",
+    "object": "chat.completion",
+    "created": 1795087343,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":[\"46.2\",\"45.3\",\"75.6\",\"36.9\",\"38.1\",\"57.9\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 6 SimpleQA-Verified (Pass@1) row: Opus-4.6 Max=46.2, GPT-5.4 xHigh=45.3, Gemini-3.1-Pro High=75.6, K2.6 Thinking=36.9, GLM-5.1 Thinking=38.1, DS-V4-Pro Max=57.9\"}},{\"key\":\"q02\",\"answer\":3206,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 6 Codeforces (Rating) row, DS-V4-Pro Max column = 3206\"}},{\"key\":\"q03\",\"answer\":90.2,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 6 Apex Shortlist (Pass@1) row, DS-V4-Pro Max column = 90.2\"}},{\"key\":\"q04\",\"answer\":75.1,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 6 Terminal Bench 2.0 (Acc) row, GPT-5.4 xHigh column = 75.1\"}},{\"key\":\"q05\",\"answer\":1619,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 6 GDPval-AA (Elo) row, Opus-4.6 Max column = 1619\"}},{\"key\":\"q06\",\"answer\":40.7,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 6 Toolathlon (Pass@1) row, GLM-5.1 Thinking column = 40.7\"}},{\"key\":\"q07\",\"answer\":4.2,\"calculations\":[{\"index\":null,\"expression\":\"94.3-90.1\",\"decimals\":1,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Table 6 GPQA Diamond (Pass@1): Gemini-3.1-Pro High=94.3, DS-V4-Pro Max=90.1\"}},{\"key\":\"q08\",\"answer\":60.9,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 6 Apex (Pass@1) row: 34.5, 54.1, 60.9, 24.0, 11.5, 38.3; max=60.9 (Gemini-3.1-Pro High)\"}},{\"key\":\"q09\",\"answer\":82.8,\"calculations\":[{\"index\":null,\"expression\":\"(85.9+83.2+79.3)/3\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Table 6 BrowseComp (Pass@1): Gemini-3.1-Pro High=85.9, K2.6 Thinking=83.2, GLM-5.1 Thinking=79.3\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7324,
+      "total_tokens": 8019,
+      "completion_tokens": 695,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 3104,
+        "text_tokens": 4220
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

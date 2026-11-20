@@ -1,0 +1,38 @@
+{
+  "row_count": 17,
+  "col_count": 12,
+  "header_rows": 3,
+  "row_labels": [
+    "表头行：Chemical name, International number, Vendor, Resistance index, Density, Viscosity, Freezing point, Packaging, Pack size, Unit, Price, Last update",
+    "单位行：g/m³, m²/s, °C, $",
+    "筛选控件行：文本框, 下拉菜单(All), 下拉菜单(< 1), 下拉菜单(All)等",
+    "数据行：Ammonium Persulfate, 72767-13557, DowDuPont...",
+    "数据行：Caustic Potash, 30021-15236, Formosa...",
+    "数据行：Dimethylaminopropylamino, 34781-55954, Formosa...",
+    "数据行：Mono Ammonium Phosphate, 98798-43037, Formosa...",
+    "数据行：Ferric Nitrate, 95863-88212, Formosa...",
+    "数据行：n-Pentane, 50666-16628, Formosa...",
+    "数据行：Glycol Ether PM, 58809-84513, Formosa...",
+    "数据行：Stealkonium Chloride, 75340-49550, Formosa...",
+    "数据行：Zinc Oxide USP, 29008-24845, LG Chem...",
+    "数据行：Ortho-Dichlorobenzene, data, LG Chem...",
+    "数据行：Ethoxylated Fatty Acid, 24889-74634, LG Chem...",
+    "数据行：Thidiazuron, 58946-81741, LG Chem...",
+    "数据行：Guar Gum, data, LG Chem...",
+    "数据行：Phosphoric Acid 85%, 38521-71797, LG Chem..."
+  ],
+  "column_labels": [
+    "勾选框/序号列",
+    "Chemical name (化学品名称)",
+    "International number (国际编号)",
+    "Vendor (供应商)",
+    "Resistance index (阻力指数)",
+    "Density (密度)",
+    "Viscosity (粘度)",
+    "Freezing point (凝固点)",
+    "Packaging (包装类型)",
+    "Pack size (包装规格)",
+    "Unit (单位)",
+    "Price (价格)"
+  ]
+}

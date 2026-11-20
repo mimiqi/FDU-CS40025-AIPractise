@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+runs/
+submission.xlsx
+.runtime.local.json
+tmp/
+review60/pages/
+review60/crop_cache/
+review60/astra6_work/
+review60/audit_*/
+review60/astra6_draft.json
+review60/review.html
+review60/review.model.html

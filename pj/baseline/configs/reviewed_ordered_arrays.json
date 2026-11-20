@@ -1,0 +1,156 @@
+{
+  "5": {
+    "file": "002.pdf",
+    "question": "应收账款,应收票据,应收款项融资,其他应收款项 上期末各是多少？",
+    "source_sha256": "eb85f9bfa5695951f24e7a7d6505cc00a9f3ece8dfa97c85d08d2e3d17c75165",
+    "answer": "[\"188661393.95\",\"\",\"\",\"46023324.74\"]",
+    "evidence": "第 1 页合并资产负债表期末对照列，按题干次序取应收账款、应收票据、应收款项融资、其他应收款。年初金额列对应 188,661,393.95、空、空、46,023,324.74。最后一项已用 PDF 放大图核对。"
+  },
+  "9": {
+    "file": "002.pdf",
+    "question": "本期和上期的资产合计分别是多少？",
+    "source_sha256": "eb85f9bfa5695951f24e7a7d6505cc00a9f3ece8dfa97c85d08d2e3d17c75165",
+    "answer": "[\"2794275324.10\",\"2918275906.82\"]",
+    "evidence": "第 1 页合并资产负债表最末资产总计行，期末和年初两列 OCR 分别读到 2,794,275,324.10 和 2,918,275,906.82。"
+  },
+  "17": {
+    "file": "003.pdf",
+    "question": "本期和上期，信用减值损失分别是多少？",
+    "source_sha256": "be5874f100e8690b553159a1eaaf9a60371436d9fe0efaaa64a12f2b8c960d7c",
+    "answer": "[\"-5323072.70\",\"-9220946.25\"]",
+    "evidence": "第 1 页合并利润表信用减值损失行。本期 -5,323,072.70，右侧上期 -9,220,946.25；两处均印有负号。"
+  },
+  "26": {
+    "file": "006.pdf",
+    "question": "应收账款表，1年以内账款，期末与期初余额是多少？",
+    "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+    "answer": "[\"160112139.83\",\"180032578.58\"]",
+    "evidence": "第 1 页按账龄披露应收账款表，1 年以内行 y=325.1，余额列从左至右 160,112,139.83、180,032,578.58。"
+  },
+  "27": {
+    "file": "006.pdf",
+    "question": "应收账款表，5年以上账款，期末与期初余额是多少？",
+    "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+    "answer": "[\"13470966.56\",\"17184279.22\"]",
+    "evidence": "第 1 页按账龄披露应收账款表，5 年以上行 y=429.1，余额列从左至右 13,470,966.56、17,184,279.22。"
+  },
+  "138": {
+    "file": "014.jpg",
+    "question": "请按表中顺序列出以下字段的答案：直缝纫机送料机构、直缝纫机针距、直缝纫机保修、之字形缝纫机最大速度。",
+    "source_sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+    "answer": "[\"Drop feed\",\"≥ 5 mm\",\"2 year\",\"≥ 1800 spm\"]",
+    "evidence": "Lot No.1 中 1.1 Straight sewing machine 的 Type of drop、Stitch length 与 Warranty 分别为 Drop feed、≥ 5 mm、2 year。1.2 Straight and Zig-Zag sewing machine 的 Zig-Zag stitch sewing 行为 ≥ 1800 spm。"
+  },
+  "168": {
+    "file": "017.jpg",
+    "question": "请按表中顺序列出以下字段的答案：District 2 第二名学校、District 1 第一名分数、District 2 第一名分数、页脚。",
+    "source_sha256": "aa76f776fb6e15eb1e96fd0cfdbb4a5bc852482ff7cea2afb7b57840246d362a",
+    "answer": "[\"Idaho State University\",\"313\",\"250\",\"Fall 2012 NDT Ranking Report Page 13\"]",
+    "evidence": "页内 District 2 排名第二为 Idaho State University。两张表第一名的分数按 District 1、District 2 顺序为 313、250。页脚左为 Fall 2012 NDT Ranking Report，右为 Page 13。"
+  },
+  "258": {
+    "file": "026.png",
+    "question": "请按表中顺序列出以下字段的答案：Total 4Q2017、Total YTD、Wrong Patient YTD、Procedure Not Followed YTD。",
+    "source_sha256": "f006d86e07c6c44e5de8d09d20a87ca5c8493d9036dedfe9b33d491851e56de7",
+    "answer": "[\"1\",\"51\",\"4\",\"14\"]",
+    "evidence": "026.png 倒数 Total 行的 4Q2017 为 1、YTD 为 51。Wrong Patient 和 Procedure Not Followed 两行最右 YTD 分别为 4、14。坐标核对四项齐全。"
+  },
+  "348": {
+    "file": "035.png",
+    "question": "请按表中顺序列出以下字段的答案：MDX Book/article export、Quarkdown Targets、AsciiDoc Targets、MDX Targets。",
+    "source_sha256": "9b39f21f42aff33eeaaeb1fd73375169c1e8187d2d43cd9676b7c43defff519b",
+    "answer": "[\"Third-party\",\"HTML, PDF, TXT\",\"HTML, PDF, ePub\",\"HTML\"]",
+    "evidence": "格式对比表的 MDX 列 Book/article export 值为 Third-party。底部 Targets 行按 Quarkdown、AsciiDoc、MDX 读取 HTML, PDF, TXT、HTML, PDF, ePub、HTML，原格内换行改为空格。"
+  },
+  "478": {
+    "file": "049.jpg",
+    "question": "请按表中顺序列出以下字段的答案：洗涤建议、尺码 XL 衣长、尺码 M 胸围、XL 适合身高。",
+    "source_sha256": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "answer": "[\"冷水机洗\",\"77\",\"95\",\"175-185\"]",
+    "evidence": "上方洗涤建议为冷水机洗。下方商品数据表取 XL 列衣长 77、M 列胸围 95、XL 列适合身高 175-185。"
+  },
+  "488": {
+    "file": "051.jpg",
+    "question": "请按表中顺序列出以下字段的答案：是否含税率列、是否含日期字段、是否含签章栏。",
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "answer": "[\"否\",\"是\",\"是\"]",
+    "evidence": "逐项商品明细表头没有税率列。表单顶部有出口日期及申报日期，底部有海关批注及签章和申报单位签章。"
+  },
+  "508": {
+    "file": "053.jpg",
+    "question": "请按表中顺序列出以下字段的答案：Sodium、Total Carbohydrate、Sugars、Protein。",
+    "source_sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+    "answer": "[\"0mg\",\"6g\",\"4g\",\"0g\"]",
+    "evidence": "Nutrition Facts 的 Sodium、Total Carbohydrate、Sugars、Protein 四行为 0mg、6g、4g、0g。"
+  },
+  "548": {
+    "file": "057.jpg",
+    "question": "请按表中顺序列出以下字段的答案：台积电人均奖金2025、SK海力士人均奖金2026E、三星电子人均奖金2026E、公司数量。",
+    "source_sha256": "152fcd6e6ba3bae663ea83beb313428287ca05904ec9d3545266ba5137233f27",
+    "answer": "[\"3.6\",\"47.7\",\"39.3\",\"5\"]",
+    "evidence": "057.jpg 五家公司分块显示。台积电 2025、SK 海力士 2026E、三星电子 2026E 分别对齐到最右侧人均奖金列，得到 3.6、47.7、39.3。"
+  },
+  "550": {
+    "file": "058.pdf",
+    "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：Architecture 行三个模型的值。",
+    "source_sha256": "e912aa0906e21cc5be7f4f752bf605bc0f2a9cad8566fea37a343bd572c06775",
+    "answer": "[\"MoE\",\"MoE\",\"MoE\"]",
+    "evidence": "第 1 页 Table 1 横线框 [131,178,865,595] 的 Architecture 行，越过 # Shots 列，三列模型的原文均为 MoE。"
+  },
+  "552": {
+    "file": "058.pdf",
+    "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：AGIEval (EM) 的三列分数。",
+    "source_sha256": "e912aa0906e21cc5be7f4f752bf605bc0f2a9cad8566fea37a343bd572c06775",
+    "answer": "[\"80.1\",\"82.6\",\"83.1\"]",
+    "evidence": "第 1 页 Table 1 横线框 [131,178,865,595] 的 AGIEval (EM) 行，越过 # Shots 列，自左向右 80.1、82.6、83.1。"
+  },
+  "554": {
+    "file": "058.pdf",
+    "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：HumanEval (Pass@1) 的三列分数。",
+    "source_sha256": "e912aa0906e21cc5be7f4f752bf605bc0f2a9cad8566fea37a343bd572c06775",
+    "answer": "[\"62.8\",\"69.5\",\"76.8\"]",
+    "evidence": "第 1 页 Table 1 横线框 [131,178,865,595] 的 HumanEval (Pass@1) 行，越过 # Shots 列，自左向右 62.8、69.5、76.8。"
+  },
+  "560": {
+    "file": "059.pdf",
+    "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：SimpleQA-Verified (Pass@1) 六个模型分数。",
+    "source_sha256": "bddd7af90f61c3025aab95b5e1c842ed31e8dc386412a4def25852019e8299c2",
+    "answer": "[\"46.2\",\"45.3\",\"75.6\",\"36.9\",\"38.1\",\"57.9\"]",
+    "evidence": "第 1 页 Table 6 横线框 [123,162,880,559]。原文拼写 SimpleQA-Verifeid (Pass@1)。该行对应六列从左到右为 46.2、45.3、75.6、36.9、38.1、57.9。"
+  },
+  "570": {
+    "file": "060.pdf",
+    "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 9 Total 行的 #、Agent Win、RAG Win、Tie。",
+    "source_sha256": "f35a42e1b0773ae4554bad01bfba78efe080f1b9339e33420c17f5f6e8c7e37c",
+    "answer": "[\"869\",\"536\",\"159\",\"174\"]",
+    "evidence": "第 1 页 Table 9 横线框 [121,338,879,450]。Total (总计) 行按 #、Agent Win、RAG Win、Tie 取 869、536、159、174；后三项合计为 869。"
+  },
+  "592": {
+    "file": "062.pdf",
+    "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Classical Poetry (古诗文) 的指令遵循 DS/Gem/Tie。",
+    "source_sha256": "c057c53f4b9d73e25132da6704a03e58a1c932d0eb645da6bf3e47c8a631b210",
+    "answer": "[\"24\",\"24\",\"0\"]",
+    "evidence": "第 1 页 Table 13 横线框 [119,221,899,520] 的 Classical Poetry (古诗文) 行。指令遵循组为左侧三种计数 DS=24、Gem=24、Tie=0，合计 48。"
+  },
+  "595": {
+    "file": "062.pdf",
+    "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Creative Writing (创意写作) 的写作质量 DS/Gem/Tie。",
+    "source_sha256": "c057c53f4b9d73e25132da6704a03e58a1c932d0eb645da6bf3e47c8a631b210",
+    "answer": "[\"4\",\"2\",\"0\"]",
+    "evidence": "第 1 页 Table 13 横线框 [119,221,899,520] 的 Creative Writing (创意写作) 行。写作质量组为右侧三种计数 DS=4、Gem=2、Tie=0，合计 6。"
+  },
+  "615": {
+    "file": "064.pdf",
+    "question": "请从 64.pdf 的“Table 5”中提取：Average reduction 行的 Estimated total/low flow reduction。",
+    "source_sha256": "6f21d3c43694d343cb2d015e1744eb79fe547419cff12c4eb51b5dadc41fd090",
+    "answer": "[\"32\",\"35\"]",
+    "evidence": "第 1 页 Table 5 横线框 [79,167,914,333] 最后 Average reduction 行。最右 Estimated from Fig. 4 两列 Total flow 和 Low flow 分别为 32、35。"
+  },
+  "714": {
+    "file": "074.jpg",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：Paperclips 的 Qty、单价、Cost。",
+    "source_sha256": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "answer": "[\"1000\",\"0.01\",\"10.00\"]",
+    "evidence": "A complex table 的 Paperclips 行，按 Qty.、@ 单价、Cost 从左到右为 1000、0.01、10.00。数量乘单价与金额一致。"
+  }
+}

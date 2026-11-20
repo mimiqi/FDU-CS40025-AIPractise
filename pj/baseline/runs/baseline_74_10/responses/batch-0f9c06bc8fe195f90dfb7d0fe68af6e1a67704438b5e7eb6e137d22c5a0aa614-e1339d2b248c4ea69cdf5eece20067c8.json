@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "640",
+    "q02": "641",
+    "q03": "642",
+    "q04": "643",
+    "q05": "644",
+    "q06": "645",
+    "q07": "646",
+    "q08": "647",
+    "q09": "648"
+  },
+  "response": {
+    "id": "chatcmpl-a90a2fc1-58c5-9e6c-bdbe-138662960a35",
+    "object": "chat.completion",
+    "created": 1795087388,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":39270,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"资产负债表 资产总计 2026E=39270\"}},{\"key\":\"q02\",\"answer\":21021,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"利润表 营业收入 2024E=21021\"}},{\"key\":\"q03\",\"answer\":4897,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"利润表 销售费用 2025E=4897\"}},{\"key\":\"q04\",\"answer\":2155,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"现金流量表 净利润 2022=2155\"}},{\"key\":\"q05\",\"answer\":22388,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"资产负债表 负债合计 2026E=22388\"}},{\"key\":\"q06\",\"answer\":16050,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"资产负债表 股东权益 2023=16050\"}},{\"key\":\"q07\",\"answer\":\"\",\"calculations\":[{\"index\":null,\"expression\":\"39270-22388\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"资产总计2026E=39270,负债合计2026E=22388\"}},{\"key\":\"q08\",\"answer\":\"\",\"calculations\":[{\"index\":null,\"expression\":\"24601-21021\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"营业收入2026E=24601,2024E=21021\"}},{\"key\":\"q09\",\"answer\":\"\",\"calculations\":[{\"index\":null,\"expression\":\"2155+2952+2397+2764+3002\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"归属于母公司净利润 2022=2155,2023=2952,2024E=2397,2025E=2764,2026E=3002\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10784,
+      "total_tokens": 11320,
+      "completion_tokens": 536,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 3104,
+        "text_tokens": 7680
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

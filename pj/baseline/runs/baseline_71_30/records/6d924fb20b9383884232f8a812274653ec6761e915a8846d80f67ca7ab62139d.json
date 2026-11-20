@@ -1,0 +1,14 @@
+{
+  "id": "709",
+  "question_type": "structure",
+  "fingerprint": "6d924fb20b9383884232f8a812274653ec6761e915a8846d80f67ca7ab62139d",
+  "cached": false,
+  "answer": "{\"row_count\":8,\"col_count\":4,\"cells\":[{\"text\":\"Invoice #123456789\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"14 January 2025\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":2},{\"text\":\"Pay to:\\nAcme Billing Co.\\n123 Main St.\\nCityville, NA 12345\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"Customer:\\nJohn Smith\\n321 Willow Way\\nSoutheast Northwesternshire, MA 54321\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":2},{\"text\":\"Name / Description\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Qty.\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"@\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Cost\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 6.0,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned_v2",
+  "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+  "scope_validation": "passed"
+}

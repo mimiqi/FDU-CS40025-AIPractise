@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-dafc02d8-3204-9b6b-9d1e-c495a276afe0",
+  "object": "chat.completion",
+  "created": 1794982150,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"texts\":{\"a\":\"类别\",\"b\":\"期末余额\",\"c\":\"账面余额\",\"d\":\"坏账准备\",\"e\":\"账面价值\",\"f\":\"金额\",\"g\":\"比例(%)\",\"h\":\"金额\",\"i\":\"计提比例(%)\"},\"grid\":[{\"row\":0,\"cells\":[\"a\",\"b\",\"b\",\"b\",\"b\",\"b\"]},{\"row\":1,\"cells\":[\"a\",\"c\",\"c\",\"d\",\"d\",\"e\"]}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6712,
+    "total_tokens": 6804,
+    "completion_tokens": 92,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 6208,
+      "text_tokens": 504
+    },
+    "completion_tokens_details": {
+      "text_tokens": 92
+    }
+  },
+  "_pipeline_stage": "grid_v2"
+}

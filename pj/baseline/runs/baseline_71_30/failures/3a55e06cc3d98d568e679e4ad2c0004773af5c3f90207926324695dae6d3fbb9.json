@@ -1,0 +1,12 @@
+{
+  "id": "679",
+  "question_type": "structure",
+  "fingerprint": "3a55e06cc3d98d568e679e4ad2c0004773af5c3f90207926324695dae6d3fbb9",
+  "cached": false,
+  "answer": "",
+  "status": "failed",
+  "error": "grid_v2 失败：texts 必须与 grid 使用的单元格ID严格对应；grid引用但texts缺少的ID=[]（共0个）；texts声明但grid未使用的ID=['A', 'B']（共2个）。请依据原图核对缺漏并重新输出完整JSON，确保texts键集合和grid非空ID集合完全一致。",
+  "seconds": 30.172,
+  "attempts": 6,
+  "generation_mode": "structure_planned_v2"
+}

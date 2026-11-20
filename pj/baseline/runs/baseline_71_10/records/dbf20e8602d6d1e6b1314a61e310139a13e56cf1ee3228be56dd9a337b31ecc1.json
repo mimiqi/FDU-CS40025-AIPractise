@@ -1,0 +1,14 @@
+{
+  "id": "25",
+  "question_type": "structure",
+  "fingerprint": "dbf20e8602d6d1e6b1314a61e310139a13e56cf1ee3228be56dd9a337b31ecc1",
+  "cached": false,
+  "answer": "{\"row_count\":10,\"col_count\":3,\"cells\":[{\"text\":\"账龄\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"期末余额\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"期初余额\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"1年以内\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"1-2年\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2-3年\",\"row\":3,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"3-4年\",\"row\":4,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"4-5年\",\"row\":5,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"5年以上\",\"row\":6,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"小计\",\"row\":7,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"减：坏账准备\",\"row\":8,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"合计\",\"row\":9,\"col\":0,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 12.89,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

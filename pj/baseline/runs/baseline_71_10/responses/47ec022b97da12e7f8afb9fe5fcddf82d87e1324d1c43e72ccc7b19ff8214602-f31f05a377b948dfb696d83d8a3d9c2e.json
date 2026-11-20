@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-8f184fad-165b-92c9-aab3-305b636be3bb",
+  "object": "chat.completion",
+  "created": 1794972560,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":7,\"col_count\":5,\"cells\":[{\"text\":\"单位名称\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"期末余额\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":4},{\"text\":\"账面余额\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"坏账准备\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"计提比例(%)\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"计提理由\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"新疆蓝海新能源有限公司\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"新疆海联三邦投资有限公司\",\"row\":3,\"col\":0,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6843,
+    "total_tokens": 7051,
+    "completion_tokens": 208,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 6208,
+      "text_tokens": 635
+    },
+    "completion_tokens_details": {
+      "text_tokens": 208
+    }
+  },
+  "_pipeline_stage": "cells"
+}

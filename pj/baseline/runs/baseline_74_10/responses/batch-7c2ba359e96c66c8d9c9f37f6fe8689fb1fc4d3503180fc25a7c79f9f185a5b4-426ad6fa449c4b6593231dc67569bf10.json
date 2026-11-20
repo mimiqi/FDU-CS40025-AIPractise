@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "459",
+    "q02": "460",
+    "q03": "461",
+    "q04": "462",
+    "q05": "463",
+    "q06": "464",
+    "q07": "465",
+    "q08": "466",
+    "q09": "467",
+    "q10": "468"
+  },
+  "response": {
+    "id": "chatcmpl-a33b7076-6194-9a22-b4c4-d5c350deaba6",
+    "object": "chat.completion",
+    "created": 1795087287,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表上方无可见标题，仅有列头“项目”\"}},\n{\"key\":\"q02\",\"answer\":\"中文\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头及内容均为中文\"}},\n{\"key\":\"q03\",\"answer\":3,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"三列：项目、期末余额、年初余额\"}},\n{\"key\":\"q04\",\"answer\":\"项目\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头“项目”\"}},\n{\"key\":\"q05\",\"answer\":\"年初余额\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头“年初余额”\"}},\n{\"key\":\"q06\",\"answer\":5288011738.39,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"货币资金行 期末余额 5,288,011,738.39\"}},\n{\"key\":\"q07\",\"answer\":2629981089.49,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"货币资金行 年初余额 2,629,981,089.49\"}},\n{\"key\":\"q08\",\"answer\":389409537.65,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"应收账款行 期末余额 389,409,537.65\"}},\n{\"key\":\"q09\",\"answer\":509510514.92,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"预付款项行 年初余额 509,510,514.92\"}},\n{\"key\":\"q10\",\"answer\":[7059703916.00,4428852485.11,11211345599.37,344034065.45],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"流动资产合计期末7,059,703,916.00/年初4,428,852,485.11；固定资产期末11,211,345,599.37；在建工程期末344,034,065.45\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4162,
+      "total_tokens": 4740,
+      "completion_tokens": 578,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 420,
+        "text_tokens": 3742
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

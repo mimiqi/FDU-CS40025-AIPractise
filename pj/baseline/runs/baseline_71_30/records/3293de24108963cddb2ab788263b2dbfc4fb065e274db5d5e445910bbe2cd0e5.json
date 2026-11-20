@@ -1,0 +1,14 @@
+{
+  "id": "579",
+  "question_type": "structure",
+  "fingerprint": "3293de24108963cddb2ab788263b2dbfc4fb065e274db5d5e445910bbe2cd0e5",
+  "cached": false,
+  "answer": "{\"row_count\":45,\"col_count\":9,\"cells\":[{\"text\":\"Category\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"Subcategory\",\"row\":0,\"col\":1,\"rowspan\":2,\"colspan\":1},{\"text\":\"#\",\"row\":0,\"col\":2,\"rowspan\":2,\"colspan\":1},{\"text\":\"Internal Evaluation (内部综合评估)\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":6},{\"text\":\"DS win\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Gem win\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"Tie\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"DS%\",\"row\":1,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Gem%\",\"row\":1,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Tie%\",\"row\":1,\"col\":8,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 26.828,
+  "attempts": 3,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned_v2",
+  "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+  "scope_validation": "passed"
+}

@@ -1,0 +1,58 @@
+{
+  "59": {
+    "file": "007.pdf",
+    "question": "固定资产情况表本期购置的房屋及建筑，官网设备，运输工具分别是多少？",
+    "source_sha256": "9b406186166cb81c1b57492688a0aa7ff70ebbf60d1d7fc568f85750fee6d189",
+    "answer": "[\"\",\"\",\"1876349.13\"]",
+    "evidence": "007.pdf 第2页固定资产表。购置行的房屋及建筑物、管网设备均为空，运输工具为1,876,349.13。81,371.67属于机器设备。"
+  },
+  "118": {
+    "file": "012.jpg",
+    "question": "请按表中顺序列出以下字段的答案：数学表的阶段数、科学表包含科目、社会科学表包含科目、是否多级表头。",
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "answer": "[\"3\",\"Chemistry, Biology, Zoology\",\"History, Geography\",\"是\"]",
+    "evidence": "012.jpg 独立列出 Mathematics、Science、Social Studies 三个课程表。Science 表的科目为 Chemistry、Biology、Zoology；Social Studies 表有 History、Geography；Maths 出现在 Mathematics 表。"
+  },
+  "126": {
+    "file": "013.jpg",
+    "question": "室外机在17度可以制冷么？",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "answer": "不可以",
+    "evidence": "013.jpg 左表室外机制冷温度范围为18°C至55°C，17°C低于该范围下限。"
+  },
+  "223": {
+    "file": "023.png",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "137b7a2d06df847dfa2e8ed6d6d0ca97b68a255941ced36e170abffa1b280865",
+    "answer": "aOR (95% CI)‡",
+    "evidence": "最右列原表头采用双剑号‡。"
+  },
+  "701": {
+    "file": "073.pdf",
+    "question": "请从 73.pdf 的“表2（续）”中TB6的铁含量是多少。",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "answer": "1.6～2.2",
+    "evidence": "073.pdf 表2续，TB6所在行的主成分Fe为1.6～2.2，杂质Fe为横线。"
+  },
+  "704": {
+    "file": "073.pdf",
+    "question": "请从 73.pdf 的“表2（续）”中提取：表格中的 Al 列单元格内容。",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "answer": "2.5～3.5 2.6～3.4 — 2.5～3.5 3.0～4.0 2.5～3.5 — — 3.0～4.5 — 3.5～4.5 2.5～3.5 3.5～5.5",
+    "evidence": "转正后第1页表2续的Al列有13个值；原答案插入了TB14行Si列的≤0.03。"
+  },
+  "705": {
+    "file": "073.pdf",
+    "question": "请从 73.pdf 的““表2（续）”中Mo元素含量大于 0.5 的有多少个?",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "answer": "8",
+    "evidence": "073.pdf 表2续的Mo列，TB7、TB8、TB9、TB10、TB11、TB15、TB16、TB17区间下限均大于0.5。"
+  },
+  "859": {
+    "file": "089.png",
+    "question": "请恢复 89.png 中红色的方块一共有多少个？",
+    "source_sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+    "answer": "10",
+    "evidence": "黑线将红色矩形分开，每个连通区域计一次。"
+  }
+}

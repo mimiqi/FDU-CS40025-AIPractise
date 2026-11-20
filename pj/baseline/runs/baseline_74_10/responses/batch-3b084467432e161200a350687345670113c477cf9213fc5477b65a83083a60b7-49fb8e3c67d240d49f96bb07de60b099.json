@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "890",
+    "q02": "891",
+    "q03": "892",
+    "q04": "893",
+    "q05": "894",
+    "q06": "895",
+    "q07": "896",
+    "q08": "897",
+    "q09": "898"
+  },
+  "response": {
+    "id": "chatcmpl-1f05ee93-7ea2-9271-b5ad-3beab12dd77b",
+    "object": "chat.completion",
+    "created": 1795087513,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"Debajit Mukherjee\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Account Manager 行显示 DebajitMukherjee\"}},{\"key\":\"q02\",\"answer\":16000000,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"2016-17 行 Annual Target 列值 16000000\"}},{\"key\":\"q03\",\"answer\":500000,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Rework 行 Avg Contract Value 列值 500000（黄色高亮）\"}},{\"key\":\"q04\",\"answer\":32,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Rework 行 No. of Contracts Required 列值 32\"}},{\"key\":\"q05\",\"answer\":-1108907,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"2016-17 行 Shortfall/Surplus 列值 -1108907\"}},{\"key\":\"q06\",\"answer\":\"84%\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Individual Best Average 行 Proposal to Orderbook Ratio 列值 84%\"}},{\"key\":\"q07\",\"answer\":\"\",\"calculations\":[{\"index\":null,\"expression\":\"6.75*1333333\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Rework 行 Contracts Generated per Month=6.75，Avg Target per Month=1333333\"}},{\"key\":\"q08\",\"answer\":\"\",\"calculations\":[{\"index\":null,\"expression\":\"2041667-(-1108907)\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Rework Shortfall/Surplus=2041667，2016-17 Shortfall/Surplus=-1108907\"}},{\"key\":\"q09\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Rework 行 Shortfall/Surplus=2041667，为正值，达到正向 surplus\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6096,
+      "total_tokens": 6605,
+      "completion_tokens": 509,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 314,
+        "text_tokens": 5782
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

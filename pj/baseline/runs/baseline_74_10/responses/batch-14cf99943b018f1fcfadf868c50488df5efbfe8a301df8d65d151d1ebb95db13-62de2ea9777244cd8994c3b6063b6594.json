@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "149",
+    "q02": "150",
+    "q03": "151",
+    "q04": "152",
+    "q05": "153",
+    "q06": "154",
+    "q07": "155",
+    "q08": "156",
+    "q09": "157",
+    "q10": "158"
+  },
+  "response": {
+    "id": "chatcmpl-5dc3e5c3-8c91-9dc8-b33b-602c33e6e502",
+    "object": "chat.completion",
+    "created": 1795087126,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"Photoelectric effect apparatus with solar cell\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Item Name: Photoelectric effect apparatus with solar cell\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"English\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Component & Specification, Item No, Item Name\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": 2,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"The Box | A metal box; Leads Set | Banana plugs.\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"Socket\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Top table left column header: Socket\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"(4) mm socket with working values.\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Top table right column content: (4) mm socket with working values.\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"Photoelectric effect apparatus with solar cell\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Item No: 1.21 Item Name: Photoelectric effect apparatus with solar cell\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"Leads Set (Banana)\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Item No: 1.22 Item Name: Leads Set (Banana)\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"set of (9) pieces consist of (25) cm long (red, black, and yellow). (50) cm long (red, black, and green). (100) cm long (red, black, and blue).\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Leads Set section: set of (9) pieces consist of...\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": \"Copper.\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Material row under Leads Set: Copper.\"\n    }\n  },\n  {\n    \"key\": \"q10\",\n    \"answer\": [\n      \"pieces\",\n      \"11EU/2016 R1 Page 45 of 81\",\n      \"Yes\",\n      \"No\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"set of (9) pieces; footer text; red title for Photoelectric; no image in Leads Set table\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3967,
+      "total_tokens": 4771,
+      "completion_tokens": 804,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 496,
+        "text_tokens": 3471
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

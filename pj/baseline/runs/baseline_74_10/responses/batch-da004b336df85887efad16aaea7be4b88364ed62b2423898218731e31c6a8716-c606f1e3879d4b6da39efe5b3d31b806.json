@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "509",
+    "q02": "510",
+    "q03": "511",
+    "q04": "512",
+    "q05": "513",
+    "q06": "514",
+    "q07": "515",
+    "q08": "516",
+    "q09": "517",
+    "q10": "518"
+  },
+  "response": {
+    "id": "chatcmpl-fc3d388d-be69-926b-8cc5-fe1e4b9f97a2",
+    "object": "chat.completion",
+    "created": 1795087310,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":\"Voeding / Nutrition\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"页面顶部标题 Voeding / Nutrition\"}},{\"key\":\"q02\",\"answer\":\"荷兰语/法语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头 Gemiddelde waarden per / Valeurs moyennes pour 及行名 Vetten/Matières grasses 等双语对照\"}},{\"key\":\"q03\",\"answer\":4,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"列：字段名列、100 g、125 g、% RI*/% AR*\"}},{\"key\":\"q04\",\"answer\":\"Gemiddelde waarden per: Valeurs moyennes pour :\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头 Gemiddelde waarden per: / Valeurs moyennes pour :\"}},{\"key\":\"q05\",\"answer\":\"% RI* % AR*\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头 % RI* / % AR*\"}},{\"key\":\"q06\",\"answer\":\"255 kJ 60 kcal\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Energie 行 100 g 列：255 kJ / 60 kcal\"}},{\"key\":\"q07\",\"answer\":\"319 kJ 75 kcal\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Energie 行 125 g 列：319 kJ / 75 kcal\"}},{\"key\":\"q08\",\"answer\":\"0 g\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Vetten / Matières grasses 行 100 g 列：0 g\"}},{\"key\":\"q09\",\"answer\":\"3,5 g\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Koolhydraten / Glucides 行 100 g 列：3,5 g\"}},{\"key\":\"q10\",\"answer\":[\"4,4 g\",\"12 g\",\"14 g\",\"0,11 g\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Koolhydraten 125g=4,4 g；Eiwitten/Protéines 100g=12 g、125g=14 g；Zout/Sel 100g=0,11 g\"}}]}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2976,
+      "total_tokens": 3521,
+      "completion_tokens": 545,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 134,
+        "text_tokens": 2842
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

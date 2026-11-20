@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "630",
+    "q02": "631",
+    "q03": "632",
+    "q04": "633",
+    "q05": "634",
+    "q06": "635",
+    "q07": "636",
+    "q08": "637",
+    "q09": "638"
+  },
+  "response": {
+    "id": "chatcmpl-c40b4bb6-1b56-9a42-bf36-f31c8b5f7b1d",
+    "object": "chat.completion",
+    "created": 1795087384,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":[\"210.2\",\"227.8\",\"246.0\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"盈利预测调整说明第1点：预计2024-2026年收入分别为210.2/227.8/246.0亿元\"}},\n{\"key\":\"q02\",\"answer\":[\"220.2\",\"247.7\",\"275.3\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"盈利预测调整说明第1点：前值为220.2/247.7/275.3亿元\"}},\n{\"key\":\"q03\",\"answer\":[\"44.4%\",\"44.6%\",\"44.6%\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"盈利预测调整说明第2点及图7毛利率行2024E-2026E：44.4%/44.6%/44.6%\"}},\n{\"key\":\"q04\",\"answer\":\"22.6%\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"图7销售费用行2024E列：22.6%\"}},\n{\"key\":\"q05\",\"answer\":\"12.1%\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"图7净利润率行2025E列：12.1%\"}},\n{\"key\":\"q06\",\"answer\":[\"28.5\",\"32.7\",\"36.2\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"盈利预测调整说明首段：归母净利润前值为28.5/32.7/36.2亿元\"}},\n{\"key\":\"q07\",\"answer\":\"29.3\",\"calculations\":[{\"index\":null,\"expression\":\"275.3-246.0\",\"decimals\":1,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"收入前值2026年275.3亿元，调整后246.0亿元\"}},\n{\"key\":\"q08\",\"answer\":\"1.1\",\"calculations\":[{\"index\":null,\"expression\":\"22.6-21.5\",\"decimals\":1,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"销售费用率2024年调整后22.6%，前值21.5%\"}},\n{\"key\":\"q09\",\"answer\":\"81.6\",\"calculations\":[{\"index\":null,\"expression\":\"24.0+27.6+30.0\",\"decimals\":1,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"调整后归母净利润2024-2026年分别为24.0/27.6/30.0亿元\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4453,
+      "total_tokens": 5090,
+      "completion_tokens": 637,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 3104,
+        "text_tokens": 1349
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

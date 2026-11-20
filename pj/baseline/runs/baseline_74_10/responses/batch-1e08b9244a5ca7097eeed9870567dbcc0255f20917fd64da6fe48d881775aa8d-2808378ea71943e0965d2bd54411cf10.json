@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "479",
+    "q02": "480",
+    "q03": "481",
+    "q04": "482",
+    "q05": "483",
+    "q06": "484",
+    "q07": "485",
+    "q08": "486",
+    "q09": "487",
+    "q10": "488"
+  },
+  "response": {
+    "id": "chatcmpl-ff13fff7-273f-9869-a057-16bf9be894fd",
+    "object": "chat.completion",
+    "created": 1795087298,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"项号,商品编号,商品名称及规格型号,数量及单位,单价/总价/币制,原产国（地区）,最终目的国（地区）,境内货源地,征免\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最后一个表格的表头行\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"中文\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"全表文字内容\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": 9,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最后一个表格的列数\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"项号\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最后一个表格最左侧表头\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"征免\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最后一个表格最右侧表头\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"否\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"全表无二维码或图标\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"是\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最后一个表格包含明细行\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"否\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最后一个表格无合计区\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": \"是\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"图片为横向拍摄\"\n    }\n  },\n  {\n    \"key\": \"q10\",\n    \"answer\": [\n      \"否\",\n      \"是\",\n      \"是\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"是否含税率列：否；是否含日期字段：是（出口日期、申报日期）；是否含签章栏：是（海关批注及签章）\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6478,
+      "total_tokens": 7183,
+      "completion_tokens": 705,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 2882,
+        "text_tokens": 3596
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

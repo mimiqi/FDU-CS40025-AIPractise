@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-ac32f1d5-1a00-9d09-aced-56c84d5f7e54",
+  "object": "chat.completion",
+  "created": 1794972585,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":23,\"col_count\":8,\"cells\":[{\"text\":\"Benchmark (Metric)\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"Opus-4.6 Max\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"GPT-5.4 xHigh\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Gemini-3.1-Pro High\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"K2.6 Thinking\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"GLM-5.1 Thinking\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"DS-V4-Pro Max\",\"row\":0,\"col\":7,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3804,
+    "total_tokens": 4012,
+    "completion_tokens": 208,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 700
+    },
+    "completion_tokens_details": {
+      "text_tokens": 208
+    }
+  },
+  "_pipeline_stage": "cells"
+}

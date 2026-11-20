@@ -1,0 +1,14 @@
+{
+  "id": "809",
+  "question_type": "structure",
+  "fingerprint": "7cfdf7b19e619e018525736e077be7ea8b8f95d6fa04f097ec871065a0a61655",
+  "cached": false,
+  "answer": "{\"row_count\":17,\"col_count\":12,\"cells\":[{\"text\":\"\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Chemical name\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"International number\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Vendor\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Resistance index\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"Density\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Viscosity\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Freezing point\",\"row\":0,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Packaging\",\"row\":0,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pack size\",\"row\":0,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"Unit\",\"row\":0,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"Price\",\"row\":0,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"g/m³\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"m²/s\",\"row\":1,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"°C\",\"row\":1,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":1,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":1,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":1,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"$\",\"row\":1,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"All\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"< 1\",\"row\":2,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"All\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"All\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"All\",\"row\":2,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"All\",\"row\":2,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":11,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 30.891,
+  "attempts": 4,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

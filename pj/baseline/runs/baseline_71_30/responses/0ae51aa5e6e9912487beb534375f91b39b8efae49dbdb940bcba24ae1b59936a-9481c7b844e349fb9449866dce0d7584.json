@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-37019581-eb4d-9c7d-8261-4676f4508372",
+  "object": "chat.completion",
+  "created": 1794982213,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[{\"text\":\"项目描述\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"December 31, 2021\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"December 31, 2020\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9882,
+    "total_tokens": 9974,
+    "completion_tokens": 92,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 9114,
+      "text_tokens": 768
+    },
+    "completion_tokens_details": {
+      "text_tokens": 92
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

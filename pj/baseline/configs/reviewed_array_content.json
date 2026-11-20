@@ -1,0 +1,16 @@
+{
+  "238": {
+    "file": "024.png",
+    "question": "请按表中顺序列出以下字段的答案：Never serviced residential inland、Don’t know/refused residential total、Frequency once every two years residential inland、表格主分区数量。",
+    "source_sha256": "5a45bf120fba1442f19433bb504e72b1b90a9fc8987a4d18adf06848cea6f946",
+    "answer": "[\"20\",\"2\",\"\",2]",
+    "evidence": "对应的024.png是 Services Performed 表。该图未列 Once every two years 频次，第三项保留空字符串。n/a 出现在小型商业客户的 Installed Central AC 行。"
+  },
+  "242": {
+    "file": "025.png",
+    "question": "提取“Twice times a year”一行的全部数据，并按照“住宅 Inland、住宅 Mild、住宅 Total、商业 Inland、商业 Mild、商业 Total”的顺序返回。",
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "answer": "[\"9\",\"7%\",\"8\",\"14\",\"17\",\"16\"]",
+    "evidence": "原图 Two times a year 行按住宅三列到小型商业三列，依次印9、7%、8、14、17、16。按原始单元格文本保留第二格的百分号。"
+  }
+}

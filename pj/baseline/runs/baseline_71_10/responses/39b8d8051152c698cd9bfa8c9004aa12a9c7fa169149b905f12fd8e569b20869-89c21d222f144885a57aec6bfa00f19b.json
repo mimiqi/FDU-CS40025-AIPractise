@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-6e31cf26-1592-9470-a8a2-6c100d2f67f6",
+  "object": "chat.completion",
+  "created": 1794972650,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":12,\"col_count\":10,\"header_rows\":1,\"row_labels\":[\"Table 1 Site characteristics for all catchments\",\"Traralgon Ck (Vic)\",\"Redhill (NSW)\",\"Pine Ck (Vic)\",\"Stewarts Ck 5 (Vic)\",\"Glendhu 2 (NZ)\",\"Cathedral Peak 2 (SA)\",\"Cathedral Peak 3 (SA)\",\"Lambrechtbos A (SA)\",\"Lambrechtbos B (SA)\",\"Biesievlei (SA)\",\"For *rainfall distribution, U, uniform; W, winter dominated; S, summer dominated. BFI, baseflow index.\"],\"column_labels\":[\"Catchment Name\",\"Area (ha)\",\"Species\",\"% Area planted\",\"Mean annual rainfall (mm)\",\"*Rain distrib.\",\"Pre-treatment (years)\",\"Forest age (years)\",\"Mean soil depth (m)\",\"BFI\",\"Key references\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2970,
+    "total_tokens": 3164,
+    "completion_tokens": 194,
+    "prompt_tokens_details": {
+      "cached_tokens": 2560,
+      "image_tokens": 2438,
+      "text_tokens": 532
+    },
+    "completion_tokens_details": {
+      "text_tokens": 194
+    }
+  },
+  "_pipeline_stage": "plan"
+}

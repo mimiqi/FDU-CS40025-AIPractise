@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "279",
+    "q02": "280",
+    "q03": "281",
+    "q04": "282",
+    "q05": "283",
+    "q06": "284",
+    "q07": "285",
+    "q08": "286",
+    "q09": "287",
+    "q10": "288"
+  },
+  "response": {
+    "id": "chatcmpl-58162219-30dd-9125-ab54-bb1e271c3f76",
+    "object": "chat.completion",
+    "created": 1795087199,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":3,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头 Fag / Antall endelig valg / Antall grupper\"}},{\"key\":\"q02\",\"answer\":\"挪威语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Fag, Antall endelig valg, Matematikk R1 等\"}},{\"key\":\"q03\",\"answer\":3,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"主表三列：Fag、Antall endelig valg、Antall grupper\"}},{\"key\":\"q04\",\"answer\":\"Fag\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头 Fag\"}},{\"key\":\"q05\",\"answer\":\"Antall grupper\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头 Antall grupper\"}},{\"key\":\"q06\",\"answer\":33,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Matematikk R1 行 Antall endelig valg=33\"}},{\"key\":\"q07\",\"answer\":60,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Rettslære 1 行 Antall endelig valg=60\"}},{\"key\":\"q08\",\"answer\":61,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Sosiologi og sosialentr. 行 Antall endelig valg=61\"}},{\"key\":\"q09\",\"answer\":10,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Matematikk R2 行 Antall endelig valg=10\"}},{\"key\":\"q10\",\"answer\":[\"0\",\"11\",\"21\",\"Sosiologi og sosialentr.\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Fransk nivå 3=0；Spansk 1+2=11；Tysk 1+2*=21；最大 endelig valg=61 Sosiologi og sosialentr.\"}}]}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5368,
+      "total_tokens": 5816,
+      "completion_tokens": 448,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 338,
+        "text_tokens": 5030
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

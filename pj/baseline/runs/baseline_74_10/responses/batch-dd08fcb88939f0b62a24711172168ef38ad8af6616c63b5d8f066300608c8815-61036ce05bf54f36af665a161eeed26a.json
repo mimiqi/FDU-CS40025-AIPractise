@@ -1,0 +1,36 @@
+{
+  "requested_keys": {
+    "q01": "2",
+    "q02": "3",
+    "q03": "4"
+  },
+  "response": {
+    "id": "chatcmpl-4b157c24-09cb-9b63-899f-f2552805d3c8",
+    "object": "chat.completion",
+    "created": 1795087010,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"全场景低代码开发平台，支持拖拽式工作流设计。\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表1 字节跳动/扣子行 功能列\"}},{\"key\":\"q02\",\"answer\":6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"国别=美国：AgentKit、Agent SDK、Responses API、CrewAI、LangChain、AutoGen\"}},{\"key\":\"q03\",\"answer\":3,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"公司名称=OpenAI：AgentKit、Agent SDK、Responses API\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4571,
+      "total_tokens": 4712,
+      "completion_tokens": 141,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 2963,
+        "text_tokens": 1608
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

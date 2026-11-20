@@ -1,0 +1,54 @@
+{
+  "032.jpg": {
+    "source_sha256": "41d1f786352ce884a0f2805800f2007274732f59e9986c91b1f354bebef91508",
+    "descreen": true
+  },
+  "048.jpg": {
+    "source_sha256": "295a7fa9cf28bb59fc8174c8239fa99a777baa5988848b68c3ef3d4f32cd0164",
+    "numeric_crops": [
+      {"bbox": [319, 69, 425, 85], "decimals": 2},
+      {"bbox": [486, 69, 589, 85], "decimals": 2},
+      {"bbox": [332, 218, 424, 232], "decimals": 2},
+      {"bbox": [497, 239, 589, 252], "decimals": 2},
+      {"bbox": [320, 491, 425, 506], "decimals": 2},
+      {"bbox": [486, 491, 589, 506], "decimals": 2},
+      {"bbox": [313, 659, 425, 674], "decimals": 2},
+      {"bbox": [327, 681, 425, 696], "decimals": 2}
+    ]
+  },
+  "057.jpg": {
+    "source_sha256": "152fcd6e6ba3bae663ea83beb313428287ca05904ec9d3545266ba5137233f27",
+    "numeric_crops": [
+      {"bbox": [1780, 905, 1888, 972], "decimals": 1},
+      {"bbox": [1780, 1011, 1888, 1080], "decimals": 1},
+      {"bbox": [1780, 1117, 1888, 1183], "decimals": 1}
+    ]
+  },
+  "092.jpg": {
+    "source_sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+    "text_crops": [[116, 294, 171, 310]]
+  },
+  "088.png": {
+    "source_sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+    "reviewed_cells": [
+      {"bbox": [763, 821, 882, 880], "from": "10ctober", "to": "1 October"}
+    ]
+  },
+  "087.png": {
+    "source_sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+    "axes": {
+      "row_labels": {"bbox": [15, 92, 137, 1467]},
+      "column_labels_below": {
+        "bbox": [120, 1465, 2715, 1852],
+        "reviewed_labels": {
+          "Datal-Precision": "Data1-Precision",
+          "Datal-Recall": "Data1-Recall",
+          "Datal-F1": "Data1-F1",
+          "DataI-Precision": "Data1-Precision",
+          "DataI-Recall": "Data1-Recall",
+          "DataI-F1": "Data1-F1"
+        }
+      }
+    }
+  }
+}

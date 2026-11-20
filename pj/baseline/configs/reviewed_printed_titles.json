@@ -1,0 +1,23 @@
+{
+  "199": {
+    "file": "021.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "45b39e126d43046f4e06a626361dc3f3f8cc8b658591a0926ca7ae87c8f2daae",
+    "answer": "",
+    "evidence": "原图从 Material、C%、Si% 三列表头起始，上方只有窄白边。整图没有独立表名或跨列表名，Material composition limits 是内容概括。"
+  },
+  "209": {
+    "file": "022.png",
+    "question": "该文件中第一个表的标题是什么？",
+    "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+    "answer": "",
+    "evidence": "原图从年度列头 Estimated actual 2011-12 至 Forward estimate 2015-16 开始，ASSETS、LIABILITIES、EQUITY 是表内分区。画面中没有出现 Statement of financial position 标题。"
+  },
+  "419": {
+    "file": "044.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "87f3d7bde2919013e9fa2df20a09157faa154fef86d79bc35d98b369437261fb",
+    "answer": "",
+    "evidence": "原图顶部直接是从标段（包）编号到合同签订时间的七列表头，表外没有印出中标项目表或其他标题。"
+  }
+}

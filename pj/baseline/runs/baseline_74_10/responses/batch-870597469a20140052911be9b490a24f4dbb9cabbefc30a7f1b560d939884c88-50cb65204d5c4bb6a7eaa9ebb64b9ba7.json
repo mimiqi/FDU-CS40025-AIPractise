@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "289",
+    "q02": "290",
+    "q03": "291",
+    "q04": "292",
+    "q05": "293",
+    "q06": "294",
+    "q07": "295",
+    "q08": "296",
+    "q09": "297",
+    "q10": "298"
+  },
+  "response": {
+    "id": "chatcmpl-0ce559d0-8076-9521-b0fc-888e3cc3ed9f",
+    "object": "chat.completion",
+    "created": 1795087200,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"Povinnosti výrobcu\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头第一列标题：Povinnosti výrobcu\"}},{\"key\":\"q02\",\"answer\":\"斯洛伐克语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"全表文字如'vrátiť prevádzkovateľovi regionálnej distribučnej sústavy doplatok'均为斯洛伐克语\"}},{\"key\":\"q03\",\"answer\":4,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"四列：序号列、Povinnosti výrobcu、Príslušajúci právny predpis、Komentár\"}},{\"key\":\"q04\",\"answer\":\"Povinnosti výrobcu\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左侧内容列表头：Povinnosti výrobcu（含序号）\"}},{\"key\":\"q05\",\"answer\":\"Komentár\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右侧列表头：Komentár\"}},{\"key\":\"q06\",\"answer\":8,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"行编号1至8，共8条义务\"}},{\"key\":\"q07\",\"answer\":\"vrátiť prevádzkovateľovi regionálnej distribučnej sústavy doplatok, ktorý mu bol vyplatený v rozpore s podmienkami podpory zákona o podpore\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第1行 Povinnosti výrobcu 列内容\"}},{\"key\":\"q08\",\"answer\":\"predložiť PDS potvrdenie o pôvode vyrobenej elektriny za predchádzajúci kalendárny rok\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第2行 Povinnosti výrobcu 列内容\"}},{\"key\":\"q09\",\"answer\":\"najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第3行 Povinnosti výrobcu 列：najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky\"}},{\"key\":\"q10\",\"answer\":[\"15. apríla\",\"15. augustu\",\"31.12.\",\"Príslušajúci právny predpis\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第5行日期15. apríla；第6行日期15. augustu；第8行日期31.12.；法律依据列名Príslušajúci právny predpis\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5408,
+      "total_tokens": 6010,
+      "completion_tokens": 602,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 529,
+        "text_tokens": 4879
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

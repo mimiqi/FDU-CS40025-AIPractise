@@ -1,0 +1,28 @@
+{
+  "row_count": 6,
+  "col_count": 13,
+  "header_rows": 1,
+  "row_labels": [
+    "Fruit",
+    "Apple",
+    "Banana",
+    "Grapes",
+    "Mango",
+    "Orange"
+  ],
+  "column_labels": [
+    "Fruit",
+    "Data1-Precision",
+    "Data1-Recall",
+    "Data1-F1",
+    "Data2-Orig-Precision",
+    "Data2-Orig-Recall",
+    "Data2-Orig-F1",
+    "Data2-Exp3-Precision",
+    "Data2-Exp3-Recall",
+    "Data2-Exp3-F1",
+    "Data2-Exp4-Precision",
+    "Data2-Exp4-Recall",
+    "Data2-Exp4-F1"
+  ]
+}

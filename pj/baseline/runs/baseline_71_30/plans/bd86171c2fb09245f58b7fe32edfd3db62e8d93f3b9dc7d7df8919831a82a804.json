@@ -1,0 +1,33 @@
+{
+  "row_count": 11,
+  "col_count": 13,
+  "header_rows": 3,
+  "row_labels": [
+    "FUNNEL MANAGEMENT PLAN BASED ON INDIVIDUAL CONVERSION RATES",
+    "Account Manager | Debaljit Mukherjee",
+    "1 | 2 | ... | 12",
+    "ANNUAL TARGET | AVG CONTRACT VALUE | ... | SHORTFALL / SURPLUS",
+    "ANNUAL",
+    "DATA FROM | TARGET SHEET | ... | STEP 10-STEP 11",
+    "2016-17 | 16000000 | ... | -1108907",
+    "Rework | 16000000 | ... | 2041667",
+    "City Average",
+    "India Average",
+    "Individual Best Average"
+  ],
+  "column_labels": [
+    "Row Label",
+    "Col 1",
+    "Col 2",
+    "Col 3",
+    "Col 4",
+    "Col 5",
+    "Col 6",
+    "Col 7",
+    "Col 8",
+    "Col 9",
+    "Col 10",
+    "Col 11",
+    "Col 12"
+  ]
+}

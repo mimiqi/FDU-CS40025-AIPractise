@@ -1,0 +1,42 @@
+{
+  "format": "image-ocr-boxes-v1",
+  "source_sha256": "41d1f786352ce884a0f2805800f2007274732f59e9986c91b1f354bebef91508",
+  "versions": {
+    "rapidocr-onnxruntime": "1.4.4",
+    "onnxruntime": "1.32.0",
+    "opencv-python": "5.1.0.95",
+    "Pillow": "12.3.0"
+  },
+  "preprocessing": "exif-white-lanczos-2x-long-side1800-score080",
+  "pages": [
+    {
+      "page": 1,
+      "boxes": [
+        [
+          316,
+          55,
+          678,
+          123,
+          "Exce1测试成绩单",
+          0.955
+        ],
+        [
+          612,
+          493,
+          760,
+          596,
+          "计应7班",
+          0.963
+        ],
+        [
+          615,
+          577,
+          757,
+          656,
+          "计应8班",
+          0.844
+        ]
+      ]
+    }
+  ]
+}

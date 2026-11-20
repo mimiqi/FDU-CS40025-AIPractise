@@ -1,0 +1,31 @@
+{
+  "row_count": 12,
+  "col_count": 10,
+  "header_rows": 2,
+  "row_labels": [
+    "Before Perturb / After Perturb",
+    "dev test testsimple testcomplex testsmall | test testsimple testcomplex testsmall",
+    "Eisenschlos et al. (2020)",
+    "Eisenschlos et al. (2021)",
+    "TAPASBASE",
+    "TABLEFORMERBASE",
+    "TAPASLARGE",
+    "TABLEFORMERLARGE",
+    "TAPASBASE inter",
+    "TABLEFORMERBASE inter",
+    "TAPASLARGE inter",
+    "TABLEFORMERLARGE inter"
+  ],
+  "column_labels": [
+    "Model",
+    "Before Perturb dev",
+    "Before Perturb test",
+    "Before Perturb testsimple",
+    "Before Perturb testcomplex",
+    "Before Perturb testsmall",
+    "After Perturb test",
+    "After Perturb testsimple",
+    "After Perturb testcomplex",
+    "After Perturb testsmall"
+  ]
+}

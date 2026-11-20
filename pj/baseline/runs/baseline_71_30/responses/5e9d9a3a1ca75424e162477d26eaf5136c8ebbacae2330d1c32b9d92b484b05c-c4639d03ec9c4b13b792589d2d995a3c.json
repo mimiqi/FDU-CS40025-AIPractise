@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-3aa272de-8b1c-9b78-b17e-7ce96d1fdb02",
+  "object": "chat.completion",
+  "created": 1794982164,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[{\"text\":\"Catchment site\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Area (ha)\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"Species\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"% Area planted\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Mean annual rainfall (mm)\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"*Rain distrib.\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pre-treatment (years)\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Forest age (years)\",\"row\":0,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Mean soil depth (m)\",\"row\":0,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"BFI\",\"row\":0,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"Key references\",\"row\":0,\"col\":10,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2955,
+    "total_tokens": 3230,
+    "completion_tokens": 275,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2438,
+      "text_tokens": 517
+    },
+    "completion_tokens_details": {
+      "text_tokens": 275
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

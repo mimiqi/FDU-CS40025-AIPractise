@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-808f5c36-a42f-991c-9d56-35cc59bc7357",
+  "object": "chat.completion",
+  "created": 1794972537,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":11,\"col_count\":4,\"cells\":[{\"text\":\"公司名称\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"工具名称\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"国别\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"功能\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"OpenAI\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"AgentKit\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"OpenAI\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Agent SDK\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"OpenAI\",\"row\":3,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Responses API\",\"row\":3,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":3,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"CrewAI\",\"row\":4,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"CrewAI\",\"row\":4,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":4,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"LangChain\",\"row\":5,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"LangChain\",\"row\":5,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":5,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"微软\",\"row\":6,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"AutoGen\",\"row\":6,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"美国\",\"row\":6,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"字节跳动\",\"row\":7,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"扣子\",\"row\":7,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"中国\",\"row\":7,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"百度\",\"row\":8,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"AgentBuilder\",\"row\":8,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"中国\",\"row\":8,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"腾讯\",\"row\":9,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"元器智能体平台\",\"row\":9,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"中国\",\"row\":9,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"华为\",\"row\":10,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Versatile-AI\",\"row\":10,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"中国\",\"row\":10,\"col\":2,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3617,
+    "total_tokens": 4411,
+    "completion_tokens": 794,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2963,
+      "text_tokens": 654
+    },
+    "completion_tokens_details": {
+      "text_tokens": 794
+    }
+  },
+  "_pipeline_stage": "cells"
+}

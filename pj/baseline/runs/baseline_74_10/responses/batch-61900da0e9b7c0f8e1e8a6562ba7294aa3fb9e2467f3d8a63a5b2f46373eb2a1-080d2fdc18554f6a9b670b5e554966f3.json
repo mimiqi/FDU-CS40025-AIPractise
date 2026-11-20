@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "309",
+    "q02": "310",
+    "q03": "311",
+    "q04": "312",
+    "q05": "313",
+    "q06": "314",
+    "q07": "315",
+    "q08": "316",
+    "q09": "317",
+    "q10": "318"
+  },
+  "response": {
+    "id": "chatcmpl-5c20db13-328b-9011-b0c5-e68629867eb7",
+    "object": "chat.completion",
+    "created": 1795087211,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"Excel测试成绩单\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表上方横跨多列的标题：Excel测试成绩单\"}},{\"key\":\"q02\",\"answer\":\"中文\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头及内容均为中文，Excel为软件专名\"}},{\"key\":\"q03\",\"answer\":5,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"列：编号、姓名、性别、年级、分数，共5列\"}},{\"key\":\"q04\",\"answer\":\"编号\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左侧表头：编号\"}},{\"key\":\"q05\",\"answer\":\"分数\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右侧表头：分数\"}},{\"key\":\"q06\",\"answer\":\"张明\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第一行数据姓名列：张明\"}},{\"key\":\"q07\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表中无\"\n}\n}\n]\n}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2344,
+      "total_tokens": 2591,
+      "completion_tokens": 247,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 347,
+        "text_tokens": 1997
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

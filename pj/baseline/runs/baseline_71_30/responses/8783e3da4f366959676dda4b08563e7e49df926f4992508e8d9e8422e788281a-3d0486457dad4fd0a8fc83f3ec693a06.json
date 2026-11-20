@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-24b20a1a-5145-9755-ae44-5ca846fad4a0",
+  "object": "chat.completion",
+  "created": 1794982214,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[\n{\"text\":\"项目\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},\n{\"text\":\"Year Ended December 31,\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":3},\n{\"text\":\"2015\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},\n{\"text\":\"2016\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},\n{\"text\":\"2017\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1}\n]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1359,
+    "total_tokens": 1503,
+    "completion_tokens": 144,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 842,
+      "text_tokens": 517
+    },
+    "completion_tokens_details": {
+      "text_tokens": 144
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

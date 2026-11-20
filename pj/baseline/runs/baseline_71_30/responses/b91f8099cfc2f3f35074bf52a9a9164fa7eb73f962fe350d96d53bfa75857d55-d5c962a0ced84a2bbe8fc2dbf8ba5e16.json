@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-d0febdf9-6583-9446-8177-d4ad3baa546a",
+  "object": "chat.completion",
+  "created": 1794982146,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[{\"text\":\"类别\",\"row\":0,\"col\":0,\"rowspan\":3,\"colspan\":1},{\"text\":\"期末余额\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":4},{\"text\":\"账面价值\",\"row\":0,\"col\":5,\"rowspan\":3,\"colspan\":1},{\"text\":\"账面余额\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":2},{\"text\":\"坏账准备\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":2},{\"text\":\"金额\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"比例(%)\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"金额\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"计提比例(%)\",\"row\":2,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"单项计提坏账准备的应收账款\",\"row\":3,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"按组合计提坏账准备的应收账款\",\"row\":4,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"其中：信用风险特征组合\",\"row\":5,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"合计\",\"row\":6,\"col\":0,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 7047,
+    "total_tokens": 7363,
+    "completion_tokens": 316,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 6208,
+      "text_tokens": 839
+    },
+    "completion_tokens_details": {
+      "text_tokens": 316
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

@@ -1,0 +1,28 @@
+{
+  "row_count": 10,
+  "col_count": 9,
+  "header_rows": 2,
+  "row_labels": [
+    "Games by Continent",
+    "[空], Place, Dates, [空]",
+    "^ Asia",
+    "^ Europe",
+    "^ North America",
+    "v Oceania",
+    "Season, Number, Flag, City, Country, Year, From, To, Status",
+    "Summer, 16, [Flag], Melbourne, Australia, 1956, 22 November, 8 December, [空]",
+    "Summer, 27, [Flag], Sydney, Australia, 2000, 15 September, 1 October, [空]",
+    "^ South America"
+  ],
+  "column_labels": [
+    "Season / Continent Indicator",
+    "Number / Place (merged)",
+    "Flag / Place (merged)",
+    "City / Dates (merged)",
+    "Country / Dates (merged)",
+    "Year / Dates (merged)",
+    "From / Dates (merged)",
+    "To / Dates (merged)",
+    "Status / [Empty]"
+  ]
+}

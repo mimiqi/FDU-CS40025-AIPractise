@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "349",
+    "q02": "350",
+    "q03": "351",
+    "q04": "352",
+    "q05": "353",
+    "q06": "354",
+    "q07": "355",
+    "q08": "356",
+    "q09": "357",
+    "q10": "358"
+  },
+  "response": {
+    "id": "chatcmpl-771c408c-c219-9b7a-95bb-4556b421fc8b",
+    "object": "chat.completion",
+    "created": 1795087234,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"NINGBO\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"出境关别 NINGBO\"}},\n{\"key\":\"q02\",\"answer\":\"中文\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头境内发货人、商品编号等均为中文\"}},\n{\"key\":\"q03\",\"answer\":10,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"明细表头项号/商品编号/商品名称规格型号/数量及单位/单价/总价币制/原产国/最终目的国/境内货源地/征免共10列\"}},\n{\"key\":\"q04\",\"answer\":\"项号\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"明细表最左列表头 项号\"}},\n{\"key\":\"q05\",\"answer\":\"征免\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"明细表最右列表头 征免\"}},\n{\"key\":\"q06\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"手写批注含1PLT、121.75、1.2多个值，无法确定单一数值\"}},\n{\"key\":\"q07\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表中存在手写批注1PLT/121.75/1.2\"}},\n{\"key\":\"q08\",\"answer\":\"否\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"明细表为单行表头，无多级表头\"}},\n{\"key\":\"q09\",\"answer\":\"8539500000\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"商品编号 8539500000\"}},\n{\"key\":\"q10\",\"answer\":[\"否\",\"是\",\"否\",\"是\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"横向拍摄否；含单价/总价金额列是；无订单号字段否；有LED灯泡明细行是\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5228,
+      "total_tokens": 5688,
+      "completion_tokens": 460,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 1954,
+        "text_tokens": 3274
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

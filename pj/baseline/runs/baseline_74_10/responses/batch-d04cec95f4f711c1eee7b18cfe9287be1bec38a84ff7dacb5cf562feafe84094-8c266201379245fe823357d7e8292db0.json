@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "259",
+    "q02": "260",
+    "q03": "261",
+    "q04": "262",
+    "q05": "263",
+    "q06": "264",
+    "q07": "265",
+    "q08": "266",
+    "q09": "267",
+    "q10": "268"
+  },
+  "response": {
+    "id": "chatcmpl-68dbbd4e-af43-9e53-a974-f003b7c4ee81",
+    "object": "chat.completion",
+    "created": 1795087186,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"主表无可见标题\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"中文\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"表头及分类标签如“OCR专项”、“文档解析”均为中文\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": 8,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"左侧行标签列 + 7个模型数据列\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最左侧列（行标签列）顶部无表头文字\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"GPT-5.2-2025-12-11\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最右侧数据列表头\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": 94.6,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"GLM-OCR列与OmniDocBench v1.5行交叉处\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": 94.0,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"GLM-OCR列与OCRBench (Text)行交叉处\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": 96.5,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"GLM-OCR列与UniMERNet行交叉处\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": 85.2,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"GLM-OCR列与PubTabNet行交叉处\"\n    }\n  },\n  {\n    \"key\": \"q10\",\n    \"answer\": [\n      86.0,\n      93.7,\n      86.1,\n      \"GLM-OCR\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"GLM-OCR列对应TEDS_TEST、Nanonets-KIE、Handwritten-Forms行的值，以及被蓝色框突出显示的模型名称\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4986,
+      "total_tokens": 5745,
+      "completion_tokens": 759,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 682,
+        "text_tokens": 4304
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

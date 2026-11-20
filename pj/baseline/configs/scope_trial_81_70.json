@@ -1,0 +1,66 @@
+{
+  "81": {
+    "file": "010.png",
+    "question": "Day 2 有几个正式学习/项目任务卡片？不含午餐、晚餐、复盘、休息。",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "before": "4",
+    "answer": "3",
+    "evidence": "Day 2 有上午、下午和晚上三个带外框的正式任务卡片。下午外框里面用虚线分隔两项任务。按题干的卡片外框计数。"
+  },
+  "97": {
+    "file": "010.png",
+    "question": "Day 2 一天内包含几个正式任务卡片？不含午餐、晚餐、复盘和休息。",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "before": "4",
+    "answer": "3",
+    "evidence": "同图第 81 题问的也是正式任务卡片。上午、下午和晚上各有一个外框，下午外框里分列两项任务。"
+  },
+  "291": {
+    "file": "030.png",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+    "before": "4",
+    "answer": "3",
+    "evidence": "蓝色表头把表格分为 Povinnosti výrobcu、Príslušajúci právny predpis 和 Komentár 三个区。序号属于左侧义务字段的条目编号。按具名字段计数。"
+  },
+  "332": {
+    "file": "034.png",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "before": "姓名",
+    "answer": "起始日期",
+    "evidence": "第 331 题的八列和第 333 题的备注均对应底部任职记录表。对同一表读取最左侧表头起始日期，OCR 与原图一致。"
+  },
+  "385": {
+    "file": "039.png",
+    "question": "请提取“Gender female coefficient”对应的值。",
+    "source_sha256": "f374e5b680eaf29f16495b919f5381b6066b6175b6cb013ba8e0a67eb750b976",
+    "before": "0.048",
+    "answer": "0.0170",
+    "evidence": "第 379、384、387 题明确指向自评健康效用分组，第 386 题采用同组收入系数。统一按左侧自评健康效用组定位 Female 的 Coefficient，原图为 0.0170。"
+  },
+  "388": {
+    "file": "039.png",
+    "question": "请按表中顺序列出以下字段的答案：Multiple R-squared、Adjusted R-squared。",
+    "source_sha256": "f374e5b680eaf29f16495b919f5381b6066b6175b6cb013ba8e0a67eb750b976",
+    "before": "[\"0.1415\",\"0.1208\"]",
+    "answer": "[\"0.1028\",\"0.0877\"]",
+    "evidence": "与第 384、385、386 和 387 题统一读取自评健康效用组。原图左侧组的 Multiple R-squared 为 0.1028，Adjusted R-squared 为 0.0877。"
+  },
+  "703": {
+    "file": "073.pdf",
+    "question": "请从 73.pdf 的“表2（续）”中锆元素含量大于 1.5 的有多少个？",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "before": "2",
+    "answer": "1",
+    "evidence": "仅统计整个 Zr 区间都大于 1.5 的牌号。TB9 区间 3.5～4.5 满足。TB17 区间 0.5～2.5 横跨阈值。"
+  },
+  "876": {
+    "file": "090.png",
+    "question": "请计算包含 RowSpan=\"3\" 的两个合并区域覆盖的行数合计。",
+    "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+    "before": "6",
+    "answer": "3",
+    "evidence": "按原图实际可见的合并格计数。恢复的结构中只有左上角为第 2 行第 3 列的黄格印有 RowSpan=\"3\"，跨 3 行。其他两处标注为 RowSpan=\"5\"。"
+  }
+}

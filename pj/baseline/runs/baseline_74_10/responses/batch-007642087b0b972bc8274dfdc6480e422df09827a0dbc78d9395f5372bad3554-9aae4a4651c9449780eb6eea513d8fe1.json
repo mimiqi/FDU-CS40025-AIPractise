@@ -1,0 +1,41 @@
+{
+  "requested_keys": {
+    "q01": "52",
+    "q02": "53",
+    "q03": "54",
+    "q04": "55",
+    "q05": "56",
+    "q06": "57",
+    "q07": "58",
+    "q08": "59"
+  },
+  "response": {
+    "id": "chatcmpl-e26e93a8-ed05-933c-bb34-f063b15eb8bb",
+    "object": "chat.completion",
+    "created": 1795087050,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"key\":\"q01\",\"answer\":79954740.25,\"calculations\":[{\"index\":null,\"expression\":\"908086512.30-828131772.05\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":2,\"anchor\":\"固定资产情况表四.账面价值：期初合计908,086,512.30，期末合计828,131,772.05\"}},\n  {\"key\":\"q02\",\"answer\":386382973.78,\"calculations\":[{\"index\":null,\"expression\":\"161545571.17+224837402.61\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":2,\"anchor\":\"期末账面价值行：房屋及建筑物161,545,571.17，机器设备224,837,402.61\"}},\n  {\"key\":\"q03\",\"answer\":\"管网设备\",\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"期末账面价值行：管网设备429,265,075.91为各类别最高\"}},\n  {\"key\":\"q04\",\"answer\":120704863.24,\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"二.累计折旧-本期计提行合计120,704,863.24\"}},\n  {\"key\":\"q05\",\"answer\":5,\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"表头类别：房屋及建筑物、管网设备、机器设备、运输工具、办公电子及其他设备共5类\"}},\n  {\"key\":\"q06\",\"answer\":[\"311640136.81\",\"1502429632.12\",\"802815549.18\",\"33551089.51\",\"24711347.91\"],\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"一.账面原值-4.期末余额行按房屋及建筑物至办公电子及其他设备顺序\"}},\n  {\"key\":\"q07\",\"answer\":[\"\",\" \",\"81371.67\",\"1876349.13\",\"1767848.19\"],\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"购置行：房屋及建筑物、管网设备为空，机器设备81,371.67，运输工具1,876,349.13，办公电子及其他设备1,767,848.19\"}},\n  {\"key\":\"q08\",\"answer\":[\"\",\"81371.67\",\"1876349.13\"],\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"购置行：房屋及建筑(物)空，官网(管网/机器)设备对应81,371.67，运输工具1,876,349.13\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10017,
+      "total_tokens": 10739,
+      "completion_tokens": 722,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 6208,
+        "text_tokens": 3809
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-68ca0be8-bad9-9203-80ee-ceebc811f923",
+  "object": "chat.completion",
+  "created": 1794972646,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\": {\"row_count\": 12, \"col_count\": 10, \"header_rows\": 1, \"row_labels\": [\"Catchment\", \"Area (ha)\", \"Species\", \"% Area planted\", \"Mean annual rainfall (mm)\", \"*Rain distrib.\", \"Pre-treatment (years)\", \"Forest age (years)\", \"Mean soil depth (m)\", \"BFI\", \"Key references\"], \"column_labels\": [\"Catchment\", \"Area (ha)\", \"Species\", \"% Area planted\", \"Mean annual rainfall (mm)\", \"*Rain distrib.\", \"Pre-treatment (years)\", \"Forest age (years)\", \"Mean soil depth (m)\", \"BFI\", \"Key references\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2786,
+    "total_tokens": 2932,
+    "completion_tokens": 146,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 2438,
+      "text_tokens": 348
+    },
+    "completion_tokens_details": {
+      "text_tokens": 146
+    }
+  },
+  "_pipeline_stage": "plan"
+}

@@ -1,0 +1,304 @@
+{
+  "006.pdf": {
+    "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+    "native_regions": {
+      "aging": {
+        "page": 1, "bbox": [150, 294, 850, 500], "row_label_end": 308,
+        "columns": {"期末余额": [500, 615], "期初余额": [745, 845]}
+      },
+      "allowance_detail": {
+        "page": 2, "bbox": [150, 275, 860, 409], "row_label_end": 365,
+        "columns": {"账面余额": [399, 504], "坏账准备": [530, 626]}
+      },
+      "allowance_movement": {
+        "page": 2, "bbox": [149, 714, 850, 808], "row_label_end": 272,
+        "row_windows": [[757, 780]],
+        "columns": {"期初余额": [292, 377], "期末余额": [760, 845]}
+      }
+    },
+    "plans": {
+      "28": {
+        "question": "应收账款表，1年以内账款，本期变动是多少？",
+        "region": "aging", "operation": "差值",
+        "axes": [["1 年以内", "期末余额"], ["1 年以内", "期初余额"]]
+      },
+      "29": {
+        "question": "应收账款表，5年以上账款，本期变动是多少？",
+        "region": "aging", "operation": "差值",
+        "axes": [["5 年以上", "期末余额"], ["5 年以上", "期初余额"]]
+      },
+      "30": {
+        "question": "应收账款表，2年以内账款，本期变动是多少？",
+        "region": "aging", "operation": "差值",
+        "axes": [["1 年以内", "期末余额"], ["1－2 年", "期末余额"], ["1 年以内", "期初余额"], ["1－2 年", "期初余额"]]
+      },
+      "31": {
+        "question": "应收账款表，3年以内账款，本期变动是多少？",
+        "region": "aging", "operation": "差值",
+        "axes": [["1 年以内", "期末余额"], ["1－2 年", "期末余额"], ["2－3 年", "期末余额"], ["1 年以内", "期初余额"], ["1－2 年", "期初余额"], ["2－3 年", "期初余额"]]
+      },
+      "39": {
+        "question": "坏账表中，单项计提坏账准备的金额期末余额与期初余额的差值是多少？",
+        "region": "allowance_movement", "operation": "差值",
+        "axes": [["单项计提坏账准备的应收账款", "期末余额"], ["单项计提坏账准备的应收账款", "期初余额"]]
+      },
+      "40": {
+        "question": "坏账表中，单项计提坏账准备的金额期末余额与期初余额的差值是多少？",
+        "region": "allowance_movement", "operation": "差值",
+        "axes": [["单项计提坏账准备的应收账款", "期末余额"], ["单项计提坏账准备的应收账款", "期初余额"]]
+      },
+      "48": {
+        "question": "单项计提坏账准备表，新疆蓝海新能源有限公司和新疆海联三邦投资有限公司合计后，计提比例是多少？",
+        "region": "allowance_detail", "operation": "比例", "decimals": 2,
+        "axes": [["新疆蓝海新能源有限公司", "坏账准备"], ["新疆海联三邦投资有限公司", "坏账准备"], ["新疆蓝海新能源有限公司", "账面余额"], ["新疆海联三邦投资有限公司", "账面余额"]]
+      },
+      "49": {
+        "question": "单项计提坏账准备表，预计无法回收的账款总计多少？",
+        "region": "allowance_detail", "operation": "合计",
+        "axes": [["新疆海联三邦投资有限公司", "账面余额"], ["昌吉市御足堂康体有限公司", "账面余额"], ["昌吉市金海快捷宾馆", "账面余额"]]
+      }
+    }
+  },
+  "007.pdf": {
+    "source_sha256": "9b406186166cb81c1b57492688a0aa7ff70ebbf60d1d7fc568f85750fee6d189",
+    "native_regions": {
+      "fixed_assets": {
+        "page": 1, "bbox": [145, 670, 870, 747], "row_label_end": 335,
+        "columns": {"期末余额": [500, 644], "期初余额": [717, 869]}
+      },
+      "fixed_asset_breakdown": {
+        "page": 2, "bbox": [142, 138, 898, 893], "row_label_end": 225,
+        "row_windows": [[481, 503], [843, 865]],
+        "columns": {"房屋及建筑物": [236, 328], "管网设备": [350, 456], "机器设备": [469, 564],
+                    "运输工具": [585, 671], "办公电子及其他设备": [693, 777]}
+      }
+    },
+    "plans": {
+      "52": {
+        "question": "固定资产期初账面价值合计比期末账面价值合计多多少？",
+        "region": "fixed_assets", "operation": "差值",
+        "axes": [["合计", "期初余额"], ["合计", "期末余额"]]
+      },
+      "53": {
+        "question": "固定资产中房屋及建筑物和机器设备的期末账面价值合计是多少？",
+        "region": "fixed_asset_breakdown", "operation": "合计",
+        "axes": [["1．期末账面价值", "房屋及建筑物"], ["1．期末账面价值", "机器设备"]]
+      },
+      "55": {
+        "question": "固定资产累计折旧本期计提合计是多少？",
+        "region": "fixed_asset_breakdown", "operation": "合计",
+        "axes": [["本期计提", "房屋及建筑物"], ["本期计提", "管网设备"], ["本期计提", "机器设备"],
+                 ["本期计提", "运输工具"], ["本期计提", "办公电子及其他设备"]]
+      }
+    }
+  },
+  "008.pdf": {
+    "source_sha256": "1eeeb909d9c40cd01ecf254a91cca2ac8aece711442b1ba6439888e1b4a56201",
+    "native_regions": {
+      "management_pay": {
+        "page": 1, "bbox": [150, 611, 850, 647], "row_label_end": 300,
+        "columns": {"本期发生额": [515, 642], "上期发生额": [718, 848]}
+      },
+      "other_receivables": {
+        "page": 1, "bbox": [152, 843, 841, 912], "row_label_end": 475,
+        "row_windows": [[861, 874], [881, 910]],
+        "columns": {"期末账面余额": [486, 567]}
+      }
+    },
+    "plans": {
+      "64": {
+        "question": "关键管理人员薪酬本期比上期减少多少？",
+        "region": "management_pay", "operation": "差值",
+        "axes": [["关键管理人员薪酬", "上期发生额"], ["关键管理人员薪酬", "本期发生额"]]
+      },
+      "70": {
+        "question": "其他应收款中两家关联方的期末账面余额合计是多少？",
+        "region": "other_receivables", "operation": "合计",
+        "axes": [["伊宁市联创城市建设集团公司", "期末账面余额"], ["昌吉市德声房地产经纪有限公司", "期末账面余额"]]
+      }
+    }
+  },
+  "058.pdf": {
+    "source_sha256": "e912aa0906e21cc5be7f4f752bf605bc0f2a9cad8566fea37a343bd572c06775",
+    "native_regions": {
+      "world_knowledge": {
+        "page": 1, "bbox": [130, 182, 875, 354], "row_label_end": 390,
+        "columns": {"DeepSeek-V3.2 Base": [467, 580], "DeepSeek-V4-Pro Base": [738, 866]}
+      }
+    },
+    "plans": {
+      "556": {
+        "question": "请计算 MMLU-Pro (EM) 中 DeepSeek-V4-Pro Base 比 DeepSeek-V3.2 Base 高多少分。",
+        "region": "world_knowledge", "operation": "差值",
+        "axes": [["MMLU-Pro (EM)", "DeepSeek-V4-Pro Base"], ["MMLU-Pro (EM)", "DeepSeek-V3.2 Base"]]
+      },
+      "558": {
+        "question": "请计算 World Knowl. 下 C-Eval 与 CMMLU 两项中 DeepSeek-V4-Pro Base 分数之和。",
+        "region": "world_knowledge", "operation": "合计",
+        "axes": [["C-Eval (EM)", "DeepSeek-V4-Pro Base"], ["CMMLU (EM)", "DeepSeek-V4-Pro Base"]]
+      }
+    }
+  },
+  "059.pdf": {
+    "source_sha256": "bddd7af90f61c3025aab95b5e1c842ed31e8dc386412a4def25852019e8299c2",
+    "native_regions": {
+      "model_benchmarks": {
+        "page": 1, "bbox": [131, 172, 880, 500], "row_label_end": 350,
+        "columns": {"Gemini-3.1-Pro High": [535, 584], "K2.6 Thinking": [643, 685], "GLM-5.1 Thinking": [724, 768], "DS-V4-Pro Max": [809, 855]}
+      }
+    },
+    "plans": {
+      "566": {
+        "question": "请计算 GPQA Diamond 中 Gemini-3.1-Pro High 与 DS-V4-Pro Max 的分差。",
+        "region": "model_benchmarks", "operation": "差值",
+        "axes": [["GPQA Diamond (Pass@1)", "Gemini-3.1-Pro High"], ["GPQA Diamond (Pass@1)", "DS-V4-Pro Max"]]
+      },
+      "568": {
+        "question": "请计算 BrowseComp (Pass@1) 中 Gemini-3.1-Pro High、K2.6 Thinking、GLM-5.1 Thinking 三者平均分，保留两位小数。",
+        "region": "model_benchmarks", "operation": "平均值", "decimals": 2,
+        "axes": [["BrowseComp (Pass@1)", "Gemini-3.1-Pro High"], ["BrowseComp (Pass@1)", "K2.6 Thinking"], ["BrowseComp (Pass@1)", "GLM-5.1 Thinking"]]
+      }
+    }
+  },
+  "060.pdf": {
+    "source_sha256": "f35a42e1b0773ae4554bad01bfba78efe080f1b9339e33420c17f5f6e8c7e37c",
+    "native_regions": {
+      "table_10": {
+        "page": 1, "bbox": [118, 475, 883, 572], "row_label_end": 445,
+        "columns": {"Output tokens": [758, 814]}
+      }
+    },
+    "plans": {
+      "577": {
+        "question": "请计算 Table 10 中两种版本 Output tokens 的差值。",
+        "region": "table_10", "operation": "差值",
+        "axes": [["V4 Agentic Search", "Output tokens"], ["V4 Retrieval Augmented Search", "Output tokens"]]
+      }
+    },
+    "bands": [
+      {
+        "page": 1, "bbox": [121, 338, 879, 450], "row_label_end": 310,
+        "rows": {"Table 9 中 Total": "Total (总计)"},
+        "columns": {"Agent Win": [480, 553], "RAG Win": [596, 680]}
+      },
+      {
+        "page": 1, "bbox": [119, 634, 895, 893], "row_label_end": 332,
+        "rows": {"Table 11 中 TOTAL": "TOTAL (总计)"},
+        "columns": {"V4 win": [559, 640], "V3.2 win": [647, 744]}
+      }
+    ]
+  },
+  "061.pdf": {
+    "source_sha256": "6d49335e03a4fcc5f301e3dd7e9dea0cc540fc7490d99813430eea95f59ed2aa",
+    "native_regions": {
+      "media_writing": {
+        "page": 1, "bbox": [119, 370, 904, 491], "row_label_end": 490,
+        "columns": {"DS win": [563, 605], "Gem win": [649, 687]}
+      }
+    },
+    "plans": {
+      "588": {
+        "question": "请计算 Media Writing 的 Subtotal 中 DS win 与 Gem win 的合计。",
+        "region": "media_writing", "operation": "合计",
+        "axes": [["Subtotal (小计)", "DS win"], ["Subtotal (小计)", "Gem win"]]
+      }
+    },
+    "bands": [{
+      "page": 1, "bbox": [119, 153, 904, 891], "row_label_end": 450,
+      "rows": {"Business Writing 中 Report": "Report (报告)"},
+      "columns": {"DS win": [536, 622], "Gem win": [631, 731]}
+    }]
+  },
+  "062.pdf": {
+    "source_sha256": "c057c53f4b9d73e25132da6704a03e58a1c932d0eb645da6bf3e47c8a631b210",
+    "bands": [{
+      "page": 1, "bbox": [119, 221, 899, 520], "row_label_end": 289,
+      "rows": {"Fiction": "Fiction (小说故事)", "Fan Fiction": "Fan Fiction (同人文)"},
+      "columns": {"指令遵循 DS win": [334, 383], "写作质量 DS win": [672, 720], "写作质量 Gem win": [722, 774]}
+    }]
+  },
+  "063.pdf": {
+    "source_sha256": "8e6caf836c84a37e7ff64dc584367d2ac9bea51b5b47c29be05dc242a61e4114",
+    "bands": [{
+      "page": 1, "bbox": [117, 125, 430, 891], "row_label_end": 142,
+      "rows": {
+        "Cathedral Peak 2": "Cathedral Peak 2 (SA)", "Cathedral Peak 3": "Cathedral Peak 3 (SA)",
+        "Traralgon Ck": "Traralgon Ck (Vic)", "Biesievlei": "Biesievlei (SA)"
+      },
+      "columns": {"Area (ha)": [142, 215], "Mean annual rainfall": [390, 451]}
+    }]
+  },
+  "064.pdf": {
+    "source_sha256": "6f21d3c43694d343cb2d015e1744eb79fe547419cff12c4eb51b5dadc41fd090",
+    "bands": [{
+      "page": 1, "bbox": [79, 167, 914, 333], "row_label_end": 171,
+      "columns": {"Published total flow reduction": [449, 494], "Estimated total flow reduction": [737, 800]},
+      "footnote_suffix": {"Estimated total flow reduction": "d"}
+    }]
+  },
+  "068.pdf": {
+    "source_sha256": "0a12df1990402a3f95884b2fa59362e0f30a95fc31a0c18e2f27e7726692a613",
+    "bands": [{
+      "page": 1, "bbox": [129, 85, 870, 274], "row_label_end": 257,
+      "rows": {"TABFACT 中 TAPASLARGE inter": "TAPASLARGE inter", "TABFACT 中 TABLEFORMERLARGE inter": "TABLEFORMERLARGE inter"},
+      "columns": {
+        "Before Perturb test": [315, 375], "After Perturb test": [652, 722],
+        "After testsimple": [728, 807], "After testcomplex": [824, 911]
+      }
+    }]
+  },
+  "069.pdf": {
+    "source_sha256": "c768e1c1d84f899604e06b2e441889cae6fd9d161dfdb15258a7fb601327c035",
+    "bands": [{
+      "page": 1, "bbox": [527, 85, 867, 265], "row_label_end": 442,
+      "columns": {"Before ALL": [439, 521], "After ALL": [773, 855]}
+    }]
+  },
+  "070.pdf": {
+    "source_sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+    "bands": [{
+      "page": 1, "bbox": [520, 280, 910, 389], "row_label_end": 315,
+      "rows": {"CostFilter": "CostFilter [10]"},
+      "columns": {"MDE/s": [640, 770]}
+    }]
+  },
+  "076.jpg": {
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "image_regions": {
+      "income_statement": {
+        "page": 1, "bbox": [40, 109, 647, 710], "row_label_end": 480,
+        "columns": {"Year 1": [555, 647]}
+      }
+    },
+    "plans": {
+      "736": {
+        "question": "请计算 Total Revenue 减 Total COGS 后的 Total Gross Profit。",
+        "region": "income_statement", "operation": "合计",
+        "axes": [["Total Revenue", "Year 1"], ["Total Cost of Goods Sold (COGS)", "Year 1"]],
+        "check_total": ["Total Gross Profit", "Year 1"]
+      },
+      "737": {
+        "question": "请计算 Sales & Marketing、Research & Development、General & Administrative 三项经营费用合计。",
+        "region": "income_statement", "operation": "合计",
+        "axes": [["Sales & Marketing", "Year 1"], ["Research & Development", "Year 1"], ["General & Administrative", "Year 1"]],
+        "check_total": ["Total Operating Expenses", "Year 1"]
+      }
+    }
+  },
+  "077.pdf": {
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "native_regions": {
+      "income_statement": {
+        "page": 2, "bbox": [80, 99, 923, 407], "row_label_end": 450,
+        "columns": {"2021": [639, 708], "2020": [744, 811], "2019": [845, 913]}
+      }
+    },
+    "plans": {
+      "748": {
+        "question": "请计算 2021、2020、2019 三年 NET INCOME 合计。",
+        "region": "income_statement", "operation": "合计",
+        "axes": [["NET INCOME", "2021"], ["NET INCOME", "2020"], ["NET INCOME", "2019"]]
+      }
+    }
+  }
+}

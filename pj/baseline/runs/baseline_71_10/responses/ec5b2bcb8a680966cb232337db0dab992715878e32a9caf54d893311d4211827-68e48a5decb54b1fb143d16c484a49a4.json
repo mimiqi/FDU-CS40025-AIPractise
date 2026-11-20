@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-0d695a3c-6167-9195-96f9-bd652bdc7f16",
+  "object": "chat.completion",
+  "created": 1794972848,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":10,\"col_count\":7,\"cells\":[{\"text\":\"The Error Rate on Different Forms\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":7},{\"text\":\"Form name\",\"row\":1,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"A\",\"row\":1,\"col\":1,\"rowspan\":2,\"colspan\":1},{\"text\":\"B\",\"row\":1,\"col\":2,\"rowspan\":2,\"colspan\":1},{\"text\":\"Total fields\\n(X = A × B)\",\"row\":1,\"col\":3,\"rowspan\":2,\"colspan\":1},{\"text\":\"Fields with errors (Y)\",\"row\":1,\"col\":4,\"rowspan\":2,\"colspan\":1},{\"text\":\"Error rate' (Y/X) × 100 (%)\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":2},{\"text\":\"X/Y\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"%age\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 982,
+    "total_tokens": 1229,
+    "completion_tokens": 247,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 272,
+      "text_tokens": 710
+    },
+    "completion_tokens_details": {
+      "text_tokens": 247
+    }
+  },
+  "_pipeline_stage": "cells"
+}

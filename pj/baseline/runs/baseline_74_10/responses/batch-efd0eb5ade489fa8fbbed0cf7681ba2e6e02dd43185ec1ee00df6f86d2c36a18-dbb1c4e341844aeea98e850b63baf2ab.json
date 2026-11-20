@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "519",
+    "q02": "520",
+    "q03": "521",
+    "q04": "522",
+    "q05": "523",
+    "q06": "524",
+    "q07": "525",
+    "q08": "526",
+    "q09": "527",
+    "q10": "528"
+  },
+  "response": {
+    "id": "chatcmpl-8851b4c5-03d6-9c01-8c6d-ea65447653aa",
+    "object": "chat.completion",
+    "created": 1795087318,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"套餐表\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"页面顶部居中文字“套餐表”\"}},\n{\"key\":\"q02\",\"answer\":\"中文\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头“套餐、处理器、内存...”及内容均为中文，型号为通用缩写\"}},\n{\"key\":\"q03\",\"answer\":13,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头行：套餐|处理器|内存|固态盘1|固态盘2|机械盘1|机械盘2|系统|屏幕|显卡|显存|价格|活动价\"}},\n{\"key\":\"q04\",\"answer\":\"套餐\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头最左列文字“套餐”\"}},\n{\"key\":\"q05\",\"answer\":\"活动价\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头最右列文字“活动价”\"}},\n{\"key\":\"q06\",\"answer\":\"官方标配（原封）\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"首列数据行：官方标配（原封）、套餐A(定制)等\"}},\n{\"key\":\"q07\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"注1：红色表示本店定制；表中多处红色文字如“256G”、“512G”、“(定制)”\"}},\n{\"key\":\"q08\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"内存列多行含“DDR4”，加内存行注明“仅限DDR4”\"}},\n{\"key\":\"q09\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头含“价格”列，各行有对应数值\"}},\n{\"key\":\"q10\",\"answer\":[\"499\",\"79999\",\"是\",3],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"活动价列最小值499（加内存行），最大值79999（套餐H行）；注2含免费换新规则；表下注1、注2、注3共3条\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5064,
+      "total_tokens": 5562,
+      "completion_tokens": 498,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 352,
+        "text_tokens": 4712
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

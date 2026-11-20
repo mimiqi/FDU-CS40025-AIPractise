@@ -1,0 +1,26 @@
+{
+  "row_count": 10,
+  "col_count": 7,
+  "header_rows": 2,
+  "row_labels": [
+    "Catchment | Year | Rainfall (mm) | Total flow reduction (%) | Low flow reduction (%) | Estimated from Fig. 4",
+    "(表头续行，前5列空白) | (表头续行，前5列空白) | (表头续行，前5列空白) | (表头续行，前5列空白) | (表头续行，前5列空白) | Total flow reduction (%) | Low flow reduction (%)",
+    "Cathedral Peak 2 | 21 | 1516 (+80) | 50 | 48 | 57 | 54",
+    "Cathedral Peak 3 | 18 | 1556 (+52) | 60 | 53 | 62d | 53",
+    "Lambrechtsbos A | 13 | 1111 (-23) | 41 | 34 | 41 | 38",
+    "Lambrechtsbos B | 18 | 1079 (-9) | 69 | 78 | 58 | 63",
+    "Biesievlei | 20 | 1388 (+6) | 52 | 62 | 52 | 60",
+    "Redhill | 9 | 783 (-93) | 66 | 100 | 75 | 100",
+    "Stewarts Ck 5 | 20 | 1249 (+93) | 69 | 64 | 64 | 64",
+    "Glendhu | Average reduction | (空) | 27 | <20 | 32 | 35"
+  ],
+  "column_labels": [
+    "Catchment (流域名称)",
+    "Year (年份)",
+    "Rainfall (mm) (降雨量)",
+    "Total flow reduction (%) (总流量减少百分比)",
+    "Low flow reduction (%) (低流量减少百分比)",
+    "Estimated from Fig. 4: Total flow reduction (%) (图4估算：总流量减少百分比)",
+    "Estimated from Fig. 4: Low flow reduction (%) (图4估算：低流量减少百分比)"
+  ]
+}

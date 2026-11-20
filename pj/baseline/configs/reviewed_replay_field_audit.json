@@ -1,0 +1,58 @@
+{
+  "94": {
+    "file": "010.png",
+    "question": "14:00-17:30 时段中，哪些天的卡片带有绿色“成果”标签？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "[\"Day 1\",\"Day 3\",\"Day 4\",\"Day 5\"]",
+    "evidence": "010.png 14:00–17:30 行，Day 1 的绿色标签为“成果启动：项目立项”，Day 3、4、5 有“成果：”标签。Day 6 的绿色标签为“结营证书+项目档案”，该日的“成果：Pitch路演全记录”位于上午。"
+  },
+  "97": {
+    "file": "010.png",
+    "question": "Day 2 一天内包含几个正式任务卡片？不含午餐、晚餐、复盘和休息。",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "4",
+    "evidence": "010.png Day 2 有上午“AI应用商业探索”、下午“用户与问题拆解”和“产品方案设计”、晚上“导师评审项目方向”四项正式任务。同一条件下第81题也为4。"
+  },
+  "208": {
+    "file": "021.jpg",
+    "question": "请按表中顺序列出以下字段的答案：BTM Si%、2HM C%、红色限制单元数量、绿色数值单元数量。",
+    "source_sha256": "45b39e126d43046f4e06a626361dc3f3f8cc8b658591a0926ca7ae87c8f2daae",
+    "answer": "[\"0.220\",\"0.450\",8,16]",
+    "evidence": "021.jpg 将题干的 BTM 按同表的 B7M 读取。B7M 绿色数据行 Si% 为0.220；2HM 的 C% 为0.450。4行红色限值、8行绿色数据各有2个对应颜色的格子。旧首项0.260是2HM的Si%。"
+  },
+  "308": {
+    "file": "031.png",
+    "question": "请按表中顺序列出以下字段的答案：Borboleta Transgênero nota、满分队伍数量、最高分、最低分。",
+    "source_sha256": "551a00e2b6607c305012ac3889d5dbb3d0c8f300be9fe9c2987f8671d327028f",
+    "answer": "[\"10\",3,10,\"9,3\"]",
+    "evidence": "031.png Borboleta Transgênero 行的 Nota 列为10，旁边文字列 Notas por Extenso 为 DEZ。6支队伍中3支获10分，最低为原表的9,3。"
+  },
+  "373": {
+    "file": "038.png",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "26c9ea2646186eb13203d9d4cfb6fe1df39280a8bd9fb6b40b54cc9f971b8dce",
+    "answer": "1",
+    "evidence": "038.png 主表是上方 Factor / Levels，六个底层字段为 Complete name、Coded name、Range、−1、0、1。Average particle size (nm) 属于下方的 Adsorbent 表。"
+  },
+  "414": {
+    "file": "043.jpg",
+    "question": "请提取“一级分类数量”对应的值。",
+    "source_sha256": "b2a0499fa988c86112e3a1c479f007b433936bed939384ba592d35ea86d50c44",
+    "answer": "6",
+    "evidence": "043.jpg 表中“一级”列有模型能力、工具平台能力、开放性、应用广度、应用深度、应用生态六个合并格。分类列有三个合并格。"
+  },
+  "498": {
+    "file": "052.jpg",
+    "question": "请按表中顺序列出以下字段的答案：是否含单价列、是否含金额列、是否含多行明细、是否横向拍摄。",
+    "source_sha256": "4dc5ea620d7ee114a8962a2d47d658d8768dad86dacc7efa6a8de5a5e53a7c72",
+    "answer": "[\"是\",\"是\",\"是\",\"是\"]",
+    "evidence": "052.jpg 正向图像 2048×1449，表头横向排布。商品明细有两行，单价与总价都属于“单价/总价/币制”列。"
+  },
+  "896": {
+    "file": "092.jpg",
+    "question": "请计算 Rework 行 Contracts Generated per Month 与 Avg Target per Month 的乘积。",
+    "source_sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+    "answer": "8999997.75",
+    "evidence": "092.jpg Rework 行第9列 Contracts Generated per Month 为6.75，第11列 Avg Target per Month 为1333333；乘积为8999997.75。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-9827f314-2823-9da2-a6fe-80e15929eb68",
+  "object": "chat.completion",
+  "created": 1794982211,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\": {\"header_rows\": 2, \"row_labels\": [\"Year Ended December 31,\", \"2015\", \"Net product sales\", \"Net service sales\", \"Total net sales\", \"Operating expenses:\", \"Cost of sales\", \"Fulfillment\", \"Marketing\", \"Technology and content\", \"General and administrative\", \"Other operating expense, net\", \"Total operating expenses\", \"Operating income\", \"Interest income\", \"Interest expense\", \"Other income (expense), net\", \"Total non-operating income (expense)\", \"Income before income taxes\", \"Provision for income taxes\", \"Equity-method investment activity, net of tax\", \"Net income\", \"Basic earnings per share\", \"Diluted earnings per share\", \"Weighted-average shares used in computation of earnings per share:\", \"Basic\", \"Diluted\"], \"column_labels\": [\"项目\", \"2015\", \"2016\", \"2017\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1172,
+    "total_tokens": 1373,
+    "completion_tokens": 201,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 842,
+      "text_tokens": 330
+    },
+    "completion_tokens_details": {
+      "text_tokens": 201
+    }
+  },
+  "_pipeline_stage": "plan_v2"
+}

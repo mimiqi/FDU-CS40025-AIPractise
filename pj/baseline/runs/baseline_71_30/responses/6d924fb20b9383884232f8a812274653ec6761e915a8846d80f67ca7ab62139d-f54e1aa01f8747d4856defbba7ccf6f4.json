@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-5af22272-1779-9695-92f1-7e736372c768",
+  "object": "chat.completion",
+  "created": 1794982180,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[{\"text\":\"Invoice #123456789\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"14 January 2025\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":2},{\"text\":\"Pay to:\\nAcme Billing Co.\\n123 Main St.\\nCityville, NA 12345\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"Customer:\\nJohn Smith\\n321 Willow Way\\nSoutheast Northwesternshire, MA 54321\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":2},{\"text\":\"Name / Description\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Qty.\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"@\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Cost\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 945,
+    "total_tokens": 1196,
+    "completion_tokens": 251,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 442,
+      "text_tokens": 503
+    },
+    "completion_tokens_details": {
+      "text_tokens": 251
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

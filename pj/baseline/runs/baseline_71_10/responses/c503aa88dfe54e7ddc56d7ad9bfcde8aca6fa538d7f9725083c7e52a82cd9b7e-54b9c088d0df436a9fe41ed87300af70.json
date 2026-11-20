@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-37f4ca0b-4f82-91ec-a87e-e9b56eba2d3d",
+  "object": "chat.completion",
+  "created": 1794972891,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":9,\"col_count\":6,\"header_rows\":1,\"row_labels\":[\"A\",\"B\",\"C\",\"D\",\"E\",\"F\",\"Row 1\",\"Row 2\",\"Row 3\"],\"column_labels\":[\"Column A\",\"Column B\",\"Column C\",\"Column D\",\"Column E\",\"Column F\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 663,
+    "total_tokens": 731,
+    "completion_tokens": 68,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 211,
+      "text_tokens": 452
+    },
+    "completion_tokens_details": {
+      "text_tokens": 68
+    }
+  },
+  "_pipeline_stage": "plan"
+}

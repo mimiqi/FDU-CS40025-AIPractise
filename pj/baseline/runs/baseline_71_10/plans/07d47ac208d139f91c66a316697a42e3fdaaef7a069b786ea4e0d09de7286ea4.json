@@ -1,0 +1,23 @@
+{
+  "row_count": 9,
+  "col_count": 5,
+  "header_rows": 1,
+  "row_labels": [
+    "表头行：Method, GPU, MDE/s¹, FPS², Error³",
+    "数据行：Our Method, GeForce GTX 680, 215.7, 90, 6.20",
+    "数据行：CostFilter [10], GeForce GTX 480, 57.9, 24, 5.55",
+    "数据行：FastBilateral [7], Tesla C2070, 50.6, 21, 7.31",
+    "数据行：RealtimeBFV [8], GeForce 8800 GTX, 114.3, 46, 7.65",
+    "数据行：RealtimeBP [21], GeForce 7900 GTX, 20.9, 8, 7.69",
+    "数据行：ESAW [6], GeForce 8800 GTX, 194.8, 79, 8.21",
+    "数据行：RealTimeGPU [5], Radeon XL1800, 52.8, 21, 9.82",
+    "数据行：DCBGrid [19], Quadro FX 5800, 25.1, 10, 10.90"
+  ],
+  "column_labels": [
+    "方法名称 (Method)",
+    "图形处理器型号 (GPU)",
+    "每秒百万视差估计值 (MDE/s¹)",
+    "帧率 (FPS²)",
+    "错误率 (Error³)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "759",
+  "question_type": "structure",
+  "fingerprint": "6ef56c94c8282f01e5a2602203087d4d44a8c6b93da13dc697564d25a2d9c231",
+  "cached": false,
+  "answer": "{\"row_count\":40,\"col_count\":4,\"cells\":[{\"text\":\"Item\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"Year Ended December 31,\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":3},{\"text\":\"2015\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"2016\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"2017\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 8.406,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned_v2",
+  "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+  "scope_validation": "passed"
+}

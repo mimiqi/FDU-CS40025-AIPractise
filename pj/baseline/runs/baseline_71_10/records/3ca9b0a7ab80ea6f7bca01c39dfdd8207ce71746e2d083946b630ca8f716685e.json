@@ -1,0 +1,14 @@
+{
+  "id": "849",
+  "question_type": "structure",
+  "fingerprint": "3ca9b0a7ab80ea6f7bca01c39dfdd8207ce71746e2d083946b630ca8f716685e",
+  "cached": false,
+  "answer": "{\"row_count\":10,\"col_count\":9,\"cells\":[{\"text\":\"Games by Continent\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":9},{\"text\":\"\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"Place\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":3},{\"text\":\"Dates\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":3},{\"text\":\"\",\"row\":1,\"col\":8,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 5.89,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

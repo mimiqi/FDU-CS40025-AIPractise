@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-5caaf53e-c91f-970d-9e39-3477c9a7671e",
+  "object": "chat.completion",
+  "created": 1794982183,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\": {\"header_rows\": 3, \"row_labels\": [\"Common Stock / Investor Rounds / Exit\", \"Founders' Shares / Stock Options / Round 1 / Round 2 / $20,000,000 Multiple\", \"Shares / % / Shares / % / $ / Shares / % / $ / Shares / %\", \"Common\", \"Founders\", \"Founder 1\", \"Founder 2\", \"Total Founders\", \"Stock Options\", \"\", \"Total Common\", \"Investor Rounds\", \"Round 1\", \"Total Round 1\", \"Round 2\", \"Total Round 2\", \"Total Investor Rounds\", \"Total\", \"Pre-money Valuation\", \"Post-money Valuation\"], \"column_labels\": [\"Row Labels\", \"Founders' Shares\", \"Stock Options\", \"Round 1\", \"Round 2\", \"Exit\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1172,
+    "total_tokens": 1357,
+    "completion_tokens": 185,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 842,
+      "text_tokens": 330
+    },
+    "completion_tokens_details": {
+      "text_tokens": 185
+    }
+  },
+  "_pipeline_stage": "plan_v2"
+}

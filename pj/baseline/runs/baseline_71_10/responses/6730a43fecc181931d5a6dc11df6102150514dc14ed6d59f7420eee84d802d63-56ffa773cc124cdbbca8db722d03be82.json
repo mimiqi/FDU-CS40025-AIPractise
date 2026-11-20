@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-06694655-1bf1-9b7d-ba85-4310d047b2e3",
+  "object": "chat.completion",
+  "created": 1794972847,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":10,\"col_count\":12,\"cells\":[{\"text\":\"表1-2 分部分项工程量清单及计价表（号清单）\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":12},{\"text\":\"单位工程及专业工程名称：浦沿街道六合天寓污水零直排工程-市政 第7页共10页\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":12},{\"text\":\"序号\",\"row\":2,\"col\":0,\"rowspan\":3,\"colspan\":1},{\"text\":\"项目编码\",\"row\":2,\"col\":1,\"rowspan\":3,\"colspan\":1},{\"text\":\"项目名称\",\"row\":2,\"col\":2,\"rowspan\":3,\"colspan\":1},{\"text\":\"项目特征描述\",\"row\":2,\"col\":3,\"rowspan\":3,\"colspan\":1},{\"text\":\"计量单位\",\"row\":2,\"col\":4,\"rowspan\":3,\"colspan\":1},{\"text\":\"工程量\",\"row\":2,\"col\":5,\"rowspan\":3,\"colspan\":1},{\"text\":\"综合单价(元)\",\"row\":2,\"col\":6,\"rowspan\":3,\"colspan\":1},{\"text\":\"合价(元)\",\"row\":2,\"col\":7,\"rowspan\":3,\"colspan\":1},{\"text\":\"其中\",\"row\":2,\"col\":8,\"rowspan\":1,\"colspan\":3},{\"text\":\"备注\",\"row\":2,\"col\":11,\"rowspan\":3,\"colspan\":1},{\"text\":\"人工费\",\"row\":3,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"机械费\",\"row\":3,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"管理费\",\"row\":3,\"col\":10,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1814,
+    "total_tokens": 2222,
+    "completion_tokens": 408,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 884,
+      "text_tokens": 930
+    },
+    "completion_tokens_details": {
+      "text_tokens": 408
+    }
+  },
+  "_pipeline_stage": "cells"
+}

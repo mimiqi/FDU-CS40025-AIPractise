@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "489",
+    "q02": "490",
+    "q03": "491",
+    "q04": "492",
+    "q05": "493",
+    "q06": "494",
+    "q07": "495",
+    "q08": "496",
+    "q09": "497",
+    "q10": "498"
+  },
+  "response": {
+    "id": "chatcmpl-690010f8-4d92-9f2b-a0d5-eb41094ff7c0",
+    "object": "chat.completion",
+    "created": 1795087300,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":[\"注塑机MA3200IIS/1700\",\"注塑机MA860/260G\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"商品名称及规格型号列，项号1和2\"}},\n{\"key\":\"q02\",\"answer\":\"中文\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头如境内发货人、出境关别等均为中文\"}},\n{\"key\":\"q03\",\"answer\":9,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"主表商品明细区表头：项号、商品编号、商品名称及规格型号、数量及单位、单价/总价/币制、原产国（地区）、最终目的国（地区）、境内货源地、征免\"}},\n{\"key\":\"q04\",\"answer\":\"项号\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"商品明细表最左列表头\"}},\n{\"key\":\"q05\",\"answer\":\"征免\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"商品明细表最右列表头\"}},\n{\"key\":\"q06\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"底部含报关人员、海关批注及盖章栏\"}},\n{\"key\":\"q07\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"含商品编号列，值为8477101090\"}},\n{\"key\":\"q08\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"含商品名称及规格型号列\"}},\n{\"key\":\"q09\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"含数量及单位列\"}},\n{\"key\":\"q10\",\"answer\":[\"是\",\"是\",\"是\",\"否\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"单价/总价/币制列存在；两行明细；图像为正向扫描非横向拍摄\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6415,
+      "total_tokens": 6868,
+      "completion_tokens": 453,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 2882,
+        "text_tokens": 3533
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

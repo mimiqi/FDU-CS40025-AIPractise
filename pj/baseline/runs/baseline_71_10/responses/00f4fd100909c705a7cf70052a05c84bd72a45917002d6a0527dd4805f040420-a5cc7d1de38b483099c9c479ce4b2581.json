@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-485c354a-e188-9541-902a-6c24dfd6ae3e",
+  "object": "chat.completion",
+  "created": 1794972591,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\": {\"row_count\": 6, \"col_count\": 9, \"header_rows\": 1, \"row_labels\": [\"Difficulty Category # Agent Win RAG Win Tie Agent% RAG% Tie%\", \"Easy Objective Q&A (客观问答) 196 110 43 43 56.1 21.9 21.9\", \"Subjective Q&A (主观问答) 321 198 56 67 61.7 17.4 20.9\", \"Hard Objective Q&A (客观问答) 168 102 33 33 60.7 19.6 19.6\", \"Subjective Q&A (主观问答) 184 126 27 31 68.5 14.7 16.8\", \"Total (总计) 869 536 159 174 61.7 18.3 20.0\"], \"column_labels\": [\"难度等级\", \"类别\", \"样本数量\", \"Agent 胜场数\", \"RAG 胜场数\", \"平局数\", \"Agent 胜率百分比\", \"RAG 胜率百分比\", \"平局百分比\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3452,
+    "total_tokens": 3745,
+    "completion_tokens": 293,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 348
+    },
+    "completion_tokens_details": {
+      "text_tokens": 293
+    }
+  },
+  "_pipeline_stage": "plan"
+}

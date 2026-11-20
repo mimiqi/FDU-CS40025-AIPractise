@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "710",
+    "q02": "711",
+    "q03": "712",
+    "q04": "713",
+    "q05": "714",
+    "q06": "715",
+    "q07": "716",
+    "q08": "717",
+    "q09": "718"
+  },
+  "response": {
+    "id": "chatcmpl-c22acae5-31d0-9b0d-80fc-58dde1ff0910",
+    "object": "chat.completion",
+    "created": 1795087426,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"#123456789\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Invoice #123456789\"}},\n{\"key\":\"q02\",\"answer\":\"14 January 2025\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"14 January 2025\"}},\n{\"key\":\"q03\",\"answer\":\"Acme Billing Co.\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Pay to: Acme Billing Co.\"}},\n{\"key\":\"q04\",\"answer\":\"John Smith\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Customer: John Smith\"}},\n{\"key\":\"q05\",\"answer\":[\"1000\",\"0.01\",\"10.00\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Paperclips row Qty=1000 @=0.01 Cost=10.00\"}},\n{\"key\":\"q06\",\"answer\":\"$ 118.80\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Grand Total $ 118.80\"}},\n{\"key\":\"q07\",\"answer\":\"110.00\",\"calculations\":[{\"index\":null,\"expression\":\"10.00+100.00\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Paperclips Cost=10.00, Staples (box) Cost=100.00\"}},\n{\"key\":\"q08\",\"answer\":\"110.00\",\"calculations\":[{\"index\":null,\"expression\":\"8.80/8*100\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Tax 8% = 8.80; Subtotal row shows 110.00\"}},\n{\"key\":\"q09\",\"answer\":\"118.80\",\"calculations\":[{\"index\":null,\"expression\":\"110.00+8.80\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Subtotal=110.00, Tax=8.80\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2980,
+      "total_tokens": 3484,
+      "completion_tokens": 504,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 442,
+        "text_tokens": 2538
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "43",
+  "question_type": "structure",
+  "fingerprint": "47ec022b97da12e7f8afb9fe5fcddf82d87e1324d1c43e72ccc7b19ff8214602",
+  "cached": false,
+  "answer": "{\"row_count\":7,\"col_count\":5,\"cells\":[{\"text\":\"单位名称\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"期末余额\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":4},{\"text\":\"账面余额\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"坏账准备\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"计提比例(%)\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"计提理由\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"新疆蓝海新能源有限公司\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"新疆海联三邦投资有限公司\",\"row\":3,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"昌吉市御足堂康体有限公司\",\"row\":4,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"昌吉市金海快捷宾馆\",\"row\":5,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"合计\",\"row\":6,\"col\":0,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 20.594,
+  "attempts": 4,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

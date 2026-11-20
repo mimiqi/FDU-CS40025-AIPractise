@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-4d4edff3-d3f4-9326-b28b-d5de42c35da8",
+  "object": "chat.completion",
+  "created": 1794972596,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":6,\"col_count\":9,\"cells\":[{\"text\":\"Difficulty\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Category\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"#\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Agent Win\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"RAG Win\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"Tie\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Agent%\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"RAG%\",\"row\":0,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Tie%\",\"row\":0,\"col\":8,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3719,
+    "total_tokens": 3943,
+    "completion_tokens": 224,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 615
+    },
+    "completion_tokens_details": {
+      "text_tokens": 224
+    }
+  },
+  "_pipeline_stage": "cells"
+}

@@ -1,0 +1,175 @@
+{
+  "base_sha256": "738b80e8e7f4d0bab7dc6b7a4893975ca304355d51782bbd296ee4cd83656c69",
+  "sha256": "072ca1bddde9f27b449bb0948f3e1f2797b6cbab17567afc388e213223502c42",
+  "api_requests": 0,
+  "platform_score": null,
+  "checked_ids": [
+    "1",
+    "25",
+    "43",
+    "111",
+    "122",
+    "669",
+    "679",
+    "699",
+    "869"
+  ],
+  "changed_ids": [
+    "111",
+    "122"
+  ],
+  "preserved_questions": 906,
+  "output": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\candidate_81_70_table_hint\\submission.xlsx",
+  "submission_check": {
+    "rows": 908,
+    "nonempty": 906,
+    "blank": 2,
+    "format_valid": true
+  },
+  "content_evidence_sha256": "ea228c44cf5c177f27f297c80b8e45b71d4ba03fee83aff0f89d184505ae89b5",
+  "comparisons": [
+    {
+      "id": "1",
+      "source": "001.pdf",
+      "source_sha256": "eea4261c420dd6c877587281e992141a5b22438f56daaf959dcbb79aa148bd8d",
+      "source_geometry": [
+        11,
+        4
+      ],
+      "cells_in_scope": 34,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "25",
+      "source": "006.pdf",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "source_geometry": [
+        10,
+        3
+      ],
+      "cells_in_scope": 12,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "43",
+      "source": "006.pdf",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "source_geometry": [
+        7,
+        5
+      ],
+      "cells_in_scope": 11,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "111",
+      "source": "012.jpg",
+      "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+      "before": "11",
+      "after": "3",
+      "evidence": "提示与第109题识别出的页顶（B）Co-Scholastic Achievement标题一致。该表下方首个框位于x=72到566、y=123到307，四条贯穿的竖线在x=72、95、420、566，分成序号、事项、证明要求三列。11列为下方另有标题的TGT课程成绩表。"
+    },
+    {
+      "id": "122",
+      "source": "013.jpg",
+      "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+      "before": "Item No",
+      "after": "Component & Specification",
+      "evidence": "空调规格框首行y=135到161，左侧x=77到646合并表头为Component & Specification，右侧x=646到831为Notes，与第123题对应。Item No在边框之上的商品信息条。"
+    },
+    {
+      "id": "669",
+      "source": "070.pdf",
+      "source_sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+      "source_geometry": [
+        9,
+        5
+      ],
+      "cells_in_scope": 5,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "679",
+      "source": "071.pdf",
+      "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+      "source_geometry": [
+        39,
+        25
+      ],
+      "cells_in_scope": 29,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "699",
+      "source": "073.pdf",
+      "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+      "source_geometry": [
+        18,
+        20
+      ],
+      "cells_in_scope": 24,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "869",
+      "source": "090.png",
+      "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+      "source_geometry": [
+        8,
+        6
+      ],
+      "cells_in_scope": 24,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    }
+  ],
+  "evidence_sha256": "deffb7f58c301858baaf5cd028802789d65f64b9d648851aa0effe01f97f9d3c"
+}

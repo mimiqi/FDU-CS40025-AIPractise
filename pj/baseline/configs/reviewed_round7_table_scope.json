@@ -1,0 +1,205 @@
+{
+  "100": {
+    "file": "011.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "answer": "中文/英文",
+    "evidence": "课程表的字段和课程名称分中英两种语言，正文也有分别用中文和英文写成的课程简介。"
+  },
+  "102": {
+    "file": "011.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "answer": "课程代码 (Course Code)",
+    "evidence": "课程基本信息是跨整行的分区标题。其下首个字段行的最左标签格写课程代码和 Course Code。"
+  },
+  "103": {
+    "file": "011.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "answer": "学分 (Credits)",
+    "evidence": "课程基本信息首个字段行的最右标签格写学分和 Credits，右邻格是对应值 3。"
+  },
+  "109": {
+    "file": "012.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "answer": "(B) Co-Scholastic Achievement :",
+    "evidence": "第一个可见表格上方印有编号 B 和 Co-Scholastic Achievement，保留可见标题。"
+  },
+  "120": {
+    "file": "013.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "answer": "English",
+    "evidence": "技术规格主表的字段和说明持续用英文书写。页面上方另有一行阿拉伯文。"
+  },
+  "129": {
+    "file": "014.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+    "answer": "Lot No.1",
+    "evidence": "页面主表组上方单独印有 Lot No.1，下面依次是分项的设备名。"
+  },
+  "130": {
+    "file": "014.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+    "answer": "English",
+    "evidence": "主表的字段、技术规格和单位说明主要用英文。单独的阿拉伯文行位于表组上方。"
+  },
+  "198": {
+    "file": "020.png",
+    "question": "请按表中顺序列出以下字段的答案：2011-12 Average staffing level、2012-13 Average staffing level、列单位、年度列数。",
+    "source_sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+    "answer": "[\"129\",\"129\",\"$'000\",5]",
+    "evidence": "第一部分表头列出 2011-12 至 2015-16 共五年，每列标 $'000。下面的 staffing 小表两列对应值都是 129。"
+  },
+  "229": {
+    "file": "024.png",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "5a45bf120fba1442f19433bb504e72b1b90a9fc8987a4d18adf06848cea6f946",
+    "answer": "Services Performed",
+    "evidence": "可见表格左上角跨两层表头的文字是 Services Performed。"
+  },
+  "297": {
+    "file": "030.png",
+    "question": "请提取“第三条期限”对应的值。",
+    "source_sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+    "answer": "najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky",
+    "evidence": "序号 3 的义务说明中，po 15. auguste 用在适用条件内，随后给出投运前最迟 30 日的期限。"
+  },
+  "298": {
+    "file": "030.png",
+    "question": "请按表中顺序列出以下字段的答案：第五条日期、第六条日期、第八条日期、法律依据列名。",
+    "source_sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+    "answer": "[\"15. apríla\",\"15. augustu\",\"31.12.\",\"Prislúchajúci právny predpis\"]",
+    "evidence": "义务表的第 5、6、8 项均在正文以粗体印出日期。法律依据列蓝底表头原文是 Prislúchajúci právny predpis。"
+  },
+  "328": {
+    "file": "033.jpg",
+    "question": "请按表中顺序列出以下字段的答案：共有宗地面积、房屋建筑面积、使用期限、表格方向。",
+    "source_sha256": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "answer": "[\"46768.6㎡\",\"116.03㎡\",\"2077年08月31日止\",\"纵向\"]",
+    "evidence": "面积行同一格分两段写共有宗地面积和房屋建筑面积，使用期限在下一行。原图为纵向表单。"
+  },
+  "350": {
+    "file": "036.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+    "answer": "中文",
+    "evidence": "报关表的主要字段、项目、审核说明使用中文。港口名和少数值另以英文记录。"
+  },
+  "442": {
+    "file": "046.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+    "answer": "Vehicle department 用车部门",
+    "evidence": "表单首行最左端是 Vehicle department 用车部门的灰色标签格。"
+  },
+  "443": {
+    "file": "046.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+    "answer": "Number of passengers 乘车人数",
+    "evidence": "表单首行最右侧的字段标签是 Number of passengers 乘车人数，右邻的 14人 是值。"
+  },
+  "448": {
+    "file": "046.jpg",
+    "question": "请按表中顺序列出以下字段的答案：Driver contact number、Car reason、License plate number、Driver name。",
+    "source_sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+    "answer": "[\"021-88888888\",\"公务出行\",\"沪M888888\",\"合小安\"]",
+    "evidence": "司机信息区的电话、车牌和司机姓名从下部同一行读取，事由从其上方的 Car reason 值读取。"
+  },
+  "469": {
+    "file": "049.jpg",
+    "question": "该表第一行的标题是什么？",
+    "source_sha256": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "answer": "商品名称",
+    "evidence": "首行左边的字段标题是商品名称，整行右侧是该字段的商品值。"
+  },
+  "470": {
+    "file": "049.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "answer": "中文",
+    "evidence": "字段名称和商品介绍的主要语句使用中文，英文用于品牌、产品名和尺码。"
+  },
+  "476": {
+    "file": "049.jpg",
+    "question": "请提取“产地1”对应的值。",
+    "source_sha256": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "answer": "中国829510-678",
+    "evidence": "产地 1 右邻同一格印中国和 829510 -678，保留完整编号。"
+  },
+  "477": {
+    "file": "049.jpg",
+    "question": "请提取“产地2”对应的值。",
+    "source_sha256": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "answer": "印尼829509-678",
+    "evidence": "产地 2 右邻同一格印印尼和 829509 -678，保留完整编号。"
+  },
+  "479": {
+    "file": "051.jpg",
+    "question": "最后一个表格的表头是什么？",
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "answer": "项号,商品编号,商品名称及规格型号,数量及单位,单价/总价/币制,原产国（地区）,最终目的国（地区）,境内货源地,征免",
+    "evidence": "报关单下部明细表从项号依次排到征免。表尾签章区在明细之外。"
+  },
+  "485": {
+    "file": "051.jpg",
+    "question": "请提取“是否含明细行”对应的值。",
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "answer": "是",
+    "evidence": "下方明细区的第 1、2 行均填有商品编号和商品名称。"
+  },
+  "487": {
+    "file": "051.jpg",
+    "question": "请提取“是否横向拍摄”对应的值。",
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "answer": "是",
+    "evidence": "原图宽大于高，报关表按横向展开，第一行和明细行均为横向读序。"
+  },
+  "494": {
+    "file": "052.jpg",
+    "question": "请提取“是否含审核/签字栏”对应的值。",
+    "source_sha256": "4dc5ea620d7ee114a8962a2d47d658d8768dad86dacc7efa6a8de5a5e53a7c72",
+    "answer": "是",
+    "evidence": "底部有申报单位签章位和海关批注及签章栏。"
+  },
+  "502": {
+    "file": "053.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+    "answer": "Amount Per Serving",
+    "evidence": "Nutrition Facts 是版面标题，黑色分隔条下进入数据表，左侧的字段标题为 Amount Per Serving。"
+  },
+  "503": {
+    "file": "053.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+    "answer": "% Daily Value",
+    "evidence": "营养数据部分以 % Daily Value 标示百分比字段。Iron 2% 是底部营养值。"
+  },
+  "530": {
+    "file": "056.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "中文",
+    "evidence": "日程主要任务、说明和时段名称均以中文写成。英文用于 Day、BP 模块名和少数项目用语。"
+  },
+  "687": {
+    "file": "071.pdf",
+    "question": "请判断 TA14 的主要成分中是否包含 Cu。",
+    "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+    "answer": "否",
+    "evidence": "第 1 页转正后，表 1 的 TA14 行在主要成分 Cu 列是横线。2.0–3.0 位于上一行 TA13。"
+  },
+  "707": {
+    "file": "073.pdf",
+    "question": "请计算该 PDF 的页数与第1页可见主表数量的乘积。",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "answer": "4",
+    "evidence": "PDF 有第 1、2 两页。第 1 页的两组有独立外框的主表是表2（续）与表3，数量相乘为 4。"
+  }
+}

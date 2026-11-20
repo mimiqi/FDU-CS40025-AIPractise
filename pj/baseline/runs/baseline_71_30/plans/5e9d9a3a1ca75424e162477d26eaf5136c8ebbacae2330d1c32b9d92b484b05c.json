@@ -1,0 +1,31 @@
+{
+  "row_count": 11,
+  "col_count": 11,
+  "header_rows": 1,
+  "row_labels": [
+    "表头行",
+    "Traralgon Ck (Vic)",
+    "Redhill (NSW)",
+    "Pine Ck (Vic)",
+    "Stewarts Ck 5 (Vic)",
+    "Glendhu 2 (NZ)",
+    "Cathedral Peak 2 (SA)",
+    "Cathedral Peak 3 (SA)",
+    "Lambrechtsbos A (SA)",
+    "Lambrechtsbos B (SA)",
+    "Biesievlei (SA)"
+  ],
+  "column_labels": [
+    "Catchment site",
+    "Area (ha)",
+    "Species",
+    "% Area planted",
+    "Mean annual rainfall (mm)",
+    "*Rain distrib.",
+    "Pre-treatment (years)",
+    "Forest age (years)",
+    "Mean soil depth (m)",
+    "BFI",
+    "Key references"
+  ]
+}

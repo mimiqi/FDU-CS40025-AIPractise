@@ -1,0 +1,14 @@
+{
+  "id": "659",
+  "question_type": "structure",
+  "fingerprint": "fec1bb1b3fcc3eff3dfddebd655d3bb1b2bc1494e687b3d09521683cfe9d09c8",
+  "cached": false,
+  "answer": "{\"row_count\":12,\"col_count\":6,\"cells\":[{\"text\":\"\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"Before Perturb\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":3},{\"text\":\"After Perturb\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":2},{\"text\":\"ALL\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"SEQ\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"ALLd\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"ALL\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"VP\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 11.468,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

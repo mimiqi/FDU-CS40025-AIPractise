@@ -1,0 +1,16 @@
+{
+  "196": {
+    "file": "020.png",
+    "question": "请提取“2013-14 Operating deficit (surplus)”对应的值。",
+    "source_sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+    "answer": "0",
+    "evidence": "2013-14列的 Operating deficit (surplus) 显示横杠。拨款18648与独立来源收入2169之和为20817，恰好等于该列合计，因此差额为0。原答20817来自下一行。"
+  },
+  "768": {
+    "file": "079.png",
+    "question": "请计算 2017 Sales and maturities of marketable securities 减 Purchases of marketable securities。",
+    "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+    "answer": "23765",
+    "evidence": "2017列的 Sales and maturities 为9988，Purchases 为(13777)。按表内会计负号和题目减法，9988−(−13777)=23765。"
+  }
+}

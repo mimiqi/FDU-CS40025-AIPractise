@@ -1,0 +1,14 @@
+{
+  "id": "739",
+  "question_type": "structure",
+  "fingerprint": "0ae51aa5e6e9912487beb534375f91b39b8efae49dbdb940bcba24ae1b59936a",
+  "cached": false,
+  "answer": "{\"row_count\":36,\"col_count\":3,\"cells\":[{\"text\":\"项目描述\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"December 31, 2021\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"December 31, 2020\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 8.656,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned_v2",
+  "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+  "scope_validation": "passed"
+}

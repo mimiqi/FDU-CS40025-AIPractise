@@ -1,0 +1,24 @@
+{
+  "row_count": 10,
+  "col_count": 5,
+  "header_rows": 2,
+  "row_labels": [
+    "SCHOOL | BOARD | CLASSES",
+    "ABC Public School | CBSE | CLASS | STRENGTH | SPORTS",
+    "(跨行) | (跨行) | XI | 65 | Sports facility is not available for this class",
+    "(跨行) | (跨行) | XII | 40 | Sports facility is not available for this class",
+    "XYZ Public School | CBSE | CLASS | STRENGTH | SPORTS",
+    "(跨行) | (跨行) | X | 45 | Sports facility is available for this class",
+    "(跨行) | (跨行) | XI | 38 | Sports facility is available for this class",
+    "(跨行) | (跨行) | XII | 82 | Sports facility is available for this class",
+    "",
+    ""
+  ],
+  "column_labels": [
+    "学校名称",
+    "考试局",
+    "班级",
+    "人数",
+    "体育设施情况"
+  ]
+}

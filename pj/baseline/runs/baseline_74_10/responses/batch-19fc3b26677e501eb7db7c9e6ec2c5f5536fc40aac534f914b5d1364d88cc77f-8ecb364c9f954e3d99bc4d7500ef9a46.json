@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "129",
+    "q02": "130",
+    "q03": "131",
+    "q04": "132",
+    "q05": "133",
+    "q06": "134",
+    "q07": "135",
+    "q08": "136",
+    "q09": "137",
+    "q10": "138"
+  },
+  "response": {
+    "id": "chatcmpl-ce7f5ee6-794e-9212-b4d8-68452bba49bd",
+    "object": "chat.completion",
+    "created": 1795087116,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"Lot No.1\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"页面顶部居中粗体标题 Lot No.1\"}},{\"key\":\"q02\",\"answer\":\"English\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头及内容均为英文，如 Stitch type、Lock stitch、Warranty 等\"}},{\"key\":\"q03\",\"answer\":2,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"主表为两列结构：左列字段名（Stitch type等），右列对应值（Lock stitch等）\"}},{\"key\":\"q04\",\"answer\":\"Stitch type\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"1.1 Straight sewing machine 子表第一行左列字段名 Stitch type\"}},{\"key\":\"q05\",\"answer\":\"Lock stitch\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"1.1 Straight sewing machine 子表第一行右列值 Lock stitch，右列无独立表头\"}},{\"key\":\"q06\",\"answer\":200,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"1.1 Straight sewing machine 行 Qty 200 Each\"}},{\"key\":\"q07\",\"answer\":150,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"1.2 Straight and Zig-Zag sewing machine 行 Qty 150 Each\"}},{\"key\":\"q08\",\"answer\":50,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"1.3 Hair steamer 行 Qty 50 Each\"}},{\"key\":\"q09\",\"answer\":100,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"1.4 Manual steam press iron machine 行 Qty 100 Each\"}},{\"key\":\"q10\",\"answer\":[\"Drop feed\",\"≥ 5 mm\",\"2 year\",\"≥ 1800 spm\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"1.1 Type of drop→Drop feed; Stitch length→≥5mm; Warranty→2 year; 1.2 Zig-Zag stitch sewing: ≥1800 spm\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4475,
+      "total_tokens": 4954,
+      "completion_tokens": 479,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 496,
+        "text_tokens": 3979
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

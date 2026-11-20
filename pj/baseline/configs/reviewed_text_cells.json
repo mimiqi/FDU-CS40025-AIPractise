@@ -1,0 +1,114 @@
+{
+  "601": {
+    "file": "063.pdf",
+    "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Redhill (NSW) 的 Species。",
+    "source_sha256": "8e6caf836c84a37e7ff64dc584367d2ac9bea51b5b47c29be05dc242a61e4114",
+    "answer": "P. radiata",
+    "evidence": "第 1 页，Redhill (NSW) 行和 Species 列的交叉格。表格位于页面归一化区域 [117, 125, 430, 891]，顺时针转正角度 90 度。"
+  },
+  "613": {
+    "file": "064.pdf",
+    "question": "请从 64.pdf 的“Table 5”中提取：Biesievlei 的 Rainfall (mm)。",
+    "source_sha256": "6f21d3c43694d343cb2d015e1744eb79fe547419cff12c4eb51b5dadc41fd090",
+    "answer": "1388 (+6)",
+    "evidence": "第 1 页 Table 5 的 Biesievlei 行与 Rainfall 列交叉格。PDF 渲染图括号内为加号和数字 6，文字层把加号读成 C。"
+  },
+  "662": {
+    "file": "069.pdf",
+    "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASLARGE 的 VP。",
+    "source_sha256": "c768e1c1d84f899604e06b2e441889cae6fd9d161dfdb15258a7fb601327c035",
+    "answer": "15.1%",
+    "evidence": "第 1 页，TAPASLARGE 行和 V P 列的交叉格。表格位于页面归一化区域 [527, 85, 867, 265]，顺时针转正角度 0 度。"
+  },
+  "665": {
+    "file": "069.pdf",
+    "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERBASE inter 的 VP。",
+    "source_sha256": "c768e1c1d84f899604e06b2e441889cae6fd9d161dfdb15258a7fb601327c035",
+    "answer": "0.1%",
+    "evidence": "第 1 页，TABLEFORMERBASE inter 行和 V P 列的交叉格。表格位于页面归一化区域 [527, 85, 867, 265]，顺时针转正角度 0 度。"
+  },
+  "670": {
+    "file": "070.pdf",
+    "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：Our Method 使用的 GPU。",
+    "source_sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+    "answer": "GeForce GTX 680",
+    "evidence": "第 1 页，Our Method 行和 GPU 列的交叉格。表格位于页面归一化区域 [520, 280, 910, 389]，顺时针转正角度 0 度。"
+  },
+  "674": {
+    "file": "070.pdf",
+    "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：DCBGrid [19] 的 GPU。",
+    "source_sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+    "answer": "Quadro FX 5800",
+    "evidence": "第 1 页，DCBGrid [19] 行和 GPU 列的交叉格。表格位于页面归一化区域 [520, 280, 910, 389]，顺时针转正角度 0 度。"
+  },
+  "810": {
+    "file": "084.png",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：Ferric Nitrate 的 Vendor。",
+    "source_sha256": "8bf8dc5e4b87f0a5aea44f4813ec2af5b9fe42bc428ab0971588e281d5eafb98",
+    "answer": "Formosa",
+    "evidence": "第 1 页，Ferric Nitrate 行和 Vendor 列的交叉格。单元格在页面归一化区域 [303, 418, 342, 443]。"
+  },
+  "813": {
+    "file": "084.png",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：Zinc Oxide USP 的 Vendor。",
+    "source_sha256": "8bf8dc5e4b87f0a5aea44f4813ec2af5b9fe42bc428ab0971588e281d5eafb98",
+    "answer": "LG Chem.",
+    "evidence": "第 1 页，Zinc Oxide USP 行和 Vendor 列的交叉格。单元格在页面归一化区域 [303, 578, 346, 601]。"
+  },
+  "820": {
+    "file": "085.png",
+    "question": "请从 85.png 的“Production and distribution”中提取：DowDuPont 汇总行 Status。",
+    "source_sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+    "answer": "Warning",
+    "evidence": "第 1 页，DowDuPont 行和 Status 列的交叉格。单元格在页面归一化区域 [386, 219, 426, 242]。"
+  },
+  "823": {
+    "file": "085.png",
+    "question": "请从 85.png 的“Production and distribution”中提取：Caustic Potash 的 Status。",
+    "source_sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+    "answer": "Warning",
+    "evidence": "第 1 页，Caustic Potash 行和 Status 列的交叉格。单元格在页面归一化区域 [386, 298, 426, 323]。"
+  },
+  "825": {
+    "file": "085.png",
+    "question": "请从 85.png 的“Production and distribution”中提取：LG Chem. 汇总行 Status。",
+    "source_sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+    "answer": "Risk",
+    "evidence": "第 1 页，LG Chem. 行和 Status 列的交叉格。单元格在页面归一化区域 [386, 578, 411, 601]。"
+  },
+  "851": {
+    "file": "088.png",
+    "question": "请从 88.png 的“Games by Continent”中提取：Summer 16 的 City。",
+    "source_sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+    "answer": "Melbourne",
+    "evidence": "第 1 页，Summer 16 行和 City 列的交叉格。单元格在页面归一化区域 [297, 731, 407, 778]。"
+  },
+  "852": {
+    "file": "088.png",
+    "question": "请从 88.png 的“Games by Continent”中提取：Summer 16 的 Country。",
+    "source_sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+    "answer": "Australia",
+    "evidence": "第 1 页，Summer 16 行和 Country 列的交叉格。单元格在页面归一化区域 [421, 730, 516, 780]。"
+  },
+  "853": {
+    "file": "088.png",
+    "question": "请从 88.png 的“Games by Continent”中提取：Summer 16 的 From 日期。",
+    "source_sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+    "answer": "22 November",
+    "evidence": "第 1 页，Summer 16 行和 From 列的交叉格。单元格在页面归一化区域 [608, 730, 747, 777]。"
+  },
+  "854": {
+    "file": "088.png",
+    "question": "请从 88.png 的“Games by Continent”中提取：Summer 27 的 City。",
+    "source_sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+    "answer": "Sydney",
+    "evidence": "第 1 页，Summer 27 行和 City 列的交叉格。单元格在页面归一化区域 [295, 823, 380, 883]。"
+  },
+  "855": {
+    "file": "088.png",
+    "question": "请从 88.png 的“Games by Continent”中提取：Summer 27 的 To 日期。",
+    "source_sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+    "answer": "1 October",
+    "evidence": "第 1 页，Summer 27 行和 To 列的交叉格。单元格在页面归一化区域 [769, 826, 875, 874]。原图确认为 1 October，OCR 将空格和字母 O 误读为数字 0。"
+  }
+}

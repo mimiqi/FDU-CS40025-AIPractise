@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "760",
+    "q02": "761",
+    "q03": "762",
+    "q04": "763",
+    "q05": "764",
+    "q06": "765",
+    "q07": "766",
+    "q08": "767",
+    "q09": "768"
+  },
+  "response": {
+    "id": "chatcmpl-ddadd556-8df5-9046-bfe3-5ff382982a2a",
+    "object": "chat.completion",
+    "created": 1795087459,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":14557,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"CASH AND CASH EQUIVALENTS, BEGINNING OF PERIOD 2015: $14,557\"}},{\"key\":\"q02\",\"answer\":18434,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Net cash provided by (used in) operating activities 2017: 18,434\"}},{\"key\":\"q03\",\"answer\":-7756,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Purchases of marketable securities 2016: (7,756)\"}},{\"key\":\"q04\",\"answer\":-27819,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Net cash provided by (used in) investing activities 2017: (27,819)\"}},{\"key\":\"q05\",\"answer\":9860,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Net cash provided by (used in) financing activities 2017: 9,860\"}},{\"key\":\"q06\",\"answer\":20522,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"CASH AND CASH EQUIVALENTS, END OF PERIOD 2017: $20,522\"}},{\"key\":\"q07\",\"answer\":1188,\"calculations\":[{\"index\":null,\"expression\":\"20522-19334\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"2017 END OF PERIOD 20,522 minus BEGINNING OF PERIOD 19,334\"}},{\"key\":\"q08\",\"answer\":1642,\"calculations\":[{\"index\":null,\"expression\":\"273+412+957\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Cash paid for income taxes, net of refunds: 2015=273, 2016=412, 2017=957\"}},{\"key\":\"q09\",\"answer\":-3789,\"calculations\":[{\"index\":null,\"expression\":\"9988-13777\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"2017 Sales and maturities of marketable securities 9,988 minus Purchases of marketable securities 13,777\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7450,
+      "total_tokens": 8031,
+      "completion_tokens": 581,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 727,
+        "text_tokens": 6723
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

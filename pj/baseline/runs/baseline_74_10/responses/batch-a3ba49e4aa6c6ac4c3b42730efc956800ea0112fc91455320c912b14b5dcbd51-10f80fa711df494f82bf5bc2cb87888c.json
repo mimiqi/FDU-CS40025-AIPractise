@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "720",
+    "q02": "721",
+    "q03": "722",
+    "q04": "723",
+    "q05": "724",
+    "q06": "725",
+    "q07": "726",
+    "q08": "727",
+    "q09": "728"
+  },
+  "response": {
+    "id": "chatcmpl-68a62e76-83df-9606-8a2f-55d635666d73",
+    "object": "chat.completion",
+    "created": 1795087434,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":100000,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Variables 区 Stk Options = 100,000\"}},{\"key\":\"q02\",\"answer\":\"$750,000\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Variables 区 Round 1 Premoney Valuation = $750,000\"}},{\"key\":\"q03\",\"answer\":\"$250,000\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Variables 区 Round 1 Raise = $250,000\"}},{\"key\":\"q04\",\"answer\":\"$3,000,000\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Variables 区 Round 2 Premoney value = $3,000,000\"}},{\"key\":\"q05\",\"answer\":\"$1,000,000\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Variables 区 Round 2 Raise = $1,000,000\"}},{\"key\":\"q06\",\"answer\":888889,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total 行 Round 2 Shares = 888,889\"}},{\"key\":\"q07\",\"answer\":1000000,\"calculations\":[{\"index\":null,\"expression\":\"750000+250000\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Round 1 Pre-money $750,000 + Round 1 Raise $250,000；Post-money Valuation 行显示 $1,000,000\"}},{\"key\":\"q08\",\"answer\":9000000,\"calculations\":[{\"index\":null,\"expression\":\"6750000+2250000\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Total Founders Exit = Founder1 $6,750,000 + Founder2 $2,250,000 = $9,000,000\"}},{\"key\":\"q09\",\"answer\":20000000,\"calculations\":[{\"index\":null,\"expression\":\"11250000+8750000\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Total Common Exit $11,250,000 + Total Investor Rounds Exit $8,750,000\"}}]}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6798,
+      "total_tokens": 7399,
+      "completion_tokens": 601,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 842,
+        "text_tokens": 5956
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

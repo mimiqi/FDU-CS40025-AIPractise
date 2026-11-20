@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-6047201b-b465-97a7-81f3-a883f9022b33",
+  "object": "chat.completion",
+  "created": 1794982140,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[{\"text\":\"项目\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"房屋及建筑物\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"管网设备\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"机器设备\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"运输工具\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"办公电子及其他设备\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"合计\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"一. 账面原值\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"1. 期初余额\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2. 本期增加金额\",\"row\":3,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"购置\",\"row\":4,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"在建工程转入\",\"row\":5,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"其他\",\"row\":6,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"3. 本期减少金额\",\"row\":7,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"处置或报废\",\"row\":8,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"其他\",\"row\":9,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"4. 期末余额\",\"row\":10,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"二. 累计折旧\",\"row\":11,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"1. 期初余额\",\"row\":12,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2. 本期增加金额\",\"row\":13,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"本期计提\",\"row\":14,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"3. 本期减少金额\",\"row\":15,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"处置或报废\",\"row\":16,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"4. 期末余额\",\"row\":17,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"三. 减值准备\",\"row\":18,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"1. 期初余额\",\"row\":19,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2. 本期增加金额\",\"row\":20,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"重分类\",\"row\":21,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"本期计提\",\"row\":22,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"3. 本期减少金额\",\"row\":23,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"处置或报废\",\"row\":24,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"4. 期末余额\",\"row\":25,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"四. 账面价值\",\"row\":26,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"1. 期末账面价值\",\"row\":27,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2. 期初账面价值\",\"row\":28,\"col\":0,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6762,
+    "total_tokens": 7658,
+    "completion_tokens": 896,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 6208,
+      "text_tokens": 554
+    },
+    "completion_tokens_details": {
+      "text_tokens": 896
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

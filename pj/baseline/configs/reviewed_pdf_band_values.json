@@ -1,0 +1,2224 @@
+{
+  "058.pdf": {
+    "source_sha256": "e912aa0906e21cc5be7f4f752bf605bc0f2a9cad8566fea37a343bd572c06775",
+    "bands": {
+      "table1": {
+        "page": 1,
+        "bbox": [
+          131,
+          178,
+          865,
+          595
+        ],
+        "anchors": [
+          "Benchmark (Metric)",
+          "# Shots",
+          "DeepSeek-V4-Pro"
+        ],
+        "columns": [
+          {
+            "path": [
+              "Metric"
+            ],
+            "x_range": [
+              140,
+              365
+            ]
+          },
+          {
+            "path": [
+              "DeepSeek-V3.2 Base"
+            ],
+            "x_range": [
+              489,
+              601
+            ]
+          },
+          {
+            "path": [
+              "DeepSeek-V4-Flash Base"
+            ],
+            "x_range": [
+              627,
+              810
+            ]
+          },
+          {
+            "path": [
+              "DeepSeek-V4-Pro Base"
+            ],
+            "x_range": [
+              826,
+              1000
+            ]
+          }
+        ],
+        "rotate_clockwise": 0
+      }
+    },
+    "questions": {
+      "551": {
+        "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：DeepSeek-V4-Pro Base 的 # Total Params。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table1",
+        "header_rows": 3,
+        "columns": [
+          [
+            "DeepSeek-V4-Pro Base"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "# Total Params"
+          }
+        ]
+      },
+      "553": {
+        "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：MMLU-Pro (EM) 中 DeepSeek-V4-Pro Base 的分数。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table1",
+        "header_rows": 3,
+        "columns": [
+          [
+            "DeepSeek-V4-Pro Base"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "MMLU-Pro (EM)"
+          }
+        ]
+      },
+      "555": {
+        "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：LongBench-V2 (EM) 中 DeepSeek-V4-Flash Base 的分数。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table1",
+        "header_rows": 3,
+        "columns": [
+          [
+            "DeepSeek-V4-Flash Base"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "LongBench-V2 (EM)"
+          }
+        ]
+      },
+      "556": {
+        "question": "请计算 MMLU-Pro (EM) 中 DeepSeek-V4-Pro Base 比 DeepSeek-V3.2 Base 高多少分。",
+        "kind": "pdf_band_query",
+        "table": "table1",
+        "header_rows": 3,
+        "operation": "difference",
+        "columns": [
+          [
+            "DeepSeek-V4-Pro Base"
+          ],
+          [
+            "DeepSeek-V3.2 Base"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "MMLU-Pro (EM)"
+          }
+        ]
+      },
+      "558": {
+        "question": "请计算 World Knowl. 下 C-Eval 与 CMMLU 两项中 DeepSeek-V4-Pro Base 分数之和。",
+        "kind": "pdf_band_query",
+        "table": "table1",
+        "header_rows": 3,
+        "operation": "sum",
+        "columns": [
+          [
+            "DeepSeek-V4-Pro Base"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": [
+              "C-Eval (EM)",
+              "CMMLU (EM)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "059.pdf": {
+    "source_sha256": "bddd7af90f61c3025aab95b5e1c842ed31e8dc386412a4def25852019e8299c2",
+    "bands": {
+      "table6": {
+        "page": 1,
+        "bbox": [
+          123,
+          162,
+          880,
+          559
+        ],
+        "anchors": [
+          "Benchmark (Metric)",
+          "DS-V4-Pro",
+          "GLM-5.1"
+        ],
+        "columns": [
+          {
+            "path": [
+              "Metric"
+            ],
+            "x_range": [
+              20,
+              299
+            ]
+          },
+          {
+            "path": [
+              "Opus-4.6 Max"
+            ],
+            "x_range": [
+              302,
+              387
+            ]
+          },
+          {
+            "path": [
+              "GPT-5.4 xHigh"
+            ],
+            "x_range": [
+              405,
+              489
+            ]
+          },
+          {
+            "path": [
+              "Gemini-3.1-Pro High"
+            ],
+            "x_range": [
+              510,
+              623
+            ]
+          },
+          {
+            "path": [
+              "K2.6 Thinking"
+            ],
+            "x_range": [
+              650,
+              761
+            ]
+          },
+          {
+            "path": [
+              "GLM-5.1 Thinking"
+            ],
+            "x_range": [
+              770,
+              875
+            ]
+          },
+          {
+            "path": [
+              "DS-V4-Pro Max"
+            ],
+            "x_range": [
+              878,
+              1000
+            ]
+          }
+        ],
+        "rotate_clockwise": 0
+      }
+    },
+    "questions": {
+      "561": {
+        "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Codeforces (Rating) 中 DS-V4-Pro Max 的值。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table6",
+        "header_rows": 3,
+        "columns": [
+          [
+            "DS-V4-Pro Max"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "Codeforces (Rating)"
+          }
+        ]
+      },
+      "562": {
+        "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Apex Shortlist (Pass@1) 中 DS-V4-Pro Max 的值。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table6",
+        "header_rows": 3,
+        "columns": [
+          [
+            "DS-V4-Pro Max"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "Apex Shortlist (Pass@1)"
+          }
+        ]
+      },
+      "563": {
+        "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Terminal Bench 2.0 (Acc) 中 GPT-5.4 xHigh 的值。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table6",
+        "header_rows": 3,
+        "columns": [
+          [
+            "GPT-5.4 xHigh"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "Terminal Bench 2.0 (Acc)"
+          }
+        ]
+      },
+      "564": {
+        "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：GDPval-AA (Elo) 中 Opus-4.6 Max 的值。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table6",
+        "header_rows": 3,
+        "columns": [
+          [
+            "Opus-4.6 Max"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "GDPval-AA (Elo)"
+          }
+        ]
+      },
+      "565": {
+        "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Toolathlon (Pass@1) 中 GLM-5.1 Thinking 的值。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table6",
+        "header_rows": 3,
+        "columns": [
+          [
+            "GLM-5.1 Thinking"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "Toolathlon (Pass@1)"
+          }
+        ]
+      },
+      "566": {
+        "question": "请计算 GPQA Diamond 中 Gemini-3.1-Pro High 与 DS-V4-Pro Max 的分差。",
+        "kind": "pdf_band_query",
+        "table": "table6",
+        "header_rows": 3,
+        "operation": "difference",
+        "columns": [
+          [
+            "Gemini-3.1-Pro High"
+          ],
+          [
+            "DS-V4-Pro Max"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "GPQA Diamond (Pass@1)"
+          }
+        ]
+      },
+      "567": {
+        "question": "请找出 Apex (Pass@1) 六个模型中的最高分。",
+        "kind": "pdf_band_query",
+        "table": "table6",
+        "header_rows": 3,
+        "operation": "max_value",
+        "columns": [
+          [
+            "Opus-4.6 Max"
+          ],
+          [
+            "GPT-5.4 xHigh"
+          ],
+          [
+            "Gemini-3.1-Pro High"
+          ],
+          [
+            "K2.6 Thinking"
+          ],
+          [
+            "GLM-5.1 Thinking"
+          ],
+          [
+            "DS-V4-Pro Max"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "Apex (Pass@1)"
+          }
+        ]
+      },
+      "568": {
+        "question": "请计算 BrowseComp (Pass@1) 中 Gemini-3.1-Pro High、K2.6 Thinking、GLM-5.1 Thinking 三者平均分，保留两位小数。",
+        "kind": "pdf_band_query",
+        "table": "table6",
+        "header_rows": 3,
+        "operation": "mean",
+        "columns": [
+          [
+            "Gemini-3.1-Pro High"
+          ],
+          [
+            "K2.6 Thinking"
+          ],
+          [
+            "GLM-5.1 Thinking"
+          ]
+        ],
+        "decimals": 2,
+        "where": [
+          {
+            "column": [
+              "Metric"
+            ],
+            "value": "BrowseComp (Pass@1)"
+          }
+        ]
+      }
+    }
+  },
+  "060.pdf": {
+    "source_sha256": "f35a42e1b0773ae4554bad01bfba78efe080f1b9339e33420c17f5f6e8c7e37c",
+    "bands": {
+      "table11": {
+        "page": 1,
+        "bbox": [
+          119,
+          634,
+          895,
+          893
+        ],
+        "anchors": [
+          "Subcategory",
+          "V4%",
+          "tie%"
+        ],
+        "columns": [
+          {
+            "path": [
+              "Subcategory"
+            ],
+            "x_range": [
+              122,
+              407
+            ]
+          },
+          {
+            "path": [
+              "#"
+            ],
+            "x_range": [
+              490,
+              549
+            ]
+          },
+          {
+            "path": [
+              "V4 win"
+            ],
+            "x_range": [
+              550,
+              642
+            ]
+          },
+          {
+            "path": [
+              "V3.2 win"
+            ],
+            "x_range": [
+              644,
+              739
+            ]
+          },
+          {
+            "path": [
+              "V4%"
+            ],
+            "x_range": [
+              796,
+              854
+            ]
+          },
+          {
+            "path": [
+              "tie%"
+            ],
+            "x_range": [
+              941,
+              999
+            ]
+          }
+        ],
+        "rotate_clockwise": 0
+      },
+      "table9": {
+        "page": 1,
+        "bbox": [
+          121,
+          338,
+          879,
+          450
+        ],
+        "anchors": [
+          "Category",
+          "Agent Win",
+          "RAG Win"
+        ],
+        "columns": [
+          {
+            "path": [
+              "Category"
+            ],
+            "x_range": [
+              117,
+              402
+            ]
+          },
+          {
+            "path": [
+              "Agent Win"
+            ],
+            "x_range": [
+              471,
+              571
+            ]
+          },
+          {
+            "path": [
+              "RAG Win"
+            ],
+            "x_range": [
+              580,
+              687
+            ]
+          }
+        ]
+      }
+    },
+    "questions": {
+      "573": {
+        "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 Objective Q&A Subtotal 的 #。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table11",
+        "header_rows": 2,
+        "columns": [
+          [
+            "#"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Subtotal (小计)"
+          }
+        ],
+        "data_rows": [
+          8,
+          9
+        ]
+      },
+      "574": {
+        "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 Subjective Q&A Subtotal 的 V4%。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table11",
+        "header_rows": 2,
+        "columns": [
+          [
+            "V4%"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Subtotal (小计)"
+          }
+        ],
+        "data_rows": [
+          19,
+          20
+        ]
+      },
+      "575": {
+        "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 TOTAL 行的 tie%。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table11",
+        "header_rows": 2,
+        "columns": [
+          [
+            "tie%"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "TOTAL (总计)"
+          }
+        ]
+      },
+      "578": {
+        "question": "请计算 Table 11 中 TOTAL 行 V4 win 和 V3.2 win 合计。",
+        "kind": "pdf_band_query",
+        "operation": "sum",
+        "table": "table11",
+        "header_rows": 2,
+        "columns": [
+          [
+            "V4 win"
+          ],
+          [
+            "V3.2 win"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "TOTAL (总计)"
+          }
+        ]
+      },
+      "576": {
+        "question": "请计算 Table 9 中 Total 行 Agent Win 与 RAG Win 的差值。",
+        "kind": "pdf_band_query",
+        "table": "table9",
+        "header_rows": 1,
+        "operation": "difference",
+        "columns": [
+          [
+            "Agent Win"
+          ],
+          [
+            "RAG Win"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Category"
+            ],
+            "value": "Total (总计)"
+          }
+        ]
+      }
+    }
+  },
+  "061.pdf": {
+    "source_sha256": "6d49335e03a4fcc5f301e3dd7e9dea0cc540fc7490d99813430eea95f59ed2aa",
+    "bands": {
+      "table12": {
+        "page": 1,
+        "bbox": [
+          119,
+          153,
+          904,
+          891
+        ],
+        "anchors": [
+          "Category",
+          "Subcategory",
+          "DS%",
+          "Gem win"
+        ],
+        "columns": [
+          {
+            "path": [
+              "Category"
+            ],
+            "x_range": [
+              0,
+              123
+            ]
+          },
+          {
+            "path": [
+              "Subcategory"
+            ],
+            "x_range": [
+              124,
+              460
+            ]
+          },
+          {
+            "path": [
+              "#"
+            ],
+            "x_range": [
+              464,
+              525
+            ]
+          },
+          {
+            "path": [
+              "DS win"
+            ],
+            "x_range": [
+              529,
+              616
+            ]
+          },
+          {
+            "path": [
+              "Gem win"
+            ],
+            "x_range": [
+              625,
+              721
+            ]
+          },
+          {
+            "path": [
+              "DS%"
+            ],
+            "x_range": [
+              785,
+              849
+            ]
+          }
+        ],
+        "rotate_clockwise": 0
+      }
+    },
+    "questions": {
+      "581": {
+        "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Email & Letter (邮件书信) 的 DS%。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table12",
+        "header_rows": 2,
+        "columns": [
+          [
+            "DS%"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Email & Letter (邮件书信)"
+          }
+        ]
+      },
+      "582": {
+        "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Media Writing 中 Ad Copy 的 Gem win。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table12",
+        "header_rows": 2,
+        "columns": [
+          [
+            "Gem win"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Ad Copy (广告商品文案)"
+          }
+        ],
+        "data_rows": [
+          15,
+          26
+        ]
+      },
+      "583": {
+        "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Everyday Writing 中 Reflection 的 DS win。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table12",
+        "header_rows": 2,
+        "columns": [
+          [
+            "DS win"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Reflection (心得感想)"
+          }
+        ],
+        "data_rows": [
+          27,
+          35
+        ]
+      },
+      "584": {
+        "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Oral Writing 中 Dialogue 的 DS%。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table12",
+        "header_rows": 2,
+        "columns": [
+          [
+            "DS%"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Dialogue (对话文本)"
+          }
+        ],
+        "data_rows": [
+          36,
+          44
+        ]
+      },
+      "585": {
+        "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Total (总计) 的 #。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table12",
+        "header_rows": 2,
+        "columns": [
+          [
+            "#"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Category"
+            ],
+            "value": "Total (总计)"
+          }
+        ]
+      },
+      "588": {
+        "question": "请计算 Media Writing 的 Subtotal 中 DS win 与 Gem win 的合计。",
+        "kind": "pdf_band_query",
+        "operation": "sum",
+        "table": "table12",
+        "header_rows": 2,
+        "columns": [
+          [
+            "DS win"
+          ],
+          [
+            "Gem win"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Subtotal (小计)"
+          }
+        ],
+        "data_rows": [
+          26,
+          27
+        ]
+      },
+      "586": {
+        "question": "请计算 Business Writing 中 Report 的 DS win 与 Gem win 差值。",
+        "kind": "pdf_band_query",
+        "table": "table12",
+        "header_rows": 2,
+        "operation": "difference",
+        "columns": [
+          [
+            "DS win"
+          ],
+          [
+            "Gem win"
+          ]
+        ],
+        "data_rows": [
+          2,
+          14
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Report (报告)"
+          }
+        ]
+      },
+      "587": {
+        "question": "请找出 Everyday Writing 已列子类中 DS% 最高的子类。",
+        "kind": "pdf_band_query",
+        "table": "table12",
+        "header_rows": 2,
+        "operation": "read",
+        "columns": [
+          [
+            "Subcategory"
+          ]
+        ],
+        "data_rows": [
+          27,
+          35
+        ],
+        "nonempty": [
+          [
+            "Subcategory"
+          ]
+        ],
+        "maximum": [
+          "DS%"
+        ]
+      }
+    }
+  },
+  "062.pdf": {
+    "source_sha256": "c057c53f4b9d73e25132da6704a03e58a1c932d0eb645da6bf3e47c8a631b210",
+    "bands": {
+      "table13": {
+        "page": 1,
+        "bbox": [
+          119,
+          221,
+          899,
+          520
+        ],
+        "anchors": [
+          "Instruction Following(指令遵循)",
+          "Writing Quality (写作质量)",
+          "Subcategory (文体)"
+        ],
+        "columns": [
+          {
+            "path": [
+              "Subcategory"
+            ],
+            "x_range": [
+              0,
+              286
+            ]
+          },
+          {
+            "path": [
+              "#"
+            ],
+            "x_range": [
+              296,
+              335
+            ]
+          },
+          {
+            "path": [
+              "指令遵循",
+              "DS"
+            ],
+            "x_range": [
+              342,
+              385
+            ]
+          },
+          {
+            "path": [
+              "指令遵循",
+              "DS%"
+            ],
+            "x_range": [
+              488,
+              541
+            ]
+          },
+          {
+            "path": [
+              "指令遵循",
+              "Gem%"
+            ],
+            "x_range": [
+              544,
+              611
+            ]
+          },
+          {
+            "path": [
+              "写作质量",
+              "DS"
+            ],
+            "x_range": [
+              673,
+              716
+            ]
+          },
+          {
+            "path": [
+              "写作质量",
+              "Gem"
+            ],
+            "x_range": [
+              720,
+              770
+            ]
+          },
+          {
+            "path": [
+              "写作质量",
+              "DS%"
+            ],
+            "x_range": [
+              818,
+              874
+            ]
+          }
+        ],
+        "rotate_clockwise": 0
+      }
+    },
+    "questions": {
+      "590": {
+        "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Fiction (小说故事) 的 #。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table13",
+        "header_rows": 2,
+        "columns": [
+          [
+            "#"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Fiction (小说故事)"
+          }
+        ]
+      },
+      "591": {
+        "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Lyrics (歌词) 的指令遵循 DS%。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table13",
+        "header_rows": 2,
+        "columns": [
+          [
+            "指令遵循",
+            "DS%"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Lyrics (歌词)"
+          }
+        ]
+      },
+      "593": {
+        "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Writing Style (文笔) 的写作质量 DS%。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table13",
+        "header_rows": 2,
+        "columns": [
+          [
+            "写作质量",
+            "DS%"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Writing Style (文笔)"
+          }
+        ]
+      },
+      "594": {
+        "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：General Narrative (泛记叙文) 的指令遵循 Gem%。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table13",
+        "header_rows": 2,
+        "columns": [
+          [
+            "指令遵循",
+            "Gem%"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "General Narrative (泛记叙文)"
+          }
+        ]
+      },
+      "596": {
+        "question": "请计算 Fiction 的写作质量 DS win 与 Gem win 的差值。",
+        "kind": "pdf_band_query",
+        "table": "table13",
+        "header_rows": 2,
+        "operation": "difference",
+        "columns": [
+          [
+            "写作质量",
+            "DS"
+          ],
+          [
+            "写作质量",
+            "Gem"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Fiction (小说故事)"
+          }
+        ]
+      },
+      "598": {
+        "question": "请计算 Fan Fiction 的指令遵循 DS win 与写作质量 DS win 之和。",
+        "kind": "pdf_band_query",
+        "table": "table13",
+        "header_rows": 2,
+        "operation": "sum",
+        "columns": [
+          [
+            "指令遵循",
+            "DS"
+          ],
+          [
+            "写作质量",
+            "DS"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Subcategory"
+            ],
+            "value": "Fan Fiction (同人文)"
+          }
+        ]
+      }
+    }
+  },
+  "063.pdf": {
+    "source_sha256": "8e6caf836c84a37e7ff64dc584367d2ac9bea51b5b47c29be05dc242a61e4114",
+    "bands": {
+      "table1": {
+        "page": 1,
+        "bbox": [
+          117,
+          125,
+          430,
+          891
+        ],
+        "anchors": [
+          "Area (ha)",
+          "BFI",
+          "% Area",
+          "Pre-treat-"
+        ],
+        "columns": [
+          {
+            "path": [
+              "Catchment"
+            ],
+            "x_range": [
+              0,
+              136
+            ]
+          },
+          {
+            "path": [
+              "Area (ha)"
+            ],
+            "x_range": [
+              139,
+              200
+            ]
+          },
+          {
+            "path": [
+              "% Area planted"
+            ],
+            "x_range": [
+              315,
+              369
+            ]
+          },
+          {
+            "path": [
+              "Pre-treatment years"
+            ],
+            "x_range": [
+              551,
+              636
+            ]
+          },
+          {
+            "path": [
+              "BFI"
+            ],
+            "x_range": [
+              797,
+              845
+            ]
+          }
+        ],
+        "rotate_clockwise": 90
+      }
+    },
+    "questions": {
+      "600": {
+        "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Traralgon Ck (Vic) 的 Area (ha)。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table1",
+        "header_rows": 4,
+        "columns": [
+          [
+            "Area (ha)"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Catchment"
+            ],
+            "value": "Traralgon Ck (Vic)"
+          }
+        ]
+      },
+      "602": {
+        "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Pine Ck (Vic) 的 % Area planted。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table1",
+        "header_rows": 4,
+        "columns": [
+          [
+            "% Area planted"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Catchment"
+            ],
+            "value": "Pine Ck (Vic)"
+          }
+        ]
+      },
+      "603": {
+        "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Glendhu 2 (NZ) 的 BFI。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table1",
+        "header_rows": 4,
+        "columns": [
+          [
+            "BFI"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Catchment"
+            ],
+            "value": "Glendhu 2 (NZ)"
+          }
+        ]
+      },
+      "605": {
+        "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Lambrechtbos B (SA) 的 Pre-treatment years。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table1",
+        "header_rows": 4,
+        "columns": [
+          [
+            "Pre-treatment years"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Catchment"
+            ],
+            "value": "Lambrechtbos B (SA)"
+          }
+        ]
+      },
+      "608": {
+        "question": "请计算 Traralgon Ck 与 Biesievlei 的 Area (ha) 差值。",
+        "kind": "pdf_band_query",
+        "table": "table1",
+        "header_rows": 4,
+        "operation": "difference",
+        "columns": [
+          [
+            "Area (ha)"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Catchment"
+            ],
+            "value": [
+              "Traralgon Ck (Vic)",
+              "Biesievlei (SA)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "064.pdf": {
+    "source_sha256": "6f21d3c43694d343cb2d015e1744eb79fe547419cff12c4eb51b5dadc41fd090",
+    "bands": {
+      "table5": {
+        "page": 1,
+        "bbox": [
+          79,
+          167,
+          914,
+          333
+        ],
+        "anchors": [
+          "Catchment",
+          "Year",
+          "Estimated from Fig. 4"
+        ],
+        "columns": [
+          {
+            "path": [
+              "Catchment"
+            ],
+            "x_range": [
+              0,
+              154
+            ]
+          },
+          {
+            "path": [
+              "Year"
+            ],
+            "x_range": [
+              165,
+              219
+            ]
+          },
+          {
+            "path": [
+              "Published",
+              "total flow reduction (%)"
+            ],
+            "x_range": [
+              448,
+              564
+            ]
+          },
+          {
+            "path": [
+              "Published",
+              "low flow reduction (%)"
+            ],
+            "x_range": [
+              595,
+              704
+            ]
+          },
+          {
+            "path": [
+              "Estimated",
+              "total flow reduction (%)"
+            ],
+            "x_range": [
+              728,
+              850
+            ]
+          },
+          {
+            "path": [
+              "Estimated",
+              "low flow reduction (%)"
+            ],
+            "x_range": [
+              869,
+              963
+            ]
+          }
+        ],
+        "rotate_clockwise": 0
+      }
+    },
+    "questions": {
+      "610": {
+        "question": "请从 64.pdf 的““Table 5”中提取：Cathedral Peak 2 的 Year。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table5",
+        "header_rows": 4,
+        "columns": [
+          [
+            "Year"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Catchment"
+            ],
+            "value": "Cathedral Peak 2"
+          }
+        ]
+      },
+      "611": {
+        "question": "请从 64.pdf 的“Table 5”中提取：Lambrechtsbos B 的 Published low flow reduction (%)。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table5",
+        "header_rows": 4,
+        "columns": [
+          [
+            "Published",
+            "low flow reduction (%)"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Catchment"
+            ],
+            "value": "Lambrechtsbos B"
+          }
+        ]
+      },
+      "612": {
+        "question": "请从 64.pdf 的“Table 5”中提取：Redhill 的 Estimated low flow reduction (%)。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table5",
+        "header_rows": 4,
+        "columns": [
+          [
+            "Estimated",
+            "low flow reduction (%)"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Catchment"
+            ],
+            "value": "Redhill"
+          }
+        ]
+      },
+      "614": {
+        "question": "请从 64.pdf 的“Table 5”中提取：Stewarts Ck 5 的 Published total flow reduction (%)。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "table5",
+        "header_rows": 4,
+        "columns": [
+          [
+            "Published",
+            "total flow reduction (%)"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Catchment"
+            ],
+            "value": "Stewarts Ck 5"
+          }
+        ]
+      },
+      "616": {
+        "question": "请计算 Redhill 的 Published total flow reduction 与 Estimated total flow reduction 的差值。",
+        "kind": "pdf_band_query",
+        "table": "table5",
+        "header_rows": 4,
+        "operation": "difference",
+        "columns": [
+          [
+            "Published",
+            "total flow reduction (%)"
+          ],
+          [
+            "Estimated",
+            "total flow reduction (%)"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Catchment"
+            ],
+            "value": "Redhill"
+          }
+        ]
+      },
+      "617": {
+        "question": "请找出 Published low flow reduction 最高的 catchment。",
+        "kind": "pdf_band_query",
+        "table": "table5",
+        "header_rows": 4,
+        "operation": "read",
+        "columns": [
+          [
+            "Catchment"
+          ]
+        ],
+        "data_rows": [
+          4,
+          11
+        ],
+        "nonempty": [
+          [
+            "Published",
+            "low flow reduction (%)"
+          ]
+        ],
+        "maximum": [
+          "Published",
+          "low flow reduction (%)"
+        ]
+      }
+    }
+  },
+  "068.pdf": {
+    "source_sha256": "0a12df1990402a3f95884b2fa59362e0f30a95fc31a0c18e2f27e7726692a613",
+    "bands": {
+      "tabfact": {
+        "page": 1,
+        "bbox": [
+          129,
+          85,
+          870,
+          274
+        ],
+        "anchors": [
+          "Before Perturb",
+          "After Perturb",
+          "testsimple"
+        ],
+        "columns": [
+          {
+            "path": [
+              "Model"
+            ],
+            "x_range": [
+              0,
+              248
+            ]
+          },
+          {
+            "path": [
+              "Before Perturb",
+              "test"
+            ],
+            "x_range": [
+              315,
+              375
+            ]
+          },
+          {
+            "path": [
+              "Before Perturb",
+              "testsimple"
+            ],
+            "x_range": [
+              380,
+              459
+            ]
+          },
+          {
+            "path": [
+              "Before Perturb",
+              "testcomplex"
+            ],
+            "x_range": [
+              484,
+              551
+            ]
+          },
+          {
+            "path": [
+              "After Perturb",
+              "test"
+            ],
+            "x_range": [
+              661,
+              721
+            ]
+          },
+          {
+            "path": [
+              "After Perturb",
+              "testsimple"
+            ],
+            "x_range": [
+              728,
+              800
+            ]
+          },
+          {
+            "path": [
+              "After Perturb",
+              "testcomplex"
+            ],
+            "x_range": [
+              825,
+              898
+            ]
+          }
+        ],
+        "rotate_clockwise": 0
+      }
+    },
+    "questions": {
+      "650": {
+        "question": "请从 68.pdf 的“第一张表”中提取：TABLEFORMERLARGE inter 在 TABFACT Before Perturb 的 test。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "tabfact",
+        "header_rows": 2,
+        "columns": [
+          [
+            "Before Perturb",
+            "test"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "TABLEFORMERLARGE inter"
+          }
+        ]
+      },
+      "651": {
+        "question": "请从 68.pdf 的“第一张表”中提取：TAPASBASE 在 After Perturb 的 test。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "tabfact",
+        "header_rows": 2,
+        "columns": [
+          [
+            "After Perturb",
+            "test"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "TAPASBASE"
+          }
+        ]
+      },
+      "652": {
+        "question": "请从 68.pdf 的“第一张表”中提取：Eisenschlos et al. (2020) 的 testsimple。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "tabfact",
+        "header_rows": 2,
+        "columns": [
+          [
+            "Before Perturb",
+            "testsimple"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "Eisenschlos et al. (2020)"
+          }
+        ]
+      },
+      "656": {
+        "question": "请计算 TABFACT 中 TAPASLARGE inter 的 Before Perturb test 与 After Perturb test 的差值。",
+        "kind": "pdf_band_query",
+        "table": "tabfact",
+        "header_rows": 2,
+        "operation": "difference",
+        "columns": [
+          [
+            "Before Perturb",
+            "test"
+          ],
+          [
+            "After Perturb",
+            "test"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "TAPASLARGE inter"
+          }
+        ]
+      },
+      "658": {
+        "question": "请计算 TABFACT 中 TABLEFORMERLARGE inter 的 After testsimple 与 After testcomplex 的差值。",
+        "kind": "pdf_band_query",
+        "table": "tabfact",
+        "header_rows": 2,
+        "operation": "difference",
+        "columns": [
+          [
+            "After Perturb",
+            "testsimple"
+          ],
+          [
+            "After Perturb",
+            "testcomplex"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "TABLEFORMERLARGE inter"
+          }
+        ]
+      }
+    }
+  },
+  "069.pdf": {
+    "source_sha256": "c768e1c1d84f899604e06b2e441889cae6fd9d161dfdb15258a7fb601327c035",
+    "bands": {
+      "sqa": {
+        "page": 1,
+        "bbox": [
+          527,
+          85,
+          867,
+          265
+        ],
+        "anchors": [
+          "Before Perturb",
+          "After Perturb",
+          "ALLd"
+        ],
+        "columns": [
+          {
+            "path": [
+              "Model"
+            ],
+            "x_range": [
+              0,
+              430
+            ]
+          },
+          {
+            "path": [
+              "Before Perturb",
+              "ALL"
+            ],
+            "x_range": [
+              437,
+              519
+            ]
+          },
+          {
+            "path": [
+              "Before Perturb",
+              "ALLd"
+            ],
+            "x_range": [
+              649,
+              741
+            ]
+          },
+          {
+            "path": [
+              "After Perturb",
+              "ALL"
+            ],
+            "x_range": [
+              770,
+              856
+            ]
+          }
+        ],
+        "rotate_clockwise": 0
+      }
+    },
+    "questions": {
+      "660": {
+        "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASBASE 的 Before ALL。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "sqa",
+        "header_rows": 2,
+        "columns": [
+          [
+            "Before Perturb",
+            "ALL"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "TAPASBASE"
+          }
+        ]
+      },
+      "661": {
+        "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERBASE 的 After ALL。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "sqa",
+        "header_rows": 2,
+        "columns": [
+          [
+            "After Perturb",
+            "ALL"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "TABLEFORMERBASE"
+          }
+        ]
+      },
+      "663": {
+        "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERLARGE inter 的 Before ALLd。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "sqa",
+        "header_rows": 2,
+        "columns": [
+          [
+            "Before Perturb",
+            "ALLd"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "TABLEFORMERLARGE inter"
+          }
+        ]
+      },
+      "664": {
+        "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASBASE inter 的 After ALL。",
+        "kind": "pdf_band_query",
+        "operation": "read",
+        "table": "sqa",
+        "header_rows": 2,
+        "columns": [
+          [
+            "After Perturb",
+            "ALL"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "TAPASBASE inter"
+          }
+        ]
+      },
+      "666": {
+        "question": "请计算 TAPASLARGE 的 Before ALL 与 After ALL 差值。",
+        "kind": "pdf_band_query",
+        "table": "sqa",
+        "header_rows": 2,
+        "operation": "difference",
+        "columns": [
+          [
+            "Before Perturb",
+            "ALL"
+          ],
+          [
+            "After Perturb",
+            "ALL"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "TAPASLARGE"
+          }
+        ]
+      },
+      "668": {
+        "question": "请计算 TABLEFORMERLARGE inter 的 Before ALL 与 After ALL 差值。",
+        "kind": "pdf_band_query",
+        "table": "sqa",
+        "header_rows": 2,
+        "operation": "difference",
+        "columns": [
+          [
+            "Before Perturb",
+            "ALL"
+          ],
+          [
+            "After Perturb",
+            "ALL"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Model"
+            ],
+            "value": "TABLEFORMERLARGE inter"
+          }
+        ]
+      }
+    }
+  },
+  "070.pdf": {
+    "source_sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+    "questions": {
+      "671": {
+        "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：CostFilter [10] 的 Error。",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t1",
+        "header_rows": 1,
+        "columns": [
+          [
+            "Error3"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Method"
+            ],
+            "value": "CostFilter [10]"
+          }
+        ]
+      },
+      "672": {
+        "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：RealtimeBFV [8] 的 FPS。",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t1",
+        "header_rows": 1,
+        "columns": [
+          [
+            "FPS2"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Method"
+            ],
+            "value": "RealtimeBFV [8]"
+          }
+        ]
+      },
+      "673": {
+        "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：ESAW [6] 的 MDE/s。",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t1",
+        "header_rows": 1,
+        "columns": [
+          [
+            "MDE/s1"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Method"
+            ],
+            "value": "ESAW [6]"
+          }
+        ]
+      },
+      "675": {
+        "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：RealTimeGPU [5] 的 Error。",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t1",
+        "header_rows": 1,
+        "columns": [
+          [
+            "Error3"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Method"
+            ],
+            "value": "RealTimeGPU [5]"
+          }
+        ]
+      },
+      "677": {
+        "question": "请找出 FPS 最高的方法。",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t1",
+        "header_rows": 1,
+        "columns": [
+          [
+            "Method"
+          ]
+        ],
+        "maximum": [
+          "FPS2"
+        ]
+      },
+      "676": {
+        "question": "请计算 Our Method 与 CostFilter 的 MDE/s 差值。",
+        "kind": "pdf_grid_query",
+        "table": "p1t1",
+        "header_rows": 1,
+        "operation": "difference",
+        "columns": [
+          [
+            "MDE/s1"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "Method"
+            ],
+            "value": [
+              "Our Method",
+              "CostFilter [10]"
+            ]
+          }
+        ]
+      },
+      "678": {
+        "question": "请计算表中 Error 最低值和最高值的差值。",
+        "kind": "pdf_grid_query",
+        "table": "p1t1",
+        "header_rows": 1,
+        "operation": "range",
+        "columns": [
+          [
+            "Error3"
+          ]
+        ]
+      }
+    }
+  },
+  "006.pdf": {
+    "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+    "questions": {
+      "28": {
+        "question": "应收账款表，1年以内账款，本期变动是多少？",
+        "kind": "pdf_grid_query",
+        "table": "p1t2",
+        "header_rows": 1,
+        "operation": "difference",
+        "columns": [
+          [
+            "期末余额"
+          ],
+          [
+            "期初余额"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "账龄"
+            ],
+            "value": "1 年以内"
+          }
+        ]
+      },
+      "29": {
+        "question": "应收账款表，5年以上账款，本期变动是多少？",
+        "kind": "pdf_grid_query",
+        "table": "p1t2",
+        "header_rows": 1,
+        "operation": "difference",
+        "columns": [
+          [
+            "期末余额"
+          ],
+          [
+            "期初余额"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "账龄"
+            ],
+            "value": "5 年以上"
+          }
+        ]
+      },
+      "49": {
+        "question": "单项计提坏账准备表，预计无法回收的账款总计多少？",
+        "kind": "pdf_grid_query",
+        "table": "p2t2",
+        "header_rows": 2,
+        "operation": "sum",
+        "columns": [
+          [
+            "期末余额",
+            "账面余额"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "期末余额",
+              "计提理由"
+            ],
+            "value": "预计无法收回"
+          }
+        ]
+      }
+    }
+  },
+  "008.pdf": {
+    "source_sha256": "1eeeb909d9c40cd01ecf254a91cca2ac8aece711442b1ba6439888e1b4a56201",
+    "questions": {
+      "64": {
+        "question": "关键管理人员薪酬本期比上期减少多少？",
+        "kind": "pdf_grid_query",
+        "table": "p1t3",
+        "header_rows": 1,
+        "operation": "difference",
+        "columns": [
+          [
+            "上期发生额"
+          ],
+          [
+            "本期发生额"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "项目"
+            ],
+            "value": "关键管理人员薪酬"
+          }
+        ]
+      },
+      "70": {
+        "question": "其他应收款中两家关联方的期末账面余额合计是多少？",
+        "kind": "pdf_grid_query",
+        "table": "p1t4",
+        "header_rows": 2,
+        "operation": "sum",
+        "columns": [
+          [
+            "期末余额",
+            "账面余额"
+          ]
+        ],
+        "data_rows": [
+          6,
+          8
+        ]
+      }
+    }
+  }
+}

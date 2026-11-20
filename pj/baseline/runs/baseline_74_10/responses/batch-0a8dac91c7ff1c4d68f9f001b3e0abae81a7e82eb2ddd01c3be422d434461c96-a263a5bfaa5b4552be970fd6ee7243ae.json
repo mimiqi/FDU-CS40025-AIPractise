@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "700",
+    "q02": "701",
+    "q03": "702",
+    "q04": "703",
+    "q05": "704",
+    "q06": "705",
+    "q07": "706",
+    "q08": "707",
+    "q09": "708"
+  },
+  "response": {
+    "id": "chatcmpl-831ab6fe-00d7-9145-8863-5bf9ba4d402e",
+    "object": "chat.completion",
+    "created": 1795087421,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":13,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表2（续）合金牌号 TB5,TB6,TB7,TB8,TB9,TB10,TB11,TB12,TB13,TB14*,TB15,TB16,TB17 共13行\"}},\n{\"key\":\"q02\",\"answer\":\"—\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表2（续）TB6 行 杂质Fe 列为 —\"}},\n{\"key\":\"q03\",\"answer\":\"TB8\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表2（续）其他元素总和列：TB8=0.40，其余多为0.30\"}},\n{\"key\":\"q04\",\"answer\":\"2\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表2（续）Zr列：TB9=3.5~4.5、TB17=0.5~2.5 上限大于1.5\"}},\n{\"key\":\"q05\",\"answer\":[\"2.5~3.5\",\"2.6~3.4\",\"—\",\"2.5~3.5\",\"3.0~4.0\",\"2.5~3.5\",\"—\",\"—\",\"3.0~4.5\",\"—\",\"3.5~4.5\",\"2.5~3.5\",\"3.5~5.5\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表2（续）Al列 TB5至TB17\"}},\n{\"key\":\"q06\",\"answer\":\"9\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表2（续）Mo列：TB8,TB9,TB10,TB11,TB14,TB15,TB16,TB17 等含Mo>0.5\"}},\n{\"key\":\"q07\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第1页表2（续）与表3，第2页表3（续），同属GB/T 3620.1—2016\"}},\n{\"key\":\"q08\",\"answer\":4,\"calculations\":[{\"index\":null,\"expression\":\"2*2\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"PDF共2页，第1页可见主表2个（表2续、表3）\"}},\n{\"key\":\"q09\",\"answer\":\"Ti\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表2（续）TB14 Ti为余量，含量最多\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 8586,
+      "total_tokens": 9194,
+      "completion_tokens": 608,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 6208,
+        "text_tokens": 2378
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

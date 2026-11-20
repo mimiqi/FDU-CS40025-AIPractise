@@ -1,0 +1,11 @@
+{
+  "817": {
+    "file": "084.png",
+    "question": "请找出可见行中 Resistance index 最高的化学品。",
+    "table_hint": "Catalog of chemicals",
+    "source_sha256": "8bf8dc5e4b87f0a5aea44f4813ec2af5b9fe42bc428ab0971588e281d5eafb98",
+    "before": "Stearalkonium Chloride",
+    "answer": "[\"Stearalkonium Chloride\",\"Guar Gum\"]",
+    "evidence": "084.png 可见的15个Resistance index中，最高值0.9658同现于Stearalkonium Chloride和Guar Gum。按原图出现顺序返回两项；题单为string，单独对照提交说明中多结果使用JSON数组的口径。"
+  }
+}

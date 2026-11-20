@@ -1,0 +1,141 @@
+{
+  "19": {
+    "file": "003.pdf",
+    "question": "营业总收入由那些项组成？",
+    "source_sha256": "be5874f100e8690b553159a1eaaf9a60371436d9fe0efaaa64a12f2b8c960d7c",
+    "reason": "003.pdf 只印合并利润表的营业总收入总行。上交所披露的同年度合并报表可匹配本期和上期总额，主表唯一有金额的直接子行为营业收入。公开年报附注第 61 项再把营业收入拆为主营业务收入和其他业务收入。当前答案采用可核实的两类收入来源，题干未写明要求直接子项还是附注拆分。",
+    "supporting_reference": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-20/603706_20260420_9FNC.pdf#page=144"
+  },
+  "81": {
+    "file": "010.png",
+    "question": "Day 2 有几个正式学习/项目任务卡片？不含午餐、晚餐、复盘、休息。",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "reason": "Day 2 有上午、下午和晚上三个外框。下午外框有两个独立任务标题，因此按独立任务数为 4，按外框卡片数为 3。当前按任务标题计数。"
+  },
+  "133": {
+    "file": "014.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+    "reason": "Straight sewing machine 首行右格是 Lock stitch，对应左格 Stitch type。图中规格值列没有独立右侧表头。右边 Each 属于外部采购数量行，题干可能要求首行右格。"
+  },
+  "259": {
+    "file": "027.webp",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "13733dc9ad4198d3013d4591c3aeee1e39293c66a4dfab3ee4bfff8a9105ca1b",
+    "reason": "整体模型对照图没有独立总标题。GLM-OCR 是蓝框突出列的可见标题，当前已用该列作为主区域。"
+  },
+  "289": {
+    "file": "030.png",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+    "reason": "画面顶部只有 Povinnosti výrobcu、Príslušajúci právny predpis、Komentár 三个并列表头。当前采用左部主内容区标题 Povinnosti výrobcu。"
+  },
+  "291": {
+    "file": "030.png",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+    "reason": "三组有名字段之外，左侧序号固定靠在独立窄排版带。当前计入序号得到 4 列；只计有名字段得到 3 列。"
+  },
+  "295": {
+    "file": "030.png",
+    "question": "请提取“第一条义务关键词”对应的值。",
+    "source_sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+    "reason": "原图第 1 条列出返还不当支付补贴的完整义务。题干仅说关键词，没有指定截取范围。当前保留第 1 条的全部义务文字。"
+  },
+  "315": {
+    "file": "032.jpg",
+    "question": "请提取“张萌分数”对应的值。",
+    "source_sha256": "41d1f786352ce884a0f2805800f2007274732f59e9986c91b1f354bebef91508",
+    "reason": "首条姓名可辨为张明，与题干张萌差一字；未找到与题干完全同名的行。当前按首条 91 分解读。"
+  },
+  "331": {
+    "file": "034.png",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "reason": "基本信息、联系方式、家庭成员、任职信息、任职记录各有独立布局。当前列数按任职记录的八个字段；题干没有指定主表分区。"
+  },
+  "332": {
+    "file": "034.png",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "reason": "基本信息区首行的最左字段为姓名；底部任职记录首个表头为起始日期。当前依据整份表单读首个字段。"
+  },
+  "333": {
+    "file": "034.png",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "reason": "底部任职记录右端有明确备注表头。上方基本信息和其他分区列数不同，当前以任职记录右端为主表最右字段。"
+  },
+  "354": {
+    "file": "036.jpg",
+    "question": "手写批注的值是什么？",
+    "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+    "reason": "商品明细下半区存在多处手写字符，包括中段 121.75 和右侧另写值。题干未指定要哪处，当前采用中段清晰数字。"
+  },
+  "385": {
+    "file": "039.png",
+    "question": "请提取“Gender female coefficient”对应的值。",
+    "source_sha256": "f374e5b680eaf29f16495b919f5381b6066b6175b6cb013ba8e0a67eb750b976",
+    "reason": "Female 行两个 coefficient 值分别是自评健康效用分组 0.0170 和中度 AD 效用下降分组 0.0480；当前采用醒目的后者。"
+  },
+  "386": {
+    "file": "039.png",
+    "question": "请提取“Income $60K to $80K coefficient”对应的值。",
+    "source_sha256": "f374e5b680eaf29f16495b919f5381b6066b6175b6cb013ba8e0a67eb750b976",
+    "reason": "Income $60K to $80K 行两个 coefficient 值分别是健康效用分组 0.0999 和中度 AD 效用下降分组 0.0504；当前采用醒目的前者。"
+  },
+  "388": {
+    "file": "039.png",
+    "question": "请按表中顺序列出以下字段的答案：Multiple R-squared、Adjusted R-squared。",
+    "source_sha256": "f374e5b680eaf29f16495b919f5381b6066b6175b6cb013ba8e0a67eb750b976",
+    "reason": "左侧模型的 Multiple / Adjusted R-squared 为 0.1028 / 0.0877，右侧模型为 0.1415 / 0.1208。题干未限定组，当前采用右侧一对。"
+  },
+  "429": {
+    "file": "045.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "2945e4cc694935c8e6c433ba75972c1f63555e1185702fb949f28f3977e902cd",
+    "reason": "画面上下两段分别印有 FinTabNet 和 PubTabNet，无独立总标题。当前答案概括两段，此题可能采用第一个标题或双方并列。"
+  },
+  "453": {
+    "file": "047.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "02b514f783eff460336d62eeaa19ad1b387a43ff4e4c262a2a68da356d4d8117",
+    "reason": "教育情况右端是所学专业，实习经历右端是主要职责。当前从实习经历读最右字段，题干未限定分区。"
+  },
+  "532": {
+    "file": "056.png",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "reason": "左边独立显示时段，顶部对应位置没有印刷标题。当前按该列功能填写时间。"
+  },
+  "689": {
+    "file": "072.pdf",
+    "question": "请恢复 72.pdf 中“表1（续）和表2 β型和近β型钛合金牌号及化学成分”的表头行结构。",
+    "source_sha256": "ada63bf4fe09b5d1c8202d7c935aed0f58d2d0f0f89c34f95041ff3c67524cc2",
+    "reason": "题干同时写表 1（续）和表 2，提交结构只能指定一个网格。旧 23 行 21 列与两张表均不符。按完整表名及同页 TB2、TB4 相关题，候选选择跨页表 2，共 21 行 20 列。表 1（续）在第一页为 26 行 25 列。"
+  },
+  "702": {
+    "file": "073.pdf",
+    "question": "请从 73.pdf 的“表2（续）”中那种合金的杂质含量最多",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "reason": "表 2（续）给出杂质允许上限。无实测含量。按具名杂质的最高单项限值，或加总各杂质上限，TB8 都居首。候选采用表列限值口径。"
+  },
+  "703": {
+    "file": "073.pdf",
+    "question": "请从 73.pdf 的“表2（续）”中锆元素含量大于 1.5 的有多少个？",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "reason": "TB9 的 Zr 为 3.5～4.5，TB17 为 0.5～2.5。按区间上限超过 1.5，计 2 个；按整个区间超过 1.5，计 1 个。候选采用上限口径。"
+  },
+  "817": {
+    "file": "084.png",
+    "question": "请找出可见行中 Resistance index 最高的化学品。",
+    "source_sha256": "8bf8dc5e4b87f0a5aea44f4813ec2af5b9fe42bc428ab0971588e281d5eafb98",
+    "reason": "Stearalkonium Chloride 与 Guar Gum 均为原图可见最高 Resistance index 0.9658。题单答案为单个字符串，当前采用靠上者。"
+  },
+  "876": {
+    "file": "090.png",
+    "question": "请计算包含 RowSpan=\"3\" 的两个合并区域覆盖的行数合计。",
+    "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+    "reason": "原图可见一处标为 RowSpan=\"3\" 的区域，另两处为 RowSpan=\"5\"。题干写两处 RowSpan=\"3\"，候选按 2×3 填 6，按照片实际可见项则合计 3。"
+  }
+}

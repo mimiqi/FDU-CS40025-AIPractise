@@ -1,0 +1,14 @@
+{
+  "id": "51",
+  "question_type": "structure",
+  "fingerprint": "56f77b61b8fc825e23d357ff406413d1fafc5aa8ff0d107466f888036a329147",
+  "cached": false,
+  "answer": "{\"row_count\":29,\"col_count\":7,\"cells\":[{\"text\":\"项目\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"房屋及建筑物\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"管网设备\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"机器设备\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"运输工具\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"办公电子及其他设备\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"合计\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"一. 账面原值\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"1. 期初余额\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2. 本期增加金额\",\"row\":3,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"购置\",\"row\":4,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"在建工程转入\",\"row\":5,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"其他\",\"row\":6,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"3. 本期减少金额\",\"row\":7,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"处置或报废\",\"row\":8,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"其他\",\"row\":9,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"4. 期末余额\",\"row\":10,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"二. 累计折旧\",\"row\":11,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"1. 期初余额\",\"row\":12,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2. 本期增加金额\",\"row\":13,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"本期计提\",\"row\":14,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"3. 本期减少金额\",\"row\":15,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"处置或报废\",\"row\":16,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"4. 期末余额\",\"row\":17,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"三. 减值准备\",\"row\":18,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"1. 期初余额\",\"row\":19,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2. 本期增加金额\",\"row\":20,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"重分类\",\"row\":21,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"本期计提\",\"row\":22,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"3. 本期减少金额\",\"row\":23,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"处置或报废\",\"row\":24,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"4. 期末余额\",\"row\":25,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"四. 账面价值\",\"row\":26,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"1. 期末账面价值\",\"row\":27,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2. 期初账面价值\",\"row\":28,\"col\":0,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 13.531,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned_v2",
+  "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+  "scope_validation": "passed"
+}

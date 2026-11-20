@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-a80b54b2-3737-9d1d-a1c3-ad021a6bf24a",
+  "object": "chat.completion",
+  "created": 1794982177,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"header_rows\":3,\"row_labels\":[\"化学成分/名义化学成分\",\"主要成分杂质不大于其他元素\",\"合金牌号TiAlSiVMnFeNiCuZrNbMoRuPdSnTaNdFeCHNO单一总和\"],\"column_labels\":[\"合金牌号\",\"名义化学成分\",\"Ti\",\"Al\",\"Si\",\"V\",\"Mn\",\"Fe\",\"Ni\",\"Cu\",\"Zr\",\"Nb\",\"Mo\",\"Ru\",\"Pd\",\"Sn\",\"Ta\",\"Nd\",\"Fe\",\"C\",\"N\",\"H\",\"O\",\"其他元素\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3440,
+    "total_tokens": 3546,
+    "completion_tokens": 106,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 336
+    },
+    "completion_tokens_details": {
+      "text_tokens": 106
+    }
+  },
+  "_pipeline_stage": "plan_v2"
+}

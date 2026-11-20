@@ -1,0 +1,14 @@
+{
+  "id": "749",
+  "question_type": "structure",
+  "fingerprint": "8783e3da4f366959676dda4b08563e7e49df926f4992508e8d9e8422e788281a",
+  "cached": false,
+  "answer": "{\"row_count\":27,\"col_count\":4,\"cells\":[{\"text\":\"项目\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"Year Ended December 31,\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":3},{\"text\":\"2015\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"2016\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"2017\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 6.219,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned_v2",
+  "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+  "scope_validation": "passed"
+}

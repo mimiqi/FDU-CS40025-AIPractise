@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "359",
+    "q02": "360",
+    "q03": "361",
+    "q04": "362",
+    "q05": "363",
+    "q06": "364",
+    "q07": "365",
+    "q08": "366",
+    "q09": "367",
+    "q10": "368"
+  },
+  "response": {
+    "id": "chatcmpl-e984aaf5-a692-9103-82f5-87ecfc4276dd",
+    "object": "chat.completion",
+    "created": 1795087238,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"课程表\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"页面顶部居中横跨多列的标题“课程表”\"}},\n{\"key\":\"q02\",\"answer\":\"中文\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头“星期一”至“星期五”及内容“语文”“数学”等均为中文\"}},\n{\"key\":\"q03\",\"answer\":7,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"纵向分隔：上午/下午、时间、节次、星期一、星期二、星期三、星期四、星期五共7列\"}},\n{\"key\":\"q04\",\"answer\":\"上午\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头首行“上午”，下方为“下午”\"}},\n{\"key\":\"q05\",\"answer\":\"星期五\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头“星期五”\"}},\n{\"key\":\"q06\",\"answer\":\"班会\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第一节行与星期一列交叉格“班会”\"}},\n{\"key\":\"q07\",\"answer\":\"语文\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第一节行与星期二列交叉格“语文”\"}},\n{\"key\":\"q08\",\"answer\":\"数学\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第一节行与星期五列交叉格“数学”\"}},\n{\"key\":\"q09\",\"answer\":\"体育\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第三节行与星期一列交叉格“体育”\"}},\n{\"key\":\"q10\",\"answer\":[\"数学\",\"音乐\",5,2],\"calculations\":[{\"index\":2,\"expression\":\"5\",\"decimals\":null,\"suffix\":\"\"},{\"index\":3,\"expression\":\"2\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"周三第三节=数学；周四第六节=音乐；上午第一至第五节共5节；下午第六、第七节共2节\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3826,
+      "total_tokens": 4283,
+      "completion_tokens": 457,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 202,
+        "text_tokens": 3624
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

@@ -1,0 +1,1150 @@
+{
+  "99": {
+    "file": "011.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "answer": "Course Outline",
+    "evidence": "标题印在上边框正上方。"
+  },
+  "104": {
+    "file": "011.jpg",
+    "question": "请提取“课程代码/Course Code”对应的值。",
+    "source_sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "answer": "trial",
+    "evidence": "首个键值行左端是课程代码/Course Code，其值为 trial。"
+  },
+  "105": {
+    "file": "011.jpg",
+    "question": "请提取“学分/Credits”对应的值。",
+    "source_sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "answer": "3",
+    "evidence": "首个键值行最右端 Credits 的值为 3。"
+  },
+  "107": {
+    "file": "011.jpg",
+    "question": "请提取“课程类型/Course Type”对应的值。",
+    "source_sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "answer": "培养计划课程",
+    "evidence": "课程性质/Course Type 行的右侧合并值格印为培养计划课程。"
+  },
+  "114": {
+    "file": "012.jpg",
+    "question": "请提取“第一个体育项目”对应的值。",
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "answer": "Representing National/SGFI in Sports and Games",
+    "evidence": "第一个体育项目对应 Co-Scholastic Achievement 表中序号 1 的项目。"
+  },
+  "115": {
+    "file": "012.jpg",
+    "question": "请提取“证书要求”对应的值。",
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "answer": "Attach copy of certificate",
+    "evidence": "Co-Scholastic Achievement 表靠右的证书字段。"
+  },
+  "116": {
+    "file": "012.jpg",
+    "question": "请提取“NCC 项目”对应的值。",
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "answer": "NCC 'C' / 'B' / 'A' Certificate",
+    "evidence": "Co-Scholastic Achievement 表中序号 4。"
+  },
+  "119": {
+    "file": "013.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "answer": "Air condition 2 ton",
+    "evidence": "页首 Item Name 右侧的黄色标题区域。"
+  },
+  "125": {
+    "file": "013.jpg",
+    "question": "请提取“数量单位”对应的值。",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "answer": "Each",
+    "evidence": "页首数量栏 Qty 右端的印刷单位。"
+  },
+  "127": {
+    "file": "013.jpg",
+    "question": "请提取“压缩机类型”对应的值。",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "answer": "Rotary",
+    "evidence": "组件区 Compressor type 行的值。"
+  },
+  "134": {
+    "file": "014.jpg",
+    "question": "请提取“直缝纫机数量”对应的值。",
+    "source_sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+    "answer": "200",
+    "evidence": "1.1 Straight sewing machine 的 Qty 区。"
+  },
+  "135": {
+    "file": "014.jpg",
+    "question": "请提取“之字形缝纫机数量”对应的值。",
+    "source_sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+    "answer": "150",
+    "evidence": "1.2 Straight and Zig-Zag sewing machine 的 Qty 区。"
+  },
+  "136": {
+    "file": "014.jpg",
+    "question": "请提取“蒸汽烫发机数量”对应的值。",
+    "source_sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+    "answer": "50",
+    "evidence": "1.3 Hair steamer 的 Qty 区。"
+  },
+  "137": {
+    "file": "014.jpg",
+    "question": "请提取“手动蒸汽压力熨烫机数量”对应的值。",
+    "source_sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+    "answer": "100",
+    "evidence": "1.4 Manual steam press iron machine 的 Qty 区。"
+  },
+  "149": {
+    "file": "016.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "answer": "Photoelectric effect apparatus with solar cell",
+    "evidence": "编号 1.21 的 Item Name 两行连读，即红色标题。"
+  },
+  "155": {
+    "file": "016.jpg",
+    "question": "请提取“可见物品之二”对应的值。",
+    "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "answer": "Leads Set (Banana)",
+    "evidence": "编号 1.22 的 Item Name。"
+  },
+  "157": {
+    "file": "016.jpg",
+    "question": "请提取“Leads Set 材质”对应的值。",
+    "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "answer": "Copper.",
+    "evidence": "编号 1.22 的 Material 对应格保留末尾点号。"
+  },
+  "159": {
+    "file": "017.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "aa76f776fb6e15eb1e96fd0cfdbb4a5bc852482ff7cea2afb7b57840246d362a",
+    "answer": "Overall Rankings by District",
+    "evidence": "两张分区表上方蓝色总标题。"
+  },
+  "163": {
+    "file": "017.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "aa76f776fb6e15eb1e96fd0cfdbb4a5bc852482ff7cea2afb7b57840246d362a",
+    "answer": "CC?",
+    "evidence": "两张分区表的末列表头均印为 CC?。"
+  },
+  "164": {
+    "file": "017.jpg",
+    "question": "请提取“District 1 第一名学校”对应的值。",
+    "source_sha256": "aa76f776fb6e15eb1e96fd0cfdbb4a5bc852482ff7cea2afb7b57840246d362a",
+    "answer": "Cal State Fullerton",
+    "evidence": "District 1 的 Ranking 1 和 School 交叉格。"
+  },
+  "165": {
+    "file": "017.jpg",
+    "question": "请提取“District 1 第二名学校”对应的值。",
+    "source_sha256": "aa76f776fb6e15eb1e96fd0cfdbb4a5bc852482ff7cea2afb7b57840246d362a",
+    "answer": "University of Nevada Las Vegas",
+    "evidence": "District 1 的 Ranking 2 和 School 交叉格。"
+  },
+  "166": {
+    "file": "017.jpg",
+    "question": "请提取“District 1 第三名学校”对应的值。",
+    "source_sha256": "aa76f776fb6e15eb1e96fd0cfdbb4a5bc852482ff7cea2afb7b57840246d362a",
+    "answer": "CSU Chico",
+    "evidence": "District 1 的 Ranking 3 和 School 交叉格。"
+  },
+  "167": {
+    "file": "017.jpg",
+    "question": "请提取“District 2 第一名学校”对应的值。",
+    "source_sha256": "aa76f776fb6e15eb1e96fd0cfdbb4a5bc852482ff7cea2afb7b57840246d362a",
+    "answer": "Weber State University",
+    "evidence": "District 2 的 Ranking 1 和 School 交叉格。"
+  },
+  "169": {
+    "file": "018.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "2bc1ed3bd2ca10b4eb66dc4b032fab40406d74a0a4a00e6394a983d29e81a53a",
+    "answer": "ART. 03.- DATOS DE CONSUMO ESTIMADOS",
+    "evidence": "下方含 Teatro、Deportes、Servicios generales 的年度消费表上方小节标题。"
+  },
+  "177": {
+    "file": "018.jpg",
+    "question": "请提取“Servicios generales 合计项数量”对应的值。",
+    "source_sha256": "2bc1ed3bd2ca10b4eb66dc4b032fab40406d74a0a4a00e6394a983d29e81a53a",
+    "answer": "2",
+    "evidence": "下方年度消费表蓝色 Servicios generales 区共有 Casa Consistorial 与 Nuevas oficinas 两个子项。"
+  },
+  "183": {
+    "file": "019.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+    "answer": "Vandens srautas [l/min.]",
+    "evidence": "左上首表中第 3 列跨三行的完整标签，并保留单位。"
+  },
+  "184": {
+    "file": "019.jpg",
+    "question": "请提取“1.1 表第一个 gaminių pogrupis”对应的值。",
+    "source_sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+    "answer": "Virtuvės čiaupai",
+    "evidence": "左边第一张子表 Gaminių pogrupis 列的首条记录。"
+  },
+  "185": {
+    "file": "019.jpg",
+    "question": "请提取“1.1 表第一个水流值”对应的值。",
+    "source_sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+    "answer": "8.0",
+    "evidence": "左边第一张子表 Virtuvės čiaupai 行流量为 8,0，转成答案数值所用的小数点。"
+  },
+  "189": {
+    "file": "020.png",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+    "answer": "Program 1.1: Food regulatory activity and services to the Minister and Parliament",
+    "evidence": "支出表左侧粗体区域标题，三行接续读取。"
+  },
+  "194": {
+    "file": "020.png",
+    "question": "请提取“2011-12 Total for Program 1.1”对应的值。",
+    "source_sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+    "answer": "22429",
+    "evidence": "第 1 页 2011-12 列 TotalforProgram1.1 行（行位置 725.5），原文 22,429。"
+  },
+  "195": {
+    "file": "020.png",
+    "question": "请提取“2012-13 Total expenses for Outcome 1”对应的值。",
+    "source_sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+    "answer": "21572",
+    "evidence": "第 1 页 2012-13 列 TotalexpensesforOutcome1 行（行位置 800.5），原文 21,572。"
+  },
+  "214": {
+    "file": "022.png",
+    "question": "请提取“2011-12 Total assets”对应的值。",
+    "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+    "answer": "12884",
+    "evidence": "第 1 页 2011-12 列 Total assets 行（行位置 405.5），原文 12,884。"
+  },
+  "215": {
+    "file": "022.png",
+    "question": "请提取“2012-13 Total assets”对应的值。",
+    "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+    "answer": "13178",
+    "evidence": "第 1 页 2012-13 列 Total assets 行（行位置 405.5），原文 13,178。"
+  },
+  "216": {
+    "file": "022.png",
+    "question": "请提取“2013-14 Total liabilities”对应的值。",
+    "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+    "answer": "7615",
+    "evidence": "第 1 页 2013-14 列 Total liabilities 行（行位置 791.5），原文 7,615。"
+  },
+  "217": {
+    "file": "022.png",
+    "question": "请提取“2015-16 Total equity”对应的值。",
+    "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+    "answer": "5563",
+    "evidence": "第 1 页 2015-16 列 Total equity 行（行位置 987.5），原文 5,563。"
+  },
+  "234": {
+    "file": "024.png",
+    "question": "请提取“Sample Size residential inland”对应的值。",
+    "source_sha256": "5a45bf120fba1442f19433bb504e72b1b90a9fc8987a4d18adf06848cea6f946",
+    "answer": "236",
+    "evidence": "Residential Customers 下 Inland 列，同 Sample Size 行交叉。"
+  },
+  "235": {
+    "file": "024.png",
+    "question": "请提取“Sample Size small commercial mild”对应的值。",
+    "source_sha256": "5a45bf120fba1442f19433bb504e72b1b90a9fc8987a4d18adf06848cea6f946",
+    "answer": "65",
+    "evidence": "Small Commercial Customers 下 Mild 列，同 Sample Size 行交叉。"
+  },
+  "236": {
+    "file": "024.png",
+    "question": "请提取“Routine tune up residential total”对应的值。",
+    "source_sha256": "5a45bf120fba1442f19433bb504e72b1b90a9fc8987a4d18adf06848cea6f946",
+    "answer": "51%",
+    "evidence": "Residential Customers 下 Total 列，同 Routine tune up and maintenance 行交叉。"
+  },
+  "237": {
+    "file": "024.png",
+    "question": "请提取 \"Routine tune up small commercial mild”对应的值。",
+    "source_sha256": "5a45bf120fba1442f19433bb504e72b1b90a9fc8987a4d18adf06848cea6f946",
+    "answer": "61",
+    "evidence": "Small Commercial Customers 下 Mild 列，同 Routine tune up and maintenance 行交叉。原图显示 61%，题单要求单一数值。"
+  },
+  "264": {
+    "file": "027.webp",
+    "question": "请提取“GLM-OCR OmniDocBench v1.5”对应的值。",
+    "source_sha256": "13733dc9ad4198d3013d4591c3aeee1e39293c66a4dfab3ee4bfff8a9105ca1b",
+    "answer": "94.6",
+    "evidence": "蓝框 GLM-OCR 列和 OmniDocBench v1.5 行交叉。"
+  },
+  "265": {
+    "file": "027.webp",
+    "question": "请提取“GLM-OCR OCRBench (Text)”对应的值。",
+    "source_sha256": "13733dc9ad4198d3013d4591c3aeee1e39293c66a4dfab3ee4bfff8a9105ca1b",
+    "answer": "94.0",
+    "evidence": "蓝框 GLM-OCR 列和 OCRBench (Text) 行交叉。"
+  },
+  "266": {
+    "file": "027.webp",
+    "question": "请提取“GLM-OCR UniMERNet”对应的值。",
+    "source_sha256": "13733dc9ad4198d3013d4591c3aeee1e39293c66a4dfab3ee4bfff8a9105ca1b",
+    "answer": "96.5",
+    "evidence": "蓝框 GLM-OCR 列和 UniMERNet 行交叉。"
+  },
+  "267": {
+    "file": "027.webp",
+    "question": "请提取“GLM-OCR PubTabNet”对应的值。",
+    "source_sha256": "13733dc9ad4198d3013d4591c3aeee1e39293c66a4dfab3ee4bfff8a9105ca1b",
+    "answer": "85.2",
+    "evidence": "蓝框 GLM-OCR 列和 PubTabNet 行交叉。"
+  },
+  "268": {
+    "file": "027.webp",
+    "question": "请按表中顺序列出以下字段的答案：GLM-OCR TEDs_TEST、GLM-OCR Nanonts-KIE、GLM-OCR Handwritten-Forms、突出显示模型。",
+    "source_sha256": "13733dc9ad4198d3013d4591c3aeee1e39293c66a4dfab3ee4bfff8a9105ca1b",
+    "answer": "[\"86.0\",\"93.7\",\"86.1\",\"GLM-OCR\"]",
+    "evidence": "蓝框 GLM-OCR 列依次读取 TEDS_TEST、Nanonets-KIE、Handwritten-Forms 三行，蓝框表头为 GLM-OCR。"
+  },
+  "279": {
+    "file": "029.png",
+    "question": "第一个表格一种多少列",
+    "source_sha256": "618ac7a886d7ef4a02097b460b6f3d94114fd90176de7ab9a56101807324a34a",
+    "answer": "3",
+    "evidence": "上方第一个课程表的三列依次为课程、最终选课数、组数。"
+  },
+  "284": {
+    "file": "029.png",
+    "question": "请提取“Matematikk R1 endelig valg”对应的值。",
+    "source_sha256": "618ac7a886d7ef4a02097b460b6f3d94114fd90176de7ab9a56101807324a34a",
+    "answer": "33",
+    "evidence": "第一张课程表 Matematikk R1 行与 Antall endelig valg 列交叉。"
+  },
+  "285": {
+    "file": "029.png",
+    "question": "请提取“Rettslære 1 endelig valg”对应的值。",
+    "source_sha256": "618ac7a886d7ef4a02097b460b6f3d94114fd90176de7ab9a56101807324a34a",
+    "answer": "60",
+    "evidence": "第一张课程表 Rettslære 1 行与 Antall endelig valg 列交叉。"
+  },
+  "286": {
+    "file": "029.png",
+    "question": "请提取“Sosiologi og sosialentr. endelig valg”对应的值。",
+    "source_sha256": "618ac7a886d7ef4a02097b460b6f3d94114fd90176de7ab9a56101807324a34a",
+    "answer": "61",
+    "evidence": "第一张课程表 Sosiologi og sosialentr. 行与 Antall endelig valg 列交叉。"
+  },
+  "287": {
+    "file": "029.png",
+    "question": "请提取“Matematikk R2 endelig valg”对应的值。",
+    "source_sha256": "618ac7a886d7ef4a02097b460b6f3d94114fd90176de7ab9a56101807324a34a",
+    "answer": "10",
+    "evidence": "第二张课程表 Matematikk R2 行与 Antall endelig valg 列交叉。"
+  },
+  "294": {
+    "file": "030.png",
+    "question": "请提取“行数”对应的值。",
+    "source_sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+    "answer": "8",
+    "evidence": "数原图左侧从 1 到 8 的编号，逐行对应八条义务记录。"
+  },
+  "344": {
+    "file": "035.png",
+    "question": "请提取“Concise and readable 支持数”对应的值。",
+    "source_sha256": "9b39f21f42aff33eeaaeb1fd73375169c1e8187d2d43cd9676b7c43defff519b",
+    "answer": "4",
+    "evidence": "Concise and readable 行中 Quarkdown、Typst、AsciiDoc 和 MDX 打勾，LaTeX 为叉。"
+  },
+  "389": {
+    "file": "040.png",
+    "question": "current smoker 的 control n 对应的值是什么？",
+    "source_sha256": "124d566b9d565eb12dee940adeae0001c51864da37f708913352122b488362f8",
+    "answer": "132",
+    "evidence": "病人组别表 Current smoker 行的 Control 下 n 列。"
+  },
+  "394": {
+    "file": "040.png",
+    "question": "请提取“Control N”对应的值。",
+    "source_sha256": "124d566b9d565eb12dee940adeae0001c51864da37f708913352122b488362f8",
+    "answer": "938",
+    "evidence": "表头 Control 组注明 N = 938。"
+  },
+  "395": {
+    "file": "040.png",
+    "question": "请提取“Case N”对应的值。",
+    "source_sha256": "124d566b9d565eb12dee940adeae0001c51864da37f708913352122b488362f8",
+    "answer": "962",
+    "evidence": "表头 Case 组注明 N = 962。"
+  },
+  "396": {
+    "file": "040.png",
+    "question": "请提取“Women control count”对应的值。",
+    "source_sha256": "124d566b9d565eb12dee940adeae0001c51864da37f708913352122b488362f8",
+    "answer": "343",
+    "evidence": "Gender 下 Women 的 Control N 列。"
+  },
+  "397": {
+    "file": "040.png",
+    "question": "请提取“Women case count”对应的值。",
+    "source_sha256": "124d566b9d565eb12dee940adeae0001c51864da37f708913352122b488362f8",
+    "answer": "363",
+    "evidence": "Gender 下 Women 的 Case N 列。"
+  },
+  "424": {
+    "file": "044.jpg",
+    "question": "请提取“标段编号”对应的值。",
+    "source_sha256": "87f3d7bde2919013e9fa2df20a09157faa154fef86d79bc35d98b369437261fb",
+    "answer": "A3304810620000488001001",
+    "evidence": "标段编号值格两行分别为 A330481062000048800 与 1001，连读。"
+  },
+  "425": {
+    "file": "044.jpg",
+    "question": "请提取“标段名称”对应的值。",
+    "source_sha256": "87f3d7bde2919013e9fa2df20a09157faa154fef86d79bc35d98b369437261fb",
+    "answer": "新昌县水利水电局2023-2024年度小额（水利）工程",
+    "evidence": "标段名称值格从上至下连读四行。"
+  },
+  "434": {
+    "file": "045.jpg",
+    "question": "请提取“FinTabNet VAST S-TEDS”对应的值。",
+    "source_sha256": "2945e4cc694935c8e6c433ba75972c1f63555e1185702fb949f28f3977e902cd",
+    "answer": "98.63",
+    "evidence": "上方 FinTabNet 区 VAST 行的 S-TEDS 为 98.63。"
+  },
+  "435": {
+    "file": "045.jpg",
+    "question": "请提取“FinTabNet VAST TEDS”对应的值。",
+    "source_sha256": "2945e4cc694935c8e6c433ba75972c1f63555e1185702fb949f28f3977e902cd",
+    "answer": "98.21",
+    "evidence": "上方 FinTabNet 区 VAST 行的 TEDS 为 98.21。"
+  },
+  "437": {
+    "file": "045.jpg",
+    "question": "请提取“PubTabNet FLAG-Net TEDS”对应的值。",
+    "source_sha256": "2945e4cc694935c8e6c433ba75972c1f63555e1185702fb949f28f3977e902cd",
+    "answer": "95.10",
+    "evidence": "下方 PubTabNet 区 FLAG-Net 行的 TEDS 原样为 95.10。"
+  },
+  "486": {
+    "file": "051.jpg",
+    "question": "请提取“是否含合计区”对应的值。",
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "answer": "否",
+    "evidence": "逐项商品明细和页底确认项未见合计或总计区。"
+  },
+  "495": {
+    "file": "052.jpg",
+    "question": "请提取“是否含物料编码”对应的值。",
+    "source_sha256": "4dc5ea620d7ee114a8962a2d47d658d8768dad86dacc7efa6a8de5a5e53a7c72",
+    "answer": "是",
+    "evidence": "逐项明细清楚列出商品编号及具体编号值。"
+  },
+  "496": {
+    "file": "052.jpg",
+    "question": "请提取“是否含规格型号”对应的值。",
+    "source_sha256": "4dc5ea620d7ee114a8962a2d47d658d8768dad86dacc7efa6a8de5a5e53a7c72",
+    "answer": "是",
+    "evidence": "逐项明细印有商品名称及规格型号，行内有两种注塑机型号。"
+  },
+  "497": {
+    "file": "052.jpg",
+    "question": "请提取“是否含数量列”对应的值。",
+    "source_sha256": "4dc5ea620d7ee114a8962a2d47d658d8768dad86dacc7efa6a8de5a5e53a7c72",
+    "answer": "是",
+    "evidence": "逐项明细第四字段是数量及单位。"
+  },
+  "499": {
+    "file": "053.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+    "answer": "Nutrition Facts",
+    "evidence": "食品营养表上方粗体标题。"
+  },
+  "504": {
+    "file": "053.jpg",
+    "question": "请提取“Serving Size”对应的值。",
+    "source_sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+    "answer": "About 1/4 cup (7g)",
+    "evidence": "Nutrition Facts 标题下第一行 Serving Size 的值。"
+  },
+  "505": {
+    "file": "053.jpg",
+    "question": "请提取“Servings Per Container”对应的值。",
+    "source_sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+    "answer": "About 4",
+    "evidence": "Nutrition Facts 标题下第二行 Servings Per Container 的值。"
+  },
+  "506": {
+    "file": "053.jpg",
+    "question": "请提取“Calories”对应的值。",
+    "source_sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+    "answer": "25",
+    "evidence": "Amount Per Serving 分隔线下 Calories 对应 25。"
+  },
+  "507": {
+    "file": "053.jpg",
+    "question": "请提取“Total Fat”对应的值。",
+    "source_sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+    "answer": "0g",
+    "evidence": "Total Fat 行右边为 0g。"
+  },
+  "509": {
+    "file": "054.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+    "answer": "Voeding / Nutrition",
+    "evidence": "顶部蓝色双语标题。"
+  },
+  "511": {
+    "file": "054.jpg",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+    "answer": "4",
+    "evidence": "营养项、100 g、125 g 和 % RI*/% AR* 四列。"
+  },
+  "512": {
+    "file": "054.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+    "answer": "Gemiddelde waarden per: Valeurs moyennes pour :",
+    "evidence": "最上方左侧表头的两行，用空格接续。"
+  },
+  "514": {
+    "file": "054.jpg",
+    "question": "请提取“Energy 100g”对应的值。",
+    "source_sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+    "answer": "255 kJ 60 kcal",
+    "evidence": "Energie 行与 100 g 列交叉格两行原样接续。"
+  },
+  "515": {
+    "file": "054.jpg",
+    "question": "请提取“Energy 125g”对应的值。",
+    "source_sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+    "answer": "319 kJ 75 kcal",
+    "evidence": "Energie 行与 125 g 列交叉格两行原样接续。"
+  },
+  "516": {
+    "file": "054.jpg",
+    "question": "请提取“Fat 100g”对应的值。",
+    "source_sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+    "answer": "0 g",
+    "evidence": "Vetten/Matières grasses 行 100 g 列。"
+  },
+  "517": {
+    "file": "054.jpg",
+    "question": "请提取“Carbohydrates 100g”对应的值。",
+    "source_sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+    "answer": "3,5 g",
+    "evidence": "Koolhydraten/Glucides 行 100 g 列，保留原文小数逗号。"
+  },
+  "519": {
+    "file": "055.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+    "answer": "套餐表",
+    "evidence": "整张配置表上方印刷标题。"
+  },
+  "522": {
+    "file": "055.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+    "answer": "套餐",
+    "evidence": "最左侧红色表头为套餐。"
+  },
+  "523": {
+    "file": "055.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+    "answer": "活动价",
+    "evidence": "最右侧红色表头为活动价，左邻为价格。"
+  },
+  "524": {
+    "file": "055.jpg",
+    "question": "请提取“套餐分类之一”对应的值。",
+    "source_sha256": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+    "answer": "官方标配(原封)",
+    "evidence": "第一列第一条配置以官方标配(原封)命名。"
+  },
+  "525": {
+    "file": "055.jpg",
+    "question": "请提取“是否含红色配置文字”对应的值。",
+    "source_sha256": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+    "answer": "是",
+    "evidence": "部分固态盘配置 256G、512G 可见红字。"
+  },
+  "526": {
+    "file": "055.jpg",
+    "question": "请提取“是否含 DDR4”对应的值。",
+    "source_sha256": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+    "answer": "是",
+    "evidence": "内存列有 8G DDR4 与 16G DDR4。"
+  },
+  "527": {
+    "file": "055.jpg",
+    "question": "请提取“是否含价格列”对应的值。",
+    "source_sha256": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+    "answer": "是",
+    "evidence": "表格右端明确分别列出价格与活动价。"
+  },
+  "539": {
+    "file": "057.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "152fcd6e6ba3bae663ea83beb313428287ca05904ec9d3545266ba5137233f27",
+    "answer": "芯片公司这么挣钱，员工能拿到多少？",
+    "evidence": "蓝白信息图顶部整行标题，标点完整。"
+  },
+  "544": {
+    "file": "057.jpg",
+    "question": "请提取“单位”对应的值。",
+    "source_sha256": "152fcd6e6ba3bae663ea83beb313428287ca05904ec9d3545266ba5137233f27",
+    "answer": "万美元",
+    "evidence": "图右侧打印单位：万美元。"
+  },
+  "545": {
+    "file": "057.jpg",
+    "question": "请提取“英伟达人均工资2025”对应的值。",
+    "source_sha256": "152fcd6e6ba3bae663ea83beb313428287ca05904ec9d3545266ba5137233f27",
+    "answer": "30.1",
+    "evidence": "英伟达 2025 行青色人均工资列。"
+  },
+  "546": {
+    "file": "057.jpg",
+    "question": "请提取“英伟达CEO总薪酬2025”对应的值。",
+    "source_sha256": "152fcd6e6ba3bae663ea83beb313428287ca05904ec9d3545266ba5137233f27",
+    "answer": "4986.6",
+    "evidence": "英伟达 2025 行深蓝色 CEO 总薪酬列。"
+  },
+  "620": {
+    "file": "065.pdf",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2024E 营业收入(百万元)。",
+    "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "answer": "21021",
+    "evidence": "第 1 页 2024E 列 营业收入(百万元) 行（行位置 802.9），原文 21,021。"
+  },
+  "621": {
+    "file": "065.pdf",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2025E 净利润(百万元)。",
+    "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "answer": "2764",
+    "evidence": "第 1 页 2025E 列 净利润(百万元) 行（行位置 826.6），原文 2764。"
+  },
+  "622": {
+    "file": "065.pdf",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2026E 每股收益（元）。",
+    "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "answer": "0.63",
+    "evidence": "第 1 页 2026E 列 每股收益（元） 行（行位置 850.1），原文 0.63。"
+  },
+  "623": {
+    "file": "065.pdf",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2024E EBIT Margin。",
+    "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "answer": "15.5%",
+    "evidence": "第 1 页 2024E 列 EB IT Margin 行（行位置 861.9），原文 15.5%。"
+  },
+  "624": {
+    "file": "065.pdf",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2023 市盈率（PE）。",
+    "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "answer": "8.4",
+    "evidence": "第 1 页 2023 列 市盈率（PE） 行（行位置 885.6），原文 8.4。"
+  },
+  "626": {
+    "file": "065.pdf",
+    "question": "请计算 2024E 到 2026E 营业收入增加了多少百万元。",
+    "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "answer": "3580",
+    "evidence": "第 1 页 2026E 列 营业收入(百万元) 行（行位置 802.9），原文 24,601。第 1 页 2024E 列 营业收入(百万元) 行（行位置 802.9），原文 21,021。"
+  },
+  "627": {
+    "file": "065.pdf",
+    "question": "请计算 2024E、2025E、2026E 三年净利润合计。",
+    "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "answer": "8163",
+    "evidence": "第 1 页 2024E 列 净利润(百万元) 行（行位置 826.6），原文 2397。第 1 页 2025E 列 净利润(百万元) 行（行位置 826.6），原文 2764。第 1 页 2026E 列 净利润(百万元) 行（行位置 826.6），原文 3002。"
+  },
+  "628": {
+    "file": "065.pdf",
+    "question": "请根据表格找出 2022-2026E 中 PE 最低的年份。",
+    "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "answer": "2023",
+    "evidence": "第 1 页 2022 列 市盈率（PE） 行（行位置 885.6），原文 11.3。第 1 页 2023 列 市盈率（PE） 行（行位置 885.6），原文 8.4。第 1 页 2024E 列 市盈率（PE） 行（行位置 885.6），原文 11.3。第 1 页 2025E 列 市盈率（PE） 行（行位置 885.6），原文 9.8。第 1 页 2026E 列 市盈率（PE） 行（行位置 885.6），原文 9.0。"
+  },
+  "631": {
+    "file": "066.pdf",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：收入前值 2024-2026 年。",
+    "source_sha256": "0be000da7060eec9ec090b9a5a38b83af9ab02e9abb08898a1ae87bf0a3d057d",
+    "answer": "[\"220.2\",\"247.7\",\"275.3\"]",
+    "evidence": "第 1 页收入调整说明中括号前值，按 2024、2025、2026 顺序。"
+  },
+  "632": {
+    "file": "066.pdf",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后毛利率 2024-2026 年。",
+    "source_sha256": "0be000da7060eec9ec090b9a5a38b83af9ab02e9abb08898a1ae87bf0a3d057d",
+    "answer": "[\"44.4%\",\"44.6%\",\"44.6%\"]",
+    "evidence": "第 1 页毛利率调整说明中调整后数值，按 2024、2025、2026 顺序。"
+  },
+  "633": {
+    "file": "066.pdf",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：销售费用率 2024E 调整后。",
+    "source_sha256": "0be000da7060eec9ec090b9a5a38b83af9ab02e9abb08898a1ae87bf0a3d057d",
+    "answer": "22.6%",
+    "evidence": "第 1 页销售费用率三年调整后序列的首项 22.6%。"
+  },
+  "634": {
+    "file": "066.pdf",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：归母净利率 2025E 调整后。",
+    "source_sha256": "0be000da7060eec9ec090b9a5a38b83af9ab02e9abb08898a1ae87bf0a3d057d",
+    "answer": "12.1%",
+    "evidence": "第 1 页归母净利率三年调整后序列的中项 12.1%。"
+  },
+  "635": {
+    "file": "066.pdf",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：归母净利润前值 2024-2026 年。",
+    "source_sha256": "0be000da7060eec9ec090b9a5a38b83af9ab02e9abb08898a1ae87bf0a3d057d",
+    "answer": "[\"28.5\",\"32.7\",\"36.2\"]",
+    "evidence": "第 1 页盈利预测调整说明起首括号中的三年归母净利润前值。"
+  },
+  "636": {
+    "file": "066.pdf",
+    "question": "请计算 2026E 调整后收入比前值低多少亿元。",
+    "source_sha256": "0be000da7060eec9ec090b9a5a38b83af9ab02e9abb08898a1ae87bf0a3d057d",
+    "answer": "29.3",
+    "evidence": "第 1 页收入前值的第三项 275.3 减去调整后第三项 246.0，单位亿元。"
+  },
+  "637": {
+    "file": "066.pdf",
+    "question": "请计算 2024E 销售费用率调整后比前值高多少百分点。",
+    "source_sha256": "0be000da7060eec9ec090b9a5a38b83af9ab02e9abb08898a1ae87bf0a3d057d",
+    "answer": "1.1",
+    "evidence": "第 1 页销售费用率调整后首项 22.6% 减前值首项 21.5%，单位百分点。"
+  },
+  "640": {
+    "file": "067.pdf",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：资产负债表中 2026E 资产总计。",
+    "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+    "answer": "39270",
+    "evidence": "第 1 页 2026E 列 资产总计 行（行位置 321.2），原文 39270。"
+  },
+  "641": {
+    "file": "067.pdf",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：利润表中 2024E 营业收入。",
+    "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+    "answer": "21021",
+    "evidence": "第 1 页 2024E 列 营业收入 行（行位置 169.2），原文 21021。"
+  },
+  "642": {
+    "file": "067.pdf",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：利润表中 2025E 销售费用。",
+    "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+    "answer": "4897",
+    "evidence": "第 1 页 2025E 列 销售费用 行（行位置 217.7），原文 4897。"
+  },
+  "643": {
+    "file": "067.pdf",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：现金流量表中 2022 净利润。",
+    "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+    "answer": "2155",
+    "evidence": "第 1 页 2022 列 净利润 行（行位置 457.2），原文 2155。"
+  },
+  "644": {
+    "file": "067.pdf",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：2026E 负债合计。",
+    "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+    "answer": "22388",
+    "evidence": "第 1 页 2026E 列 负债合计 行（行位置 457.2），原文 22388。"
+  },
+  "645": {
+    "file": "067.pdf",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：2023 股东权益。",
+    "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+    "answer": "16050",
+    "evidence": "第 1 页 2023 列 股东权益 行（行位置 489.4），原文 16050。"
+  },
+  "646": {
+    "file": "067.pdf",
+    "question": "请计算 2026E 资产总计减去负债合计。",
+    "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+    "answer": "16882",
+    "evidence": "第 1 页 2026E 列 资产总计 行（行位置 321.2），原文 39270。第 1 页 2026E 列 负债合计 行（行位置 457.2），原文 22388。"
+  },
+  "647": {
+    "file": "067.pdf",
+    "question": "请计算 2024E 到 2026E 营业收入增量。",
+    "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+    "answer": "3580",
+    "evidence": "第 1 页 2026E 列 营业收入 行（行位置 169.2），原文 24601。第 1 页 2024E 列 营业收入 行（行位置 169.2），原文 21021。"
+  },
+  "648": {
+    "file": "067.pdf",
+    "question": "请计算 2022-2026E 归属于母公司净利润合计。",
+    "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+    "answer": "13270",
+    "evidence": "第 1 页 2022 列 归属于母公司净利润 行（行位置 408.4），原文 2155。第 1 页 2023 列 归属于母公司净利润 行（行位置 408.4），原文 2952。第 1 页 2024E 列 归属于母公司净利润 行（行位置 408.4），原文 2397。第 1 页 2025E 列 归属于母公司净利润 行（行位置 408.4），原文 2764。第 1 页 2026E 列 归属于母公司净利润 行（行位置 408.4），原文 3002。"
+  },
+  "711": {
+    "file": "074.jpg",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：发票日期。",
+    "source_sha256": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "answer": "14 January 2025",
+    "evidence": "发票头部右侧日期格。"
+  },
+  "712": {
+    "file": "074.jpg",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：Pay to 公司名称。",
+    "source_sha256": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "answer": "Acme Billing Co.",
+    "evidence": "左侧 Pay to 区域首行公司名。"
+  },
+  "715": {
+    "file": "074.jpg",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：Grand Total。",
+    "source_sha256": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "answer": "$ 118.80",
+    "evidence": "底部 Grand Total 的右值格。"
+  },
+  "716": {
+    "file": "074.jpg",
+    "question": "请计算 Paperclips 和 Staples (box) 的 Cost 合计。",
+    "source_sha256": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "answer": "110.00",
+    "evidence": "Paperclips 和 Staples (box) 的 Cost 格分别为 10.00 与 100.00。"
+  },
+  "717": {
+    "file": "074.jpg",
+    "question": "请计算 8% 税额对应的 Subtotal。",
+    "source_sha256": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "answer": "110.00",
+    "evidence": "Tax 为 8.80，对应 8%，反除得到 110.00，与原表 Subtotal 行一致。"
+  },
+  "718": {
+    "file": "074.jpg",
+    "question": "请根据 Subtotal 与 Tax 计算 Grand Total。",
+    "source_sha256": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "answer": "118.80",
+    "evidence": "Subtotal 110.00 加 Tax 8.80 等于 118.80。"
+  },
+  "730": {
+    "file": "076.jpg",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Online Courses Revenue。",
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "answer": "900",
+    "evidence": "Revenue 分节的 Online Courses 行，Gross Profit 分节的同名行另有 850。"
+  },
+  "731": {
+    "file": "076.jpg",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Resume/CV Editing and Coaching Revenue。",
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "answer": "100",
+    "evidence": "Revenue 分节的 Resume/CV Editing and Coaching 行，从 Year 1 列读取。"
+  },
+  "732": {
+    "file": "076.jpg",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Total Revenue。",
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "answer": "1000",
+    "evidence": "Total Revenue 右格 1000，移除千分位。"
+  },
+  "733": {
+    "file": "076.jpg",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Total Cost of Goods Sold (COGS)。",
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "answer": "-100",
+    "evidence": "Total Cost of Goods Sold 右格印作 (100)，两条成本金额均用会计括号。"
+  },
+  "734": {
+    "file": "076.jpg",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Operating Income。",
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "answer": "200",
+    "evidence": "Operating Income 的 Year 1 值。"
+  },
+  "735": {
+    "file": "076.jpg",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Net Income Margin。",
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "answer": "15.0%",
+    "evidence": "Net Income Margin 行的打印值 15.0%。"
+  },
+  "736": {
+    "file": "076.jpg",
+    "question": "请计算 Total Revenue 减 Total COGS 后的 Total Gross Profit。",
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "answer": "900",
+    "evidence": "收入 1000 加括号成本 (100)，与 Total Gross Profit 的 900 一致。"
+  },
+  "737": {
+    "file": "076.jpg",
+    "question": "请计算 Sales & Marketing、Research & Development、General & Administrative 三项经营费用合计。",
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "answer": "-700",
+    "evidence": "Year 1 中三项经营费用印作 (300)、(250)、(150)，合计 -700，与原图 Total Operating Expenses 的 (700) 一致。"
+  },
+  "738": {
+    "file": "076.jpg",
+    "question": "请用 Net Income 除以 Total Revenue 计算净利率。",
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "answer": "15.0%",
+    "evidence": "Net Income 150 除以 Total Revenue 1000 得 15.0%，与原图净利率一致。"
+  },
+  "740": {
+    "file": "077.pdf",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2021 Total Assets。",
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "answer": "7804784",
+    "evidence": "第 1 页 2021 列 Total Assets 行（行位置 290.5），原文 7,804,784。"
+  },
+  "741": {
+    "file": "077.pdf",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2020 Total current liabilities。",
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "answer": "749988",
+    "evidence": "第 1 页 2020 列 Total current liabilities 行（行位置 381.9），原文 749,988。"
+  },
+  "742": {
+    "file": "077.pdf",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Income Statement 中 2021 NET SALES。",
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "answer": "5541352",
+    "evidence": "第 2 页 2021 列 NET SALES 行（行位置 159.0），原文 5,541,352。"
+  },
+  "743": {
+    "file": "077.pdf",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Income Statement 中 2019 Diluted EPS。",
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "answer": "2.03",
+    "evidence": "第 2 页 NET INCOME PER COMMON SHARE 下 Diluted 行，与 2019 列交叉。金额文字基线偏移约 1.6‰。下方另有稀释后股数行。"
+  },
+  "744": {
+    "file": "077.pdf",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2021 Net cash provided by operating activities。",
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "answer": "1155741",
+    "evidence": "第 3 页 2021 列 Net cash provided by operating activities 行（行位置 306.6），原文 1,155,741。"
+  },
+  "745": {
+    "file": "077.pdf",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2019 CASH AND CASH EQUIVALENTS, end of year。",
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "answer": "797957",
+    "evidence": "第 3 页 2019 列 CASH AND CASH EQUIVALENTS, end of year 行（行位置 478.1），原文 797,957。"
+  },
+  "746": {
+    "file": "077.pdf",
+    "question": "请计算 2021 Total Assets 与 2020 Total Assets 的差值。",
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "answer": "1602068",
+    "evidence": "第 1 页 2021 列 Total Assets 行（行位置 290.5），原文 7,804,784。第 1 页 2020 列 Total Assets 行（行位置 290.5），原文 6,202,716。"
+  },
+  "747": {
+    "file": "077.pdf",
+    "question": "请计算 2021 NET SALES 减 2021 COST OF SALES。",
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "answer": "3108513",
+    "evidence": "第 2 页 2021 列 NET SALES 行（行位置 159.0），原文 5,541,352。第 2 页 2021 列 COST OF SALES 行（行位置 185.5），原文 2,432,839。"
+  },
+  "748": {
+    "file": "077.pdf",
+    "question": "请计算 2021、2020、2019 三年 NET INCOME 合计。",
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "answer": "3894904",
+    "evidence": "第 2 页 2021 列 NET INCOME 行（行位置 368.3），原文 1,377,475。第 2 页 2020 列 NET INCOME 行（行位置 368.3），原文 1,409,594。第 2 页 2019 列 NET INCOME 行（行位置 368.3），原文 1,107,835。原表算式 (1377475)+(1409594)+(1107835)。"
+  },
+  "750": {
+    "file": "078.png",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Net product sales。",
+    "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+    "answer": "118573",
+    "evidence": "第 1 页 2017 列 Net product sales 行（行位置 229.5），原文 118,573。"
+  },
+  "751": {
+    "file": "078.png",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2016 Net service sales。",
+    "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+    "answer": "41322",
+    "evidence": "第 1 页 2016 列 Net service sales 行（行位置 256.0），原文 41,322。"
+  },
+  "752": {
+    "file": "078.png",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2015 Total net sales。",
+    "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+    "answer": "107006",
+    "evidence": "第 1 页 2015 列 Total net sales 行（行位置 284.0），原文 107,006。"
+  },
+  "753": {
+    "file": "078.png",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Cost of sales。",
+    "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+    "answer": "111934",
+    "evidence": "第 1 页 2017 列 Cost of sales 行（行位置 340.0），原文 111,934。"
+  },
+  "754": {
+    "file": "078.png",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2016 Net income。",
+    "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+    "answer": "2371",
+    "evidence": "第 1 页 2016 列 Net income 行（行位置 759.0），原文 2,371。"
+  },
+  "755": {
+    "file": "078.png",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Diluted earnings per share。",
+    "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+    "answer": "6.15",
+    "evidence": "第 1 页 2017 列 Diluted earnings per share 行（行位置 815.0），原文 6.15。"
+  },
+  "756": {
+    "file": "078.png",
+    "question": "请计算 2017 Total net sales 减 2017 Total operating expenses。",
+    "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+    "answer": "4106",
+    "evidence": "第 1 页 2017 列 Total net sales 行（行位置 284.0），原文 177,866。第 1 页 2017 列 Total operating expenses 行（行位置 508.5），原文 173,760。"
+  },
+  "757": {
+    "file": "078.png",
+    "question": "请计算 2015-2017 三年 Net income 合计。",
+    "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+    "answer": "6000",
+    "evidence": "第 1 页 2015 列 Net income 行（行位置 759.0），原文 596。第 1 页 2016 列 Net income 行（行位置 759.0），原文 2,371。第 1 页 2017 列 Net income 行（行位置 759.0），原文 3,033。"
+  },
+  "758": {
+    "file": "078.png",
+    "question": "请计算 2017 Net product sales 与 Net service sales 的差值。",
+    "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+    "answer": "59280",
+    "evidence": "第 1 页 2017 列 Net product sales 行（行位置 229.5），原文 118,573。第 1 页 2017 列 Net service sales 行（行位置 256.0），原文 59,293。"
+  },
+  "760": {
+    "file": "079.png",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2015 beginning cash and cash equivalents。",
+    "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+    "answer": "14557",
+    "evidence": "第 1 页 2015 列 CASHANDCASHEQUIVALENTS,BEGINNINGOFPERIOD 行（行位置 153.5），原文 14,557。"
+  },
+  "761": {
+    "file": "079.png",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash provided by operating activities。",
+    "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+    "answer": "18434",
+    "evidence": "第 1 页 2017 列 Net cash provided by (used in) operating activities 行（行位置 473.0），原文 18,434。"
+  },
+  "762": {
+    "file": "079.png",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2016 Purchases of marketable securities。",
+    "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+    "answer": "-7756",
+    "evidence": "第 1 页 2016 列 Purchasesofmarketablesecurities 行（行位置 603.0），原文 (7,756)。"
+  },
+  "763": {
+    "file": "079.png",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash used in investing activities。",
+    "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+    "answer": "-27819",
+    "evidence": "第 1 页 2017 列 Net cash provided by (used in) investing activities 行（行位置 623.0），原文 (27,819)。"
+  },
+  "764": {
+    "file": "079.png",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash provided by financing activities。",
+    "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+    "answer": "9860",
+    "evidence": "第 1 页 2017 列 Net cash provided by (used in) financing activities 行（行位置 744.5），原文 9,860。"
+  },
+  "765": {
+    "file": "079.png",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 ending cash and cash equivalents。",
+    "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+    "answer": "20522",
+    "evidence": "第 1 页 2017 列 CASH AND CASH EQUIVALENTS, END OF PERIOD 行（行位置 805.5），原文 20,522。"
+  },
+  "766": {
+    "file": "079.png",
+    "question": "请计算 2017 期末现金减期初现金。",
+    "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+    "answer": "1188",
+    "evidence": "第 1 页 2017 列 CASH AND CASH EQUIVALENTS, END OF PERIOD 行（行位置 805.5），原文 20,522。第 1 页 2017 列 CASHANDCASHEQUIVALENTS,BEGINNINGOFPERIOD 行（行位置 153.5），原文 19,334。"
+  },
+  "767": {
+    "file": "079.png",
+    "question": "请计算 2015-2017 三年 Cash paid for income taxes 合计。",
+    "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+    "answer": "1642",
+    "evidence": "第 1 页 2015 列 Cash paid for income taxes, net of refunds 行（行位置 886.0），原文 273。第 1 页 2016 列 Cash paid for income taxes, net of refunds 行（行位置 886.0），原文 412。第 1 页 2017 列 Cash paid for income taxes, net of refunds 行（行位置 886.0），原文 957。"
+  },
+  "770": {
+    "file": "080.png",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2013 Closing Cash Balance。",
+    "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+    "answer": "181210",
+    "evidence": "第 1 页 2013 列 Closing Cash Balance 行（行位置 976.5），原文 181,210。"
+  },
+  "771": {
+    "file": "080.png",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2017 Revenue。",
+    "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+    "answer": "158311",
+    "evidence": "第 1 页 2017 列 Revenue 行（行位置 85.5），原文 158,311。"
+  },
+  "772": {
+    "file": "080.png",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2012 Net Earnings。",
+    "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+    "answer": "2474",
+    "evidence": "Income Statement 区 Net Earnings 行与 2012 列交叉，橙框标出 2474。"
+  },
+  "774": {
+    "file": "080.png",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2014 Cash from Operations。",
+    "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+    "answer": "37505",
+    "evidence": "第 1 页 2014 列 Cash from Operations 行（行位置 748.5），原文 37,505。"
+  },
+  "775": {
+    "file": "080.png",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2017 Shareholder’s Equity。",
+    "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+    "answer": "293627",
+    "evidence": "第 1 页 2017 列 Shareholder'sEquity 行（行位置 602.5），原文 293,627。"
+  },
+  "778": {
+    "file": "080.png",
+    "question": "请找出 2012-2017 年 Net Earnings 最高的年份。",
+    "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+    "answer": "2017",
+    "evidence": "Income Statement 区 Net Earnings 最近六列依次 2474、11791、21075、26713、28227、33346，最高在 2017 列。"
+  },
+  "790": {
+    "file": "082.png",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：表格标题。",
+    "source_sha256": "ef5c65fc77a02daead8fbf856d5f5664535a55d4dbb64515dbd89e538ad71bee",
+    "answer": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "evidence": "第 7、8 页两处重复的粗体大标题，按提交约定移除番号占位处多余空格。"
+  },
+  "856": {
+    "file": "088.png",
+    "question": "请计算可见的 Oceania 奥运记录数量。",
+    "source_sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+    "answer": "2",
+    "evidence": "展开的 Oceania 区只有 Melbourne 与 Sydney 两条记录。"
+  },
+  "857": {
+    "file": "088.png",
+    "question": "请计算 Sydney 年份减 Melbourne 年份。",
+    "source_sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+    "answer": "44",
+    "evidence": "Sydney 的 2000 年减 Melbourne 的 1956 年，等于 44。"
+  },
+  "858": {
+    "file": "088.png",
+    "question": "请找出 Year 较晚的一行的 Season Number。",
+    "source_sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+    "answer": "27",
+    "evidence": "Year 较晚的 Sydney 为 2000 年，同行 Number 是 27。"
+  },
+  "861": {
+    "file": "089.png",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：黄色小块中位于上方的编号。",
+    "source_sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+    "answer": "3",
+    "evidence": "黄色与橙色填充分别可见。纯黄色有可见编号 3、10、17，其中 3 位置最高。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "248": {
+    "file": "025.png",
+    "question": "在小型商业客户 Total 列中，找出比例低于10%的所有频率选项。",
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "before": "[\"Once every two years\",\"Once every three years\",\"Once every four years or less frequently\",\"Don't know/Refused\"]",
+    "answer": "[\"Once every two years\",\"Once every three years\",\"Once every four years or less frequently\"]",
+    "evidence": "025.png Small Commercial Customers → Total 里三个实际频率选项为6、2、5；Don’t know/Refused 为4但不表示频率，安装时间行也不属于此分组。"
+  }
+}

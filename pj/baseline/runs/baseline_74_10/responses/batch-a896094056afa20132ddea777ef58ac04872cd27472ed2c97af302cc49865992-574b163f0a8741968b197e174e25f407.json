@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "740",
+    "q02": "741",
+    "q03": "742",
+    "q04": "743",
+    "q05": "744",
+    "q06": "745",
+    "q07": "746",
+    "q08": "747",
+    "q09": "748"
+  },
+  "response": {
+    "id": "chatcmpl-b0103046-9c64-985b-a4b4-bca50ed48069",
+    "object": "chat.completion",
+    "created": 1795087444,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":7804784,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Balance Sheets, Total Assets, December 31, 2021: $7,804,784\"}},{\"key\":\"q02\",\"answer\":749988,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Balance Sheets, Total current liabilities, December 31, 2020: 749,988\"}},{\"key\":\"q03\",\"answer\":5541352,\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"Income Statement, NET SALES, 2021: $5,541,352\"}},{\"key\":\"q04\",\"answer\":2.03,\"calculations\":[],\"evidence\":{\"page\":2,\"anchor\":\"Income Statement, Diluted EPS, 2019: $2.03\"}},{\"key\":\"q05\",\"answer\":1155741,\"calculations\":[],\"evidence\":{\"page\":3,\"anchor\":\"Cash Flows, Net cash provided by operating activities, 2021: 1,155,741\"}},{\"key\":\"q06\",\"answer\":797957,\"calculations\":[],\"evidence\":{\"page\":3,\"anchor\":\"Cash Flows, CASH AND CASH EQUIVALENTS end of year, 2019: $797,957\"}},{\"key\":\"q07\",\"answer\":1602068,\"calculations\":[{\"index\":null,\"expression\":\"7804784-6202716\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Total Assets 2021: 7,804,784; Total Assets 2020: 6,202,716\"}},{\"key\":\"q08\",\"answer\":3108513,\"calculations\":[{\"index\":null,\"expression\":\"5541352-2432839\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":2,\"anchor\":\"NET SALES 2021: 5,541,352; COST OF SALES 2021: 2,432,839\"}},{\"key\":\"q09\",\"answer\":3895904,\"calculations\":[{\"index\":null,\"expression\":\"1377475+1409594+1107835\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":2,\"anchor\":\"NET INCOME 2021: 1,377,475; 2020: 1,409,594; 2019: 1,107,835\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10533,
+      "total_tokens": 11192,
+      "completion_tokens": 659,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 9114,
+        "text_tokens": 1419
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

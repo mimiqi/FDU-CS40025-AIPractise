@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-26404d12-1de9-95b1-a705-9a19a80bd0fe",
+  "object": "chat.completion",
+  "created": 1794972887,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":10,\"col_count\":9,\"cells\":[{\"text\":\"Games by Continent\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":9},{\"text\":\"\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"Place\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":3},{\"text\":\"Dates\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":3},{\"text\":\"\",\"row\":1,\"col\":8,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 858,
+    "total_tokens": 984,
+    "completion_tokens": 126,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 327,
+      "text_tokens": 531
+    },
+    "completion_tokens_details": {
+      "text_tokens": 126
+    }
+  },
+  "_pipeline_stage": "cells"
+}

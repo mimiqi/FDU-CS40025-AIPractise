@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-b5226b82-70fd-9312-91ef-411a0546efb5",
+  "object": "chat.completion",
+  "created": 1794972738,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\n\"answer\": {\n\"row_count\": 23,\n\"col_count\": 21,\n\"cells\": [\n{\"text\": \"合金牌号\", \"row\": 0, \"col\": 0, \"rowspan\": 4, \"colspan\": 1},\n{\"text\": \"名义化学成分\", \"row\": 0, \"col\": 1, \"rowspan\": 4, \"colspan\": 1},\n{\"text\": \"主要成分\", \"row\": 0, \"col\": 2, \"rowspan\": 1, \"colspan\": 13},\n{\"text\": \"杂质,不大于\", \"row\": 0, \"col\": 15, \"rowspan\": 1, \"colspan\": 6},\n{\"text\": \"Ti\", \"row\": 1, \"col\": 2, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Al\", \"row\": 1, \"col\": 3, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Si\", \"row\": 1, \"col\": 4, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"V\", \"row\": 1, \"col\": 5, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Fe\", \"row\": 1, \"col\": 6, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Cu\", \"row\": 1, \"col\": 7, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Zr\", \"row\": 1, \"col\": 8, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Nb\", \"row\": 1, \"col\": 9, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Mo\", \"row\": 1, \"col\": 10, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Pd\", \"row\": 1, \"col\": 11, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Sn\", \"row\": 1, \"col\": 12, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Ta\", \"row\": 1, \"col\": 13, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Nd\", \"row\": 1, \"col\": 14, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"Fe\", \"row\": 1, \"col\": 15, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"C\", \"row\": 1, \"col\": 16, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"N\", \"row\": 1, \"col\": 17, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"H\", \"row\": 1, \"col\": 18, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"O\", \"row\": 1, \"col\": 19, \"rowspan\": 3, \"colspan\": 1},\n{\"text\": \"其他元素\", \"row\": 1, \"col\": 20, \"rowspan\": 2, \"colspan\": 1},\n{\"text\": \"单一\", \"row\": 3, \"col\": 20, \"rowspan\": 1, \"colspan\": 1}\n]\n}\n}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 8705,
+    "total_tokens": 9554,
+    "completion_tokens": 849,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 6208,
+      "text_tokens": 2497
+    },
+    "completion_tokens_details": {
+      "text_tokens": 849
+    }
+  },
+  "_pipeline_stage": "cells"
+}

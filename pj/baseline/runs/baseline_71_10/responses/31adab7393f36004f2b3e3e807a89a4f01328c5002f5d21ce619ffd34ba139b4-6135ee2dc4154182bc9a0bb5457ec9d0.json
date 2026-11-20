@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-6247ba7d-dc5e-9935-ba6e-6fda57a8b1fc",
+  "object": "chat.completion",
+  "created": 1794972560,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":2,\"col_count\":6,\"texts\":{\"a\":\"类别\",\"b\":\"期末余额\",\"c\":\"\",\"d\":\"\",\"e\":\"\",\"f\":\"\"},\"grid\":[[\"a\",\"b\",\"b\",\"b\",\"b\",\"b\"],[\"c\",\"d\",\"e\",\"f\",\"g\",\"h\"]]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6925,
+    "total_tokens": 6987,
+    "completion_tokens": 62,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 6208,
+      "text_tokens": 717
+    },
+    "completion_tokens_details": {
+      "text_tokens": 62
+    }
+  },
+  "_pipeline_stage": "grid"
+}

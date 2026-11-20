@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "369",
+    "q02": "370",
+    "q03": "371",
+    "q04": "372",
+    "q05": "373",
+    "q06": "374",
+    "q07": "375",
+    "q08": "376",
+    "q09": "377",
+    "q10": "378"
+  },
+  "response": {
+    "id": "chatcmpl-834bb118-8753-9c0e-9b54-3084bee1d5c9",
+    "object": "chat.completion",
+    "created": 1795087243,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"answer\":\"Initial dye concentration (mg L–1)\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Factor Complete name row: Initial dye concen- tration (mg L-') corresponds to Coded name x3\"}},\n  {\"answer\":\"English\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Headers 'Factor', 'Levels', 'Complete name', 'Coded name' and content 'Temperature', 'pH', 'Mesh size' are English\"}},\n  {\"answer\":6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Top table columns: Complete name, Coded name, Range, -1, 0, 1 (under Factor and Levels groups)\"}},\n  {\"answer\":\"Complete name\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Leftmost sub-header under 'Factor' group is 'Complete name'\"}},\n  {\"answer\":\"1\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Rightmost column header under 'Levels' group is '1'\"}},\n  {\"answer\":\"25–35; 25; 30; 35\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Row Temperature (°C): Range 25–35, -1=25, 0=30, 1=35\"}},\n  {\"answer\":\"4–8; 4; 6; 8\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Row pH: Range 4–8, -1=4, 0=6, 1=8\"}},\n  {\"answer\":\"4–8; 4; 6; 8\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Row Initial dye concentration: Range 4–8, -1=4, 0=6, 1=8\"}},\n  {\"answer\":\"50–150; 50; 100; 150\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Row Mesh size: Range 50–150, -1=50, 0=100, 1=150\"}},\n  {\"answer\":[\"8.635\",\"84.172\",\"Coded name\",4],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"HCMM Total pore volume=8.635, Average particle size=84.172; coded column header='Coded name'; factors x1-x4 count=4\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4613,
+      "total_tokens": 5178,
+      "completion_tokens": 565,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 422,
+        "text_tokens": 4191
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

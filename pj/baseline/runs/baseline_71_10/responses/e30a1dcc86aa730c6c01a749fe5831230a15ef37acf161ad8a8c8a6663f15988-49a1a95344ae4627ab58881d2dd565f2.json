@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-bb26b376-7603-938b-849a-ae4c758811c8",
+  "object": "chat.completion",
+  "created": 1794972916,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\n\"plan\": {\n\"row_count\": 7,\n\"col_count\": 4,\n\"header_rows\": 3,\n\"row_labels\": [\n\"XXX | Summary\",\n\"| Description | Variable Names(units)\",\n\"Note: The following records relate to first pass\",\n\"RECORDS | basic structure | NNN, NNN1, NNN2, NNNNNNN2, XYZDDD,SOURCE, TARGET\",\n\"\",\n\"| local structure | REDS, XXX, NNN, LLL, LLLL\",\n\"| perturbations |\"\n],\n\"column_labels\": [\n\"记录类型 (Records Type)\",\n\"分隔符/辅助列 (Separator/Helper Column)\",\n\"描述 (Description)\",\n\"变量名及单位 (Variable Names(units))\"\n]\n}\n}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 720,
+    "completion_tokens": 176,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 202,
+      "text_tokens": 342
+    },
+    "completion_tokens_details": {
+      "text_tokens": 176
+    }
+  },
+  "_pipeline_stage": "plan"
+}

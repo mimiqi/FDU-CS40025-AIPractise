@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "389",
+    "q02": "390",
+    "q03": "391",
+    "q04": "392",
+    "q05": "393",
+    "q06": "394",
+    "q07": "395",
+    "q08": "396",
+    "q09": "397",
+    "q10": "398"
+  },
+  "response": {
+    "id": "chatcmpl-e0dd5d1b-cf10-994d-b137-d1b7ace93654",
+    "object": "chat.completion",
+    "created": 1795087253,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":132,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Current smoker 行 Control N 列\"}},{\"key\":\"q02\",\"answer\":\"English\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头 Control, Case, Gender, Women 等均为英文\"}},{\"key\":\"q03\",\"answer\":6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左字段名列 + Control N + % + Case N + % + P\"}},{\"key\":\"q04\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左侧为行标签列，无独立表头文字\"}},{\"key\":\"q05\",\"answer\":\"P\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右侧列表头 P\"}},{\"key\":\"q06\",\"answer\":938,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Control N=938\"}},{\"key\":\"q07\",\"answer\":962,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Case N=962\"}},{\"key\":\"q08\",\"answer\":343,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Women 行 Control N 列\"}},{\"key\":\"q09\",\"answer\":363,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Women 行 Case N 列\"}},{\"key\":\"q10\",\"answer\":[\"14.1\",\"18.0\",\"54.5\",\"55.1\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Current smoker control %=14.1, case %=18.0; Age Mean control=54.5, case=55.1\"}}]}]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5417,
+      "total_tokens": 5811,
+      "completion_tokens": 394,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 152,
+        "text_tokens": 5265
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

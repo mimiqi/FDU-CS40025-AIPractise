@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "139",
+    "q02": "140",
+    "q03": "141",
+    "q04": "142",
+    "q05": "143",
+    "q06": "144",
+    "q07": "145",
+    "q08": "146",
+    "q09": "147",
+    "q10": "148"
+  },
+  "response": {
+    "id": "chatcmpl-fb456d7a-41dd-9c19-ae9b-fe55bee68b8b",
+    "object": "chat.completion",
+    "created": 1795087119,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":\"Circular Coil\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Item Name: Circular Coil\"}},{\"key\":\"q02\",\"answer\":\"English\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Component & Specification, No. Of Turns, Copper\"}},{\"key\":\"q03\",\"answer\":2,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"No. Of Turns | (70) or more.\"}},{\"key\":\"q04\",\"answer\":\"No. Of Turns\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"No. Of Turns\"}},{\"key\":\"q05\",\"answer\":\"Input\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Input\"}},{\"key\":\"q06\",\"answer\":\"Circular Coil\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Item Name: Circular Coil\"}},{\"key\":\"q07\",\"answer\":\"Conical Conductor\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Item Name: Conical Conductor\"}},{\"key\":\"q08\",\"answer\":12,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Input Up to 12 volts\"}},{\"key\":\"q09\",\"answer\":\"不对\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Turns Material. Copper.\"}},{\"key\":\"q10\",\"answer\":[\"\",\"\",\"是\",\"否\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Electric Fan Dimensions; Page 37 of 81; Component & Specification\"}}]}]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3496,
+      "total_tokens": 3838,
+      "completion_tokens": 342,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 496,
+        "text_tokens": 3000
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

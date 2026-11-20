@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-55ec1200-afb2-95a4-8352-021556b5f424",
+  "object": "chat.completion",
+  "created": 1794972870,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\": {\n  \"row_count\": 17,\n  \"col_count\": 5,\n  \"header_rows\": 1,\n  \"row_labels\": [\n    \"id | entry_id | field_id | slug | value\",\n    \"45 | 5 | fld_1611808 | first_name | Sandeep\",\n    \"46 | 5 | fld_1041309 | last_name | Singh\",\n    \"47 | 5 | fld_574328 | email_id | kamboj@yahoo.com\",\n    \"48 | 5 | fld_9272085 | phone_number | 2342114442\",\n    \"49 | 5 | fld_2754887 | shipping_address_ | #16-B Ashok Nagar\",\n    \"50 | 5 | fld_3009006 | country | India\",\n    \"51 | 5 | fld_7382820 | state | Haryana\",\n    \"52 | 5 | fld_8838626 | pin_code | 342134\",\n    \"53 | 5 | fld_6563243 | terms.opt1891129 | 1\",\n    \"54 | 5 | fld_6563243 | terms | {\\\"opt1891129\\\": 1}\",\n    \"55 | 5 | fld_6576854 | submit | click\",\n    \"56 | 6 | fld_1611808 | first_name | Nitin\",\n    \"57 | 6 | fld_1041309 | last_name | Kajla\",\n    \"58 | 6 | fld_574328 | email_id | example@gmail.com\",\n    \"59 | 6 | fld_9272085 | phone_number | 343242423432\",\n    \"60 | 6 | fld_2754887 | shipping_address_ | Rakesh Marg\"\n  ],\n  \"column_labels\": [\n    \"id\",\n    \"entry_id\",\n    \"field_id\",\n    \"slug\",\n    \"value\"\n  ]\n}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 584,
+    "total_tokens": 1129,
+    "completion_tokens": 545,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 242,
+      "text_tokens": 342
+    },
+    "completion_tokens_details": {
+      "text_tokens": 545
+    }
+  },
+  "_pipeline_stage": "plan"
+}

@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "239",
+    "q02": "240",
+    "q03": "241",
+    "q04": "242",
+    "q05": "243",
+    "q06": "244",
+    "q07": "245",
+    "q08": "246",
+    "q09": "247",
+    "q10": "248"
+  },
+  "response": {
+    "id": "chatcmpl-2024b70a-4d96-9524-86f3-9f7db9520e68",
+    "object": "chat.completion",
+    "created": 1795087175,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"key\":\"q01\",\"answer\":[\"297\",\"300\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Sample Size行，Residential Total=297，Small Commercial Total=300\"}},\n  {\"key\":\"q02\",\"answer\":\"36%\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Never行，Residential Inland列=36\"}},\n  {\"key\":\"q03\",\"answer\":\"--\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Three or more times a year行，Residential Mild列显示为--\"}},\n  {\"key\":\"q04\",\"answer\":[\"9%\",\"7%\",\"8%\",\"14%\",\"17%\",\"16%\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Two times a year行，依次读取六列数值\"}},\n  {\"key\":\"q05\",\"answer\":[\"Once a year or annually\",\"Never\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Residential Total列：Once a year=15%，Never=33%，均≥15%\"}},\n  {\"key\":\"q06\",\"answer\":[\"Never\",\"33%\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Residential Total列最高值为Never行的33%\"}},\n  {\"key\":\"q07\",\"answer\":[\"Once every two years\",\"Once every three years\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Residential Total列：两行均为10%\"}},\n  {\"key\":\"q08\",\"answer\":\"小型商业客户\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Don't know/Refused行：Residential Total=2%，Small Commercial Total=4%\"}},\n  {\"key\":\"q09\",\"answer\":597,\"calculations\":[{\"index\":null,\"expression\":\"297+300\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Sample Size行Total列：297+300\"}},\n  {\"key\":\"q10\",\"answer\":[\"Once every two years\",\"Once every three years\",\"Once every four years or less frequently\",\"Don't know/Refused\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Small Commercial Total列：6%、2%、5%、4%均低于10%\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3625,
+      "total_tokens": 4156,
+      "completion_tokens": 531,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 170,
+        "text_tokens": 3455
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

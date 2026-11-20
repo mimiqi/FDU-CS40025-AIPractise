@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-60523cf9-e727-9dd5-8c4b-8420364563b1",
+  "object": "chat.completion",
+  "created": 1794972565,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":7,\"col_count\":5,\"cells\":[{\"text\": \"单位名称\", \"row\": 0, \"col\": 0, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"期末余额\", \"row\": 0, \"col\": 1, \"rowspan\": 1, \"colspan\": 4}, {\"text\": \"账面余额\", \"row\": 1, \"col\": 1, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"坏账准备\", \"row\": 1, \"col\": 2, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"计提比例(%)\", \"row\": 1, \"col\": 3, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"计提理由\", \"row\": 1, \"col\": 4, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"新疆蓝海新能源有限公司\", \"row\": 2, \"col\": 0, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"新疆海联三邦投资有限公司\", \"row\": 3, \"col\": 0, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"昌吉市御足堂康体有限公司\", \"row\": 4, \"col\": 0, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"昌吉市金海快捷宾馆\", \"row\": 5, \"col\": 0, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"合计\", \"row\": 6, \"col\": 0, \"rowspan\": 1, \"colspan\": 1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 7123,
+    "total_tokens": 7518,
+    "completion_tokens": 395,
+    "prompt_tokens_details": {
+      "cached_tokens": 6656,
+      "image_tokens": 6208,
+      "text_tokens": 915
+    },
+    "completion_tokens_details": {
+      "text_tokens": 395
+    }
+  },
+  "_pipeline_stage": "cells"
+}

@@ -1,0 +1,591 @@
+{
+  "schema_version": 1,
+  "selection_sha256": "3955dd4a4422b40fd69f669741e060398351acd11b56c38141c4065892bd9de1",
+  "reference_kind": "model_generated",
+  "generator": {
+    "requested_model": "gpt-6-astra",
+    "method": "independent source-image review; no baseline predictions"
+  },
+  "labels": [
+    {
+      "id": "2",
+      "answer": "全场景低代码开发平台，支持拖拽式工作流设计。",
+      "status": "model_generated",
+      "evidence": "第1页表1，字节跳动/扣子行，功能列。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "10",
+      "answer": "13",
+      "status": "ambiguous",
+      "evidence": "第1页流动资产段：从货币资金至其他流动资产共13个项目，不含合计。",
+      "notes": "按全部列示项目计13；若仅计算期末有金额的项目为8，题目未指定口径。",
+      "confidence": "medium",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "17",
+      "answer": "[-5323072.7, -9220946.25]",
+      "status": "model_generated",
+      "evidence": "第1页合并利润表，信用减值损失行，本期-5,323,072.70，上期-9,220,946.25。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "22",
+      "answer": "[\"专项储备\", \"未分配利润\", \"少数股东权益\", \"股东权益合计\"]",
+      "status": "ambiguous",
+      "evidence": "第1页本年增减变动金额行，非空列分别8,089,597.41、45,650,690.56、14,127,740.36、67,868,028.33。",
+      "notes": "“项”可指列示权益项目或变动原因行；此答案按权益项目列理解。原因行有综合收益总额、利润分配（对股东的分配）、专项储备（本期提取、本期使用）。",
+      "confidence": "medium",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "47",
+      "answer": "新疆蓝海新能源有限公司",
+      "status": "model_generated",
+      "evidence": "第2页单项计提坏账准备表，坏账准备5,264,881.02为四家公司最高。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "54",
+      "answer": "管网设备",
+      "status": "model_generated",
+      "evidence": "第2页期末账面价值行，管网设备429,265,075.91为最高。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "61",
+      "answer": "[\"房屋\"]",
+      "status": "model_generated",
+      "evidence": "第1页关联租赁情况表，三行租赁资产种类均为房屋，按种类去重。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "108",
+      "answer": "[\"双语/全英文Chinese or English\",\"生命科学技术学院School of Life Sciences and Biotechnology\",\"概率统计Probability and Statistics\",\"韦朝春\"]",
+      "status": "model_generated",
+      "evidence": "第1页Course Outline中授课语言、开课院系、先修课程、授课教师各行。",
+      "notes": "按原图保留字段文字，去掉参考生成时添加的中英括号；原值保留为显式等价格式。",
+      "confidence": "high",
+      "generator": "gpt-6-astra; revised by Codex source-image review",
+      "accepted_answers": [
+        "[\"双语/全英文（Chinese or English）\", \"生命科学技术学院（School of Life Sciences and Biotechnology）\", \"概率统计（Probability and Statistics）\", \"韦朝春\"]"
+      ],
+      "original_generator": "gpt-6-astra"
+    },
+    {
+      "id": "126",
+      "answer": "不可以",
+      "status": "model_generated",
+      "evidence": "Operating temperature / Outdoor unit制冷列18°C–55°C。",
+      "notes": "18–55°C 不包含17°C；解释移至证据，answer仅留最终判断。",
+      "confidence": "high",
+      "generator": "gpt-6-astra; revised by Codex source-image review",
+      "accepted_answers": [
+        "否",
+        "不能"
+      ],
+      "original_generator": "gpt-6-astra"
+    },
+    {
+      "id": "131",
+      "answer": "2",
+      "status": "model_generated",
+      "evidence": "第一张主表1.1 Straight sewing machine，规格名称和值两列。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "151",
+      "answer": "2",
+      "status": "model_generated",
+      "evidence": "Photoelectric effect apparatus主表Component & Specification区域，名称和值两列。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "172",
+      "answer": "Partida",
+      "status": "model_generated",
+      "evidence": "下部Datos de consumo估算表最左表头Partida；上方另表最左表头DEPENDENCIA。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "188",
+      "answer": "[\"Virtuvės čiaupai\", \"8,0\", \"l/min.\", 3]",
+      "status": "ambiguous",
+      "evidence": "可见2.1 Santechnikos įtaisai区域有3个嵌入表；左上首行为Virtuvės čiaupai，8,0，单位l/min.。",
+      "notes": "原图没有1.3表标号；答案以左上第一个水流表作为最佳候选，不能唯一对应题干。",
+      "confidence": "low",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "195",
+      "answer": "21572",
+      "status": "model_generated",
+      "evidence": "Total expenses for Outcome 1行，2012-13 Budget列21,572，单位$000。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "213",
+      "answer": "Forward estimate 2015-16",
+      "status": "model_generated",
+      "evidence": "表头最右列Forward estimate 2015-16，单位$000。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "231",
+      "answer": "7",
+      "status": "model_generated",
+      "evidence": "Services Performed一列，加Residential Customers三列、Small Commercial Customers三列，共7列。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "247",
+      "answer": "597",
+      "status": "model_generated",
+      "evidence": "Sample Size行，住宅Total297、商业Total300，297+300=597；各分区数不重复累加。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "258",
+      "answer": "[1, 51, 4, 14]",
+      "status": "model_generated",
+      "evidence": "Total行4Q2017=1、YTD=51；Wrong Patient行YTD=4；Procedure Not Followed行YTD=14。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "278",
+      "answer": "[\"大学生心理健康教育(1-4周)\",\"网络设备及应用(1-16周)\",\"\",5]",
+      "status": "model_generated",
+      "evidence": "星期三第一、二节同为大学生心理健康教育；周五第九、十节同为网络设备及应用；原图第四节后直接第五节，无午休行；周一至周五5列。",
+      "notes": "无午休行文本是说明，依提交规则空值应为字符串空值；括号仅作文本格式统一。",
+      "confidence": "high",
+      "generator": "gpt-6-astra; revised by Codex source-image review",
+      "original_generator": "gpt-6-astra"
+    },
+    {
+      "id": "284",
+      "answer": "33",
+      "status": "model_generated",
+      "evidence": "Matematikk R1行，Antall endelig valg列33。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "296",
+      "answer": "predložiť PDS potvrdenie o pôvode vyrobenej elektriny za predchádzajúci kalendárny rok",
+      "status": "model_generated",
+      "evidence": "Povinnosti výrobcu第2条的完整义务文本。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "312",
+      "answer": "编号",
+      "status": "model_generated",
+      "evidence": "Excel测试成绩单表头最左列。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "367",
+      "answer": "体育",
+      "status": "model_generated",
+      "evidence": "课程表星期一、第三节9:55–10:30交叉单元格。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "370",
+      "answer": "英语",
+      "status": "model_generated",
+      "evidence": "Factor、Levels、Adsorbent等表头及数据标签均为英语。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "384",
+      "answer": "-0.0014",
+      "status": "model_generated",
+      "evidence": "Age行，EQ-5D health utility score下Coefficient列−0.0014（右侧效用减损Coefficient另为−0.0035）。",
+      "notes": "Unicode负号统一为ASCII负号，数值不变。",
+      "confidence": "high",
+      "generator": "gpt-6-astra; revised by Codex source-image review",
+      "original_generator": "gpt-6-astra"
+    },
+    {
+      "id": "393",
+      "answer": "P",
+      "status": "model_generated",
+      "evidence": "最右列表头P。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "400",
+      "answer": "英语",
+      "status": "model_generated",
+      "evidence": "Subjects、Mask、Contact area、Maximum force等表头为英语。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "409",
+      "answer": "[\"应用广度\", \"应用深度\"]",
+      "status": "model_generated",
+      "evidence": "应用能力分类对应一级列两项。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "421",
+      "answer": "7",
+      "status": "model_generated",
+      "evidence": "表头依次标段编号、标段名称、中标单位、项目经理、中标价、工期、合同签订时间，共7列。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "431",
+      "answer": "4",
+      "status": "model_generated",
+      "evidence": "Methods、Training Dataset、S-TEDS、TEDS四列，FinTabNet/PubTabNet为分区标题。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "441",
+      "answer": "6",
+      "status": "ambiguous",
+      "evidence": "用车表第一行有6个单元格：用车部门、值、用车时间、值、乘车人数、值。",
+      "notes": "此表上下区域网格不统一；按首行主表6列，底部车辆信息区域4列；若将全部不对齐纵界投影为基本网格则为8列。",
+      "confidence": "medium",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "465",
+      "answer": "2629981089.49",
+      "status": "model_generated",
+      "evidence": "货币资金行，年初余额列2,629,981,089.49。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "508",
+      "answer": "[\"0mg\", \"6g\", \"4g\", \"0g\"]",
+      "status": "model_generated",
+      "evidence": "Nutrition Facts：Sodium0mg、Total Carbohydrate6g、Sugars4g、Protein0g。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "509",
+      "answer": "Voeding / Nutrition",
+      "status": "model_generated",
+      "evidence": "瓶身营养表顶部标题。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "527",
+      "answer": "是",
+      "status": "model_generated",
+      "evidence": "套餐表最右两列表头。",
+      "notes": "原图包含价格和活动价；删除answer中的说明，保留证据。",
+      "confidence": "high",
+      "generator": "gpt-6-astra; revised by Codex source-image review",
+      "original_generator": "gpt-6-astra"
+    },
+    {
+      "id": "545",
+      "answer": "30.1",
+      "status": "model_generated",
+      "evidence": "英伟达2025行，人均工资列30.1，图示单位万美元。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "554",
+      "answer": "[62.8, 69.5, 76.8]",
+      "status": "model_generated",
+      "evidence": "第1页Table1 HumanEval(Pass@1)行，三模型从左到右62.8、69.5、76.8。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "559",
+      "answer": "{\"row_count\": 23, \"col_count\": 8, \"cells\": [{\"text\": \"Benchmark (Metric)\", \"row\": 0, \"col\": 0, \"rowspan\": 1, \"colspan\": 2}, {\"text\": \"Opus-4.6 Max\", \"row\": 0, \"col\": 2, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"GPT-5.4 xHigh\", \"row\": 0, \"col\": 3, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"Gemini-3.1-Pro High\", \"row\": 0, \"col\": 4, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"K2.6 Thinking\", \"row\": 0, \"col\": 5, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"GLM-5.1 Thinking\", \"row\": 0, \"col\": 6, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"DS-V4-Pro Max\", \"row\": 0, \"col\": 7, \"rowspan\": 1, \"colspan\": 1}]}",
+      "status": "model_generated",
+      "evidence": "第1页Table6：一行表头（各模型名称和推理级别在同格内换行），Benchmark跨类别和指标两列；数据区11个Knowledge & Reasoning、2个Long、9个Agentic行，共23行。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "570",
+      "answer": "[869, 536, 159, 174]",
+      "status": "model_generated",
+      "evidence": "第1页Table9 Total行，#、Agent Win、RAG Win、Tie。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "580",
+      "answer": "[1349, 879, 436, 34, 65.16, 32.32, 2.52]",
+      "status": "ambiguous",
+      "evidence": "第1页Table12 Business Writing Subtotal行，#、DS win、Gem win、Tie、DS%、Gem%、Tie%。",
+      "notes": "提取整行是否包含Subtotal行标签未明确；不能据删除标签认定改善。保留原答案候选。",
+      "confidence": "high",
+      "generator": "gpt-6-astra; revised by Codex source-image review",
+      "original_generator": "gpt-6-astra"
+    },
+    {
+      "id": "592",
+      "answer": "[24, 24, 0]",
+      "status": "model_generated",
+      "evidence": "第1页Table13 Classical Poetry行，Instruction Following下DS24、Gem24、Tie0。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "608",
+      "answer": "8673",
+      "status": "model_generated",
+      "evidence": "第1页Table1 Area(ha)列，Traralgon Ck8700、Biesievlei27；8700−27=8673。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "611",
+      "answer": "78",
+      "status": "model_generated",
+      "evidence": "第1页Table5 Lambrechtsbos B行，左侧Published Low flow reduction=78；右侧Estimated为63。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "628",
+      "answer": "2023",
+      "status": "model_generated",
+      "evidence": "第1页盈利预测和财务指标，PE五年依次11.3、8.4、11.3、9.8、9.0，最小8.4对应2023。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "632",
+      "answer": "[\"44.4%\", \"44.6%\", \"44.6%\"]",
+      "status": "model_generated",
+      "evidence": "第1页图7毛利率行，2024E、2025E、2026E依次44.4%、44.6%、44.6%。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "647",
+      "answer": "3580",
+      "status": "model_generated",
+      "evidence": "第1页利润表营业收入：2024E21021，2026E24601；24601−21021=3580（百万元）。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "665",
+      "answer": "0.1%",
+      "status": "model_generated",
+      "evidence": "第1页Table1 TABLEFORMERBASE inter行，After Perturb VP列0.1%。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "671",
+      "answer": "5.55",
+      "status": "model_generated",
+      "evidence": "第1页TableII CostFilter[10]行，Error列5.55。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "687",
+      "answer": "否",
+      "status": "model_generated",
+      "evidence": "第1页表1转正后，TA14行名义成分Ti-2.3Al-11Sn-5Zr-1Mo-0.2Si，主要成分Cu列为破折号；Cu2.0–3.0属于上一行TA13。",
+      "notes": "原图TA14的Cu栏为横线；统一是否问句的简短答案，显式保留同义表达。",
+      "confidence": "high",
+      "generator": "gpt-6-astra; revised by Codex source-image review",
+      "accepted_answers": [
+        "不包含",
+        "不含"
+      ],
+      "original_generator": "gpt-6-astra"
+    },
+    {
+      "id": "689",
+      "answer": "{\"row_count\": 7, \"col_count\": 20, \"cells\": [{\"text\": \"合金牌号\", \"row\": 0, \"col\": 0, \"rowspan\": 4, \"colspan\": 1}, {\"text\": \"名义化学成分\", \"row\": 0, \"col\": 1, \"rowspan\": 4, \"colspan\": 1}, {\"text\": \"化学成分(质量分数)/%\", \"row\": 0, \"col\": 2, \"rowspan\": 1, \"colspan\": 18}, {\"text\": \"主要成分\", \"row\": 1, \"col\": 2, \"rowspan\": 1, \"colspan\": 11}, {\"text\": \"杂质,不大于\", \"row\": 1, \"col\": 13, \"rowspan\": 1, \"colspan\": 7}, {\"text\": \"Ti\", \"row\": 2, \"col\": 2, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Al\", \"row\": 2, \"col\": 3, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Si\", \"row\": 2, \"col\": 4, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"V\", \"row\": 2, \"col\": 5, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Cr\", \"row\": 2, \"col\": 6, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Fe\", \"row\": 2, \"col\": 7, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Zr\", \"row\": 2, \"col\": 8, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Nb\", \"row\": 2, \"col\": 9, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Mo\", \"row\": 2, \"col\": 10, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Pd\", \"row\": 2, \"col\": 11, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Sn\", \"row\": 2, \"col\": 12, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Fe\", \"row\": 2, \"col\": 13, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"C\", \"row\": 2, \"col\": 14, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"N\", \"row\": 2, \"col\": 15, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"H\", \"row\": 2, \"col\": 16, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"O\", \"row\": 2, \"col\": 17, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"其他元素\", \"row\": 2, \"col\": 18, \"rowspan\": 1, \"colspan\": 2}, {\"text\": \"单一\", \"row\": 3, \"col\": 18, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"总和\", \"row\": 3, \"col\": 19, \"rowspan\": 1, \"colspan\": 1}]}",
+      "status": "ambiguous",
+      "evidence": "第1页转正后下方表2有4层表头、TB2/TB3/TB4三数据行，共7行20列。",
+      "notes": "题干同时指定表1续和表2，文件另含第2页表2续、表3，无法用单一row_count/col_count唯一表示。给出第1页表2作为最佳候选；表1续为25列不同网格，不能合并为同一表。",
+      "confidence": "low",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "699",
+      "answer": "{\"row_count\": 18, \"col_count\": 20, \"cells\": [{\"text\": \"合金牌号\", \"row\": 0, \"col\": 0, \"rowspan\": 4, \"colspan\": 1}, {\"text\": \"名义化学成分\", \"row\": 0, \"col\": 1, \"rowspan\": 4, \"colspan\": 1}, {\"text\": \"化学成分(质量分数)/%\", \"row\": 0, \"col\": 2, \"rowspan\": 1, \"colspan\": 18}, {\"text\": \"主要成分\", \"row\": 1, \"col\": 2, \"rowspan\": 1, \"colspan\": 11}, {\"text\": \"杂质,不大于\", \"row\": 1, \"col\": 13, \"rowspan\": 1, \"colspan\": 7}, {\"text\": \"Ti\", \"row\": 2, \"col\": 2, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Al\", \"row\": 2, \"col\": 3, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Si\", \"row\": 2, \"col\": 4, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"V\", \"row\": 2, \"col\": 5, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Cr\", \"row\": 2, \"col\": 6, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Fe\", \"row\": 2, \"col\": 7, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Zr\", \"row\": 2, \"col\": 8, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Nb\", \"row\": 2, \"col\": 9, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Mo\", \"row\": 2, \"col\": 10, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Pd\", \"row\": 2, \"col\": 11, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Sn\", \"row\": 2, \"col\": 12, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"Fe\", \"row\": 2, \"col\": 13, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"C\", \"row\": 2, \"col\": 14, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"N\", \"row\": 2, \"col\": 15, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"H\", \"row\": 2, \"col\": 16, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"O\", \"row\": 2, \"col\": 17, \"rowspan\": 2, \"colspan\": 1}, {\"text\": \"其他元素\", \"row\": 2, \"col\": 18, \"rowspan\": 1, \"colspan\": 2}, {\"text\": \"单一\", \"row\": 3, \"col\": 18, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"总和\", \"row\": 3, \"col\": 19, \"rowspan\": 1, \"colspan\": 1}]}",
+      "status": "model_generated",
+      "evidence": "第1页转正后上方表2续：4层表头，TB5至TB17共13行，末尾1个表内脚注行，共18行20列；仅输出表头。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "748",
+      "answer": "3894904",
+      "status": "model_generated",
+      "evidence": "第2页CONSOLIDATED STATEMENTS OF INCOME，NET INCOME三年1,377,475+1,409,594+1,107,835=3,894,904（千美元）；第3页现金流表亦核对相同净利润。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "816",
+      "answer": "4899.30",
+      "status": "model_generated",
+      "evidence": "Catalog表Density列，Ferric Nitrate364.04+n-Pentane4535.26=4899.30。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "819",
+      "answer": "{\"row_count\": 17, \"col_count\": 9, \"cells\": [{\"text\": \"Chemicals by producer\", \"row\": 0, \"col\": 0, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"Status\", \"row\": 0, \"col\": 1, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"Planned\\nMT\", \"row\": 0, \"col\": 2, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"Produced\\nMT\", \"row\": 0, \"col\": 3, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"Ordered\\nMT\", \"row\": 0, \"col\": 4, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"Sold, Europe\\nM$\", \"row\": 0, \"col\": 5, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"Sold, Asia\\nM$\", \"row\": 0, \"col\": 6, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"Sold, Americas\\nM$\", \"row\": 0, \"col\": 7, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"Sold, Total\\nM$\", \"row\": 0, \"col\": 8, \"rowspan\": 1, \"colspan\": 1}]}",
+      "status": "model_generated",
+      "evidence": "Production and distribution可见表：9列，1行表头（单位为同格内换行）及16个可见数据/分组行；展开分组行也计入。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "829",
+      "answer": "{\"row_count\": 17, \"col_count\": 5, \"cells\": [{\"text\": \"id\", \"row\": 0, \"col\": 0, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"entry_id\", \"row\": 0, \"col\": 1, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"field_id\", \"row\": 0, \"col\": 2, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"slug\", \"row\": 0, \"col\": 3, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"value\", \"row\": 0, \"col\": 4, \"rowspan\": 1, \"colspan\": 1}]}",
+      "status": "model_generated",
+      "evidence": "entry field value table，1行表头，id45至60共16个数据行，5列。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "842",
+      "answer": "0.28",
+      "status": "model_generated",
+      "evidence": "热图Grapes行，Data2-Exp3-Recall列（第8个指标）0.28。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "853",
+      "answer": "22 November",
+      "status": "model_generated",
+      "evidence": "Oceania展开区域，Summer16/Melbourne/1956行，From列22 November。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "859",
+      "answer": "10",
+      "status": "model_generated",
+      "evidence": "按黑色边界分隔的红色单元块计数：顶部5块，中间含数字8的大红区2块，数字15所在横条2块，其右下方宽红块1块，共10。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "889",
+      "answer": "{\"row_count\": 9, \"col_count\": 13, \"cells\": [{\"text\": \"FUNNEL MANAGEMENT PLAN BASED ON INDIVIDUAL CONVERSION RATES\", \"row\": 0, \"col\": 0, \"rowspan\": 1, \"colspan\": 13}, {\"text\": \"Account Manager\", \"row\": 1, \"col\": 0, \"rowspan\": 1, \"colspan\": 3}, {\"text\": \"Debajit Mukherjee\", \"row\": 1, \"col\": 3, \"rowspan\": 1, \"colspan\": 10}, {\"text\": \"\", \"row\": 2, \"col\": 0, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"1\", \"row\": 2, \"col\": 1, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"2\", \"row\": 2, \"col\": 2, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"3\", \"row\": 2, \"col\": 3, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"4\", \"row\": 2, \"col\": 4, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"5\", \"row\": 2, \"col\": 5, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"6\", \"row\": 2, \"col\": 6, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"7\", \"row\": 2, \"col\": 7, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"8\", \"row\": 2, \"col\": 8, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"9\", \"row\": 2, \"col\": 9, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"10\", \"row\": 2, \"col\": 10, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"11\", \"row\": 2, \"col\": 11, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"12\", \"row\": 2, \"col\": 12, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"\", \"row\": 3, \"col\": 0, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"ANNUAL TARGET\", \"row\": 3, \"col\": 1, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"AVG CONTRACT VALUE (CURRENT AVG VALUE)\", \"row\": 3, \"col\": 2, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"NO. OF CONTRACTS REQUIRED\", \"row\": 3, \"col\": 3, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"TOTAL MEETINGS TO BE DONE PER MONTH\", \"row\": 3, \"col\": 4, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"DISCUSSION TO PROPOSAL CONVERSION RATIO (CURRENT RATIO)\", \"row\": 3, \"col\": 5, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"# PROPOSALS TO BE GENERATED PER MONTH\", \"row\": 3, \"col\": 6, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"PIPELINE VALUE PER MONTH\", \"row\": 3, \"col\": 7, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"PROPOSAL TO ORDERBOOK (CURRENT RATIO)\", \"row\": 3, \"col\": 8, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"# CONTRACTS GENERATED PER MONTH\", \"row\": 3, \"col\": 9, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"ORDER BOOK VALUE GENERATED PER MONTH\", \"row\": 3, \"col\": 10, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"AVG TARGET PER MONTH\", \"row\": 3, \"col\": 11, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"SHORTFALL / SURPLUS\", \"row\": 3, \"col\": 12, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"ANNUAL\", \"row\": 4, \"col\": 0, \"rowspan\": 1, \"colspan\": 13}, {\"text\": \"DATA FROM\", \"row\": 5, \"col\": 0, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"TARGET SHEET\", \"row\": 5, \"col\": 1, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"APRIL TO JAN CONTRACT AVG\", \"row\": 5, \"col\": 2, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"STEP 1 / STEP 2\", \"row\": 5, \"col\": 3, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"ACCOUNT MANAGEMENT PLAN\", \"row\": 5, \"col\": 4, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"YTD DAILY ACTIVITY REPORT (PROPOSAL / DISCUSSION %)\", \"row\": 5, \"col\": 5, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"STEP 4 * STEP 5\", \"row\": 5, \"col\": 6, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"STEP 6 * STEP 2\", \"row\": 5, \"col\": 7, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"YTD DAILY ACTIVITY REPORT (PROPOSAL / BUSINESS GENERATED %)\", \"row\": 5, \"col\": 8, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"STEP 6 * STEP 8\", \"row\": 5, \"col\": 9, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"STEP 9 * STEP 2\", \"row\": 5, \"col\": 10, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"STEP 1 / 12\", \"row\": 5, \"col\": 11, \"rowspan\": 1, \"colspan\": 1}, {\"text\": \"STEP 10-STEP 11\", \"row\": 5, \"col\": 12, \"rowspan\": 1, \"colspan\": 1}]}",
+      "status": "ambiguous",
+      "evidence": "主计划表从全宽标题至Rework行：6行标题/表头、2016-17数据行、1行绿色空白分隔、Rework数据行，共9行13列；下部City Average等为分离的3行参考表。",
+      "notes": "主表与底部参考表被空白带分离，按主计划表范围恢复；若将底部参考表并入，总行数口径会不同。",
+      "confidence": "medium",
+      "generator": "gpt-6-astra"
+    },
+    {
+      "id": "905",
+      "answer": "[\"basic structure\", \"local structure perturbations\"]",
+      "status": "model_generated",
+      "evidence": "ASCII表中间Description列：上数据格basic structure，下数据格local structure perturbations（两行文本合并）。",
+      "notes": "",
+      "confidence": "high",
+      "generator": "gpt-6-astra"
+    }
+  ],
+  "validation": {
+    "ids_and_order_match": true,
+    "format_valid": true,
+    "human_confirmed": false,
+    "official_answers": false
+  },
+  "revision": {
+    "parent_sha256": "9e32ee3a9fdc1052c8a104ad61b4422d3394544ecbb90e7906674dc03351a5f3",
+    "reviewer": "Codex source-image review",
+    "human_confirmed": false,
+    "reviewed_after_predictions": true,
+    "scope": "dev only; holdout entries unchanged",
+    "changed_ids": [
+      "108",
+      "126",
+      "278",
+      "384",
+      "527",
+      "580",
+      "687"
+    ]
+  }
+}

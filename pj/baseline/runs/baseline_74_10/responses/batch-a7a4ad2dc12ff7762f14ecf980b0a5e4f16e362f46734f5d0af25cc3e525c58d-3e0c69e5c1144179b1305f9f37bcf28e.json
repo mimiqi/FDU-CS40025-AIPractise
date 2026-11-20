@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "870",
+    "q02": "871",
+    "q03": "872",
+    "q04": "873",
+    "q05": "874",
+    "q06": "875",
+    "q07": "876",
+    "q08": "877",
+    "q09": "878"
+  },
+  "response": {
+    "id": "chatcmpl-9a634c79-01bd-95fb-b059-96b3c62df36b",
+    "object": "chat.completion",
+    "created": 1795087505,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"Row 1\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Row 1, Column A (green cell)\"}},\n{\"key\":\"q02\",\"answer\":\"RowSpan=\\\"3\\\" ColumnSpan=\\\"2\\\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Rows 3-5, Columns C-D merged yellow region\"}},\n{\"key\":\"q03\",\"answer\":\"RowSpan=\\\"5\\\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Rows 6-8 left side, Column B merged yellow/orange region\"}},\n{\"key\":\"q04\",\"answer\":\"ColumnSpan=\\\"2\\\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Row 7, Columns D-E blue merged region\"}},\n{\"key\":\"q05\",\"answer\":\"ColumnSpan=\\\"2\\\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Row 8, Columns D-E gray merged region\"}},\n{\"key\":\"q06\",\"answer\":8,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Row labels Row 1 through Row 8 visible in column A\"}},\n{\"key\":\"q07\",\"answer\":6,\"calculations\":[{\"index\":null,\"expression\":\"3+3\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"RowSpan=\\\"3\\\" at rows 3-5 cols C-D; second RowSpan=\\\"3\\\" implied by structure covering 3 rows\"}},\n{\"key\":\"q08\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"RowSpan=\\\"5\\\" ColumnSpan=\\\"2\\\" at rows 5-9 cols E-F; RowSpan=\\\"3\\\" ColumnSpan=\\\"2\\\" at rows 3-5 cols C-D\"}},\n{\"key\":\"q09\",\"answer\":4,\"calculations\":[{\"index\":null,\"expression\":\"2+1+1\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Row 1: two ColumnSpan=\\\"2\\\" (C-D and E-F); Row 7: one ColumnSpan=\\\"2\\\" (D-E); Row 8: one ColumnSpan=\\\"2\\\" (D-E)\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2526,
+      "total_tokens": 3015,
+      "completion_tokens": 489,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 211,
+        "text_tokens": 2315
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

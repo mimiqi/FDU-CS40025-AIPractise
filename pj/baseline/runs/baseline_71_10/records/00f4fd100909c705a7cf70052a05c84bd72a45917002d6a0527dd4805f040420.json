@@ -1,0 +1,14 @@
+{
+  "id": "569",
+  "question_type": "structure",
+  "fingerprint": "00f4fd100909c705a7cf70052a05c84bd72a45917002d6a0527dd4805f040420",
+  "cached": false,
+  "answer": "{\"row_count\":6,\"col_count\":9,\"cells\":[{\"text\":\"Difficulty\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Category\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"#\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Agent Win\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"RAG Win\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"Tie\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Agent%\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"RAG%\",\"row\":0,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Tie%\",\"row\":0,\"col\":8,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 8.906,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

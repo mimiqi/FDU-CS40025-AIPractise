@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-831fd81c-bd9e-988b-a865-e37eea8d807f",
+  "object": "chat.completion",
+  "created": 1794972912,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":9,\"col_count\":6,\"texts\":{\"a\":\"Row 1\",\"b\":\"\",\"c\":\"ColumnSpan=\\\"2\\\"\",\"d\":\"ColumnSpan=\\\"2\\\"\",\"e\":\"Row 2\",\"f\":\"RowSpan=\\\"3\\\"\\nColumnSpan=\\\"2\\\"\",\"g\":\"RowSpan=\\\"5\\\" ColumnSpan=\\\"2\\\"\",\"h\":\"Row 3\",\"i\":\"Row 4\",\"j\":\"Row 5\",\"k\":\"ColumnSpan=\\\"2\\\"\",\"l\":\"Row 6\",\"m\":\"RowSpan=\\\"5\\\"\",\"n\":\"Row 7\",\"o\":\"ColumnSpan=\\\"2\\\"\",\"p\":\"Row 8\",\"q\":\"ColumnSpan=\\\"2\\\"\"},\"grid\":[[\"a\",null,null,null,null,null],[\"b\",\"c\",\"c\",\"c\",\"d\",\"d\"],[\"e\",\"f\",\"f\",\"f\",\"g\",\"g\"],[\"h\",\"f\",\"f\",\"f\",\"g\",\"g\"],[\"i\",\"f\",\"f\",\"f\",\"g\",\"g\"],[\"j\",\"m\",\"k\",\"k\",\"g\",\"g\"],[\"l\",\"m\",\"f\",\"f\",\"g\",\"g\"],[\"n\",\"m\",\"o\",\"o\",\"g\",\"g\"],[\"p\",\"m\",\"q\",\"q\",\"q\",\"q\"]]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 548,
+    "total_tokens": 798,
+    "completion_tokens": 250,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 211,
+      "text_tokens": 337
+    },
+    "completion_tokens_details": {
+      "text_tokens": 250
+    }
+  },
+  "_pipeline_stage": "grid"
+}

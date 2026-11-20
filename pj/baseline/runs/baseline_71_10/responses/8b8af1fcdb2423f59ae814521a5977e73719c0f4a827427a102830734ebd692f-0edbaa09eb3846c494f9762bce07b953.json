@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-e4e2de3a-9984-952f-9305-36a96038201c",
+  "object": "chat.completion",
+  "created": 1794972821,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":27,\"col_count\":2,\"cells\":[{\"text\":\"Income Statement:\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Year 1\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2042,
+    "total_tokens": 2128,
+    "completion_tokens": 86,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 1410,
+      "text_tokens": 632
+    },
+    "completion_tokens_details": {
+      "text_tokens": 86
+    }
+  },
+  "_pipeline_stage": "cells"
+}

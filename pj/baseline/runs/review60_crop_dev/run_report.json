@@ -1,0 +1,2524 @@
+{
+  "created_at_utc": "2026-11-18T09:07:41.649859+00:00",
+  "total_questions": 908,
+  "selected_questions": 40,
+  "unselected_questions": 868,
+  "statuses": {
+    "ok": 39,
+    "failed": 1
+  },
+  "cached_questions": 0,
+  "crop_summary": {
+    "questions_with_views": 40,
+    "global_only": 0,
+    "localization_cached": 0
+  },
+  "cache_from": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev_n6",
+  "native_documents": {},
+  "api_requests_this_run": 88,
+  "usage_this_run": {
+    "prompt_tokens": 335799,
+    "completion_tokens": 10599,
+    "total_tokens": 346398
+  },
+  "seconds": 161.656,
+  "config": {
+    "model": "qwen3.8-flash",
+    "base_url": "https://llm-uu4j2tr8iry1rbrp.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "dpi": 180,
+    "max_side": 2400,
+    "max_pixels": 5760000,
+    "max_pages": 24,
+    "max_tokens": 16384,
+    "workers": 2,
+    "repair_attempts": 1,
+    "structure_strategy": "planned_v2",
+    "pdf_text": false,
+    "crop": true,
+    "crop_dpi": 300,
+    "crop_max_side": 3200,
+    "enable_thinking": false,
+    "thinking_budget": 4096
+  },
+  "prompt_sha256": "3fb6bf694247036744d71a89b6a173ce6973ad1712bb9c1e40d44dc9a1d07513",
+  "prompt_sha256_by_type": {
+    "thinking": "21571326e89ccc215d9e99dfb355521279b29a422718e054aedea84a1e05f07c",
+    "extract": "7cfaeb57309f63c731abf73ec31f76bdc0b7ac62af57e8be42016570c222c6a2",
+    "structure": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a"
+  },
+  "repair_prompt_sha256": "ca17adbbb951fbc64c39b3067166a4a5d4dd65f2508f12b5ec06d98face4f0bf",
+  "recovery_prompt_sha256": "1743e5a01058e4b7dce92596ea0e1117d77ccaf8eb36d92bcf4ae238f3a71be3",
+  "recovery_attempts": 1,
+  "recovery_first": false,
+  "submission_check": {
+    "rows": 908,
+    "nonempty": 905,
+    "blank": 3,
+    "format_valid": true
+  },
+  "merge_from": {
+    "path": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\baseline_71_30\\submission.xlsx",
+    "sha256": "e844fd364aac8dcc852b39124a3c3860dd8f502c176db387251900ea8a536cad",
+    "submission_check": {
+      "rows": 908,
+      "nonempty": 905,
+      "blank": 3,
+      "format_valid": true
+    },
+    "reported_score": 71.3
+  },
+  "merge_check": {
+    "unselected_unchanged": true,
+    "preserved_questions": 868,
+    "updated_questions": 39,
+    "changed_questions": 9,
+    "baseline_fallback_questions": 1,
+    "blank_ids": [
+      "241",
+      "459",
+      "869"
+    ]
+  },
+  "selected_ids": [
+    "17",
+    "22",
+    "47",
+    "61",
+    "108",
+    "126",
+    "131",
+    "172",
+    "188",
+    "195",
+    "231",
+    "247",
+    "278",
+    "284",
+    "296",
+    "367",
+    "384",
+    "393",
+    "409",
+    "421",
+    "431",
+    "441",
+    "509",
+    "527",
+    "554",
+    "570",
+    "580",
+    "592",
+    "608",
+    "611",
+    "628",
+    "632",
+    "647",
+    "665",
+    "687",
+    "689",
+    "699",
+    "748",
+    "829",
+    "889"
+  ],
+  "results": [
+    {
+      "id": "17",
+      "question_type": "extract",
+      "fingerprint": "c995193f6f15abad7f3884a0cd598808e300a8fce02e0f92814090f380967173",
+      "cached": false,
+      "answer": "[\"-5323072.70\",\"-9220946.25\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求查找“信用减值损失”的本期和上期金额，该数据位于第1页合并利润表中。由于表格结构完整且占据页面主要部分，选择整页以确保准确包含表头、行名及对应数值列。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求查找“信用减值损失”的本期和上期金额，该数据位于第1页合并利润表中。由于表格结构完整且占据页面主要部分，选择整页以确保准确包含表头、行名及对应数值列。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\c995193f6f15abad7f3884a0cd598808e300a8fce02e0f92814090f380967173\\crop-01.jpg",
+            "width": 2264,
+            "height": 3200,
+            "sha256": "fa46ff77b026af62108e35b8e56c66662606ddfd1d63195a8c25db02e4770987"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 6.781,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"-5323072.70\",\"-9220946.25\"]",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "22",
+      "question_type": "thinking",
+      "fingerprint": "ea97abcfc8fd639e5900a19fadfcea63e090a53fc7f495d150e0555d9db52645",
+      "cached": false,
+      "answer": "[\"专项储备\",\"未分配利润\",\"少数股东权益\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目询问“今年”（本期）有增减变动的项目。第1页为合并股东权益变动表的本期金额部分，包含所有项目行及对应的本期数据列，需查看整表以判断哪些项有数值变动。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目询问“今年”（本期）有增减变动的项目。第1页为合并股东权益变动表的本期金额部分，包含所有项目行及对应的本期数据列，需查看整表以判断哪些项有数值变动。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\ea97abcfc8fd639e5900a19fadfcea63e090a53fc7f495d150e0555d9db52645\\crop-01.jpg",
+            "width": 3200,
+            "height": 2264,
+            "sha256": "4296867bdb1a5b058574721a3c37f4f206793f7946edf715e82a9f3e7b61dc15"
+          }
+        ],
+        "original_pages": 2
+      },
+      "seconds": 6.031,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"专项储备\",\"未分配利润\",\"少数股东权益\"]",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "47",
+      "question_type": "thinking",
+      "fingerprint": "355b27f5c28bd451b579470ee839c1a90f27850dc1051c3e9443d0d705ce5c18",
+      "cached": false,
+      "answer": "新疆蓝海新能源有限公司",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 2,
+              "bbox": [
+                140,
+                235,
+                870,
+                425
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目询问“单项计提坏账准备表”中坏账准备最高的公司。第2页包含标题为“3. 单项计提坏账准备的应收账款”的表格，该表列出了各公司名称及对应的期末余额（含坏账准备金额），是回答问题的直接依据。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 2,
+            "bbox": [
+              140,
+              235,
+              870,
+              425
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目询问“单项计提坏账准备表”中坏账准备最高的公司。第2页包含标题为“3. 单项计提坏账准备的应收账款”的表格，该表列出了各公司名称及对应的期末余额（含坏账准备金额），是回答问题的直接依据。",
+            "padded_bbox": [
+              125,
+              220,
+              885,
+              440
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\355b27f5c28bd451b579470ee839c1a90f27850dc1051c3e9443d0d705ce5c18\\crop-01.jpg",
+            "width": 1886,
+            "height": 773,
+            "sha256": "ba858b4e8b3cd62e11b2c6491d11a966362a97c72eb1ff0ca2efad45669d8d88"
+          }
+        ],
+        "original_pages": 2
+      },
+      "seconds": 6.031,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "新疆蓝海新能源有限公司",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "61",
+      "question_type": "extract",
+      "fingerprint": "bffb5a94d992a8074a8a1ace703bb86ebb1b0f67cee2bfb2beccf4dde03c4a7a",
+      "cached": false,
+      "answer": "[\"房屋\",\"房屋\",\"房屋\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                75,
+                340,
+                860,
+                560
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目询问关联租赁情况表中的租赁资产种类，该表格位于页面中部“4. 关联租赁情况”标题下方。区域包含多级表头（特别是“租赁资产种类”列）及所有数据行，以获取完整的资产种类信息。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              75,
+              340,
+              860,
+              560
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目询问关联租赁情况表中的租赁资产种类，该表格位于页面中部“4. 关联租赁情况”标题下方。区域包含多级表头（特别是“租赁资产种类”列）及所有数据行，以获取完整的资产种类信息。",
+            "padded_bbox": [
+              60,
+              325,
+              875,
+              575
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\bffb5a94d992a8074a8a1ace703bb86ebb1b0f67cee2bfb2beccf4dde03c4a7a\\crop-01.jpg",
+            "width": 2023,
+            "height": 878,
+            "sha256": "0294f0cc284c65f9c253121a8615e61ca84264ae0835a308f753632f9de76e6c"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 4.86,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"房屋\",\"房屋\",\"房屋\"]",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "108",
+      "question_type": "thinking",
+      "fingerprint": "9c91cbcce82b02c15917aff0aec096d18b17ea20d4f8a35448915f6c283e8053",
+      "cached": false,
+      "answer": "[\"双语/全英文Chinese or English\",\"生命科学学院School of Life Sciences and Biotechnology\",\"概率统计Probability and Statistics\",\"韦朝春\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求按表中顺序列出授课语言、开课院系、先修课程和授课教师，这些字段均位于第1页的“Course Outline”表格中。为了完整获取所有相关行及其对应的值（包括中英文对照），需要查看整个表格区域。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求按表中顺序列出授课语言、开课院系、先修课程和授课教师，这些字段均位于第1页的“Course Outline”表格中。为了完整获取所有相关行及其对应的值（包括中英文对照），需要查看整个表格区域。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\9c91cbcce82b02c15917aff0aec096d18b17ea20d4f8a35448915f6c283e8053\\crop-01.jpg",
+            "width": 596,
+            "height": 842,
+            "sha256": "fb148a827d957f8145a33c1a8e618a84f82df9498d34c355d8ab26651ef685cc"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 4.765,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"双语/全英文Chinese or English\",\"生命科学学院School of Life Sciences and Biotechnology\",\"概率统计Probability and Statistics\",\"韦朝春\"]",
+      "answer_source": "new",
+      "changed": true
+    },
+    {
+      "id": "126",
+      "question_type": "thinking",
+      "fingerprint": "3bd00879c09cd5352cb6f298fb381573b42567037f4a135bc9d8831a8bc30f30",
+      "cached": false,
+      "answer": "可以",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目询问室外机在特定温度下的制冷能力，需要查看空调规格表中的“Operating temperature”部分，特别是“Cooling”模式下的“Outdoor unit”范围。该表格位于页面中部，包含完整的规格参数和说明，因此需定位整个表格区域以获取准确信息。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目询问室外机在特定温度下的制冷能力，需要查看空调规格表中的“Operating temperature”部分，特别是“Cooling”模式下的“Outdoor unit”范围。该表格位于页面中部，包含完整的规格参数和说明，因此需定位整个表格区域以获取准确信息。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\3bd00879c09cd5352cb6f298fb381573b42567037f4a135bc9d8831a8bc30f30\\crop-01.jpg",
+            "width": 842,
+            "height": 596,
+            "sha256": "8bf1f6c1f9699c19f06aabf6a93c49384bfaa09b2237a1adbaecc835d35927cb"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 4.094,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "可以",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "131",
+      "question_type": "extract",
+      "fingerprint": "957350b8150f99cefb40c509abc6be78645f0d9a15f0acd265ae3f883c050f02",
+      "cached": false,
+      "answer": "2",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求给出可见主表的列数，需要查看整个表格区域以确认其结构。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求给出可见主表的列数，需要查看整个表格区域以确认其结构。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\957350b8150f99cefb40c509abc6be78645f0d9a15f0acd265ae3f883c050f02\\crop-01.jpg",
+            "width": 596,
+            "height": 842,
+            "sha256": "102bec11e6757030a351194f74aab40719cf57628f995b2d77ef386aa9fadfb5"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 4.063,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "2",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "172",
+      "question_type": "extract",
+      "fingerprint": "f279bc1c966143e01f94a0272355ae1750f1c4bc2498e0b472b1702a6507b9c4",
+      "cached": false,
+      "answer": "Partida",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                260,
+                540,
+                730,
+                890
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目询问“该表”最左侧的表头，根据table_hint 'Datos de consumo estimado'定位到页面中部的标题为'ART. 03.- DATOS DE CONSUMO ESTIMADOS'的表格。该表格最左侧一列包含'Partida'和'Servicio'等字段名，需完整截取该表格区域以确认表头结构。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              260,
+              540,
+              730,
+              890
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目询问“该表”最左侧的表头，根据table_hint 'Datos de consumo estimado'定位到页面中部的标题为'ART. 03.- DATOS DE CONSUMO ESTIMADOS'的表格。该表格最左侧一列包含'Partida'和'Servicio'等字段名，需完整截取该表格区域以确认表头结构。",
+            "padded_bbox": [
+              245,
+              525,
+              745,
+              905
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\f279bc1c966143e01f94a0272355ae1750f1c4bc2498e0b472b1702a6507b9c4\\crop-01.jpg",
+            "width": 299,
+            "height": 321,
+            "sha256": "54b9c7ef8f3d2dde860753d5191f81da012f49eba131bfe8b9f73beca6bac7fc"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 3.719,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "Partida",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "188",
+      "question_type": "thinking",
+      "fingerprint": "7dbbf2c7e977357f825f76c949972bb59ab11e9324c9541f2a2157b2c91fd531",
+      "cached": false,
+      "answer": "[\"Virtuvės čiaupai\",\"8,0\",\"l/min.\",4]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求列出“1.3表”（即文档中的2.1.3节表格）的第一个产品子组、第一个水流值，以及主要单位和表格数量。由于提供的图像仅包含第1页且未显示完整的1.3表（位于下一页），无法准确定位具体单元格，因此选择整页作为参考区域以获取上下文信息。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求列出“1.3表”（即文档中的2.1.3节表格）的第一个产品子组、第一个水流值，以及主要单位和表格数量。由于提供的图像仅包含第1页且未显示完整的1.3表（位于下一页），无法准确定位具体单元格，因此选择整页作为参考区域以获取上下文信息。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\7dbbf2c7e977357f825f76c949972bb59ab11e9324c9541f2a2157b2c91fd531\\crop-01.jpg",
+            "width": 596,
+            "height": 842,
+            "sha256": "4864051090640a3454d45abb06c6756653a5d283e3223e7c9c0474508eac588b"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 5.141,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"Virtuvės čiaupai\",\"8,0\",\"l/min.\",4]",
+      "answer_source": "new",
+      "changed": true
+    },
+    {
+      "id": "195",
+      "question_type": "extract",
+      "fingerprint": "d4838ba4eb666ca7ff5790ac1f9b9103dd913e55dd431c78832eaa592b00f318",
+      "cached": false,
+      "answer": "21572",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求提取“2012-13 Total expenses for Outcome 1”对应的值，该数据位于页面下方的财务表格中。需要包含完整的表头（年份列）、行名（Total expenses for Outcome 1）以及对应的数值区域。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求提取“2012-13 Total expenses for Outcome 1”对应的值，该数据位于页面下方的财务表格中。需要包含完整的表头（年份列）、行名（Total expenses for Outcome 1）以及对应的数值区域。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\d4838ba4eb666ca7ff5790ac1f9b9103dd913e55dd431c78832eaa592b00f318\\crop-01.jpg",
+            "width": 515,
+            "height": 292,
+            "sha256": "dc8fc43db9710c6e612f111820911d50aea1ac7d16713059142a6b3cd7849814"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 3.328,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "21572",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "231",
+      "question_type": "extract",
+      "fingerprint": "cf97959fac73d24d7f7d3bbf16e06be1f9530876605d224f7644b026ef7e57a5",
+      "cached": false,
+      "answer": "7",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求给出可见主表的列数，需要查看完整的表格结构以统计列数。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求给出可见主表的列数，需要查看完整的表格结构以统计列数。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\cf97959fac73d24d7f7d3bbf16e06be1f9530876605d224f7644b026ef7e57a5\\crop-01.jpg",
+            "width": 665,
+            "height": 259,
+            "sha256": "8860d0f0fb8db3101172fb77f0c34641a23972ed9390dc20aa1a1be090c60c1b"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 2.266,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "7",
+      "answer_source": "new",
+      "changed": true
+    },
+    {
+      "id": "247",
+      "question_type": "thinking",
+      "fingerprint": "d1fdd5d13aa3f0df960f0ff1ad37119f7f3868f5f9224ce71e0e21b7714adc04",
+      "cached": false,
+      "answer": "597",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目询问所有样本量的总计，表格中“Sample Size”行包含了 Residential Customers 和 Small Commercial Customers 两个大类下的 Inland、Mild、Total 列。为了获取完整的样本量数据并计算总和，需要包含整个表格区域以读取所有相关数值。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目询问所有样本量的总计，表格中“Sample Size”行包含了 Residential Customers 和 Small Commercial Customers 两个大类下的 Inland、Mild、Total 列。为了获取完整的样本量数据并计算总和，需要包含整个表格区域以读取所有相关数值。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\d1fdd5d13aa3f0df960f0ff1ad37119f7f3868f5f9224ce71e0e21b7714adc04\\crop-01.jpg",
+            "width": 665,
+            "height": 268,
+            "sha256": "8243a3cf7a9907d4cf863bf74ffb2eeea3864bf63c40b3fd4d159c9066fb2241"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 4.265,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "597",
+      "answer_source": "new",
+      "changed": true
+    },
+    {
+      "id": "278",
+      "question_type": "thinking",
+      "fingerprint": "0ac2b16ec203847827542e2559707852cd58338715d4d0239c9d1f3f4d51de31",
+      "cached": false,
+      "answer": "[\"大学生心理健康教育(1-4周)\",\"网络设备及应用(1-16周)\",\"\",\"6\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求列出特定单元格内容（星期三第一二节、星期五第九十节）以及表格结构信息（午休行文本、每周列数），这些字段分布在课程表的表头、不同日期列及不同时间段行中，需要查看整个表格区域以获取完整上下文和结构。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求列出特定单元格内容（星期三第一二节、星期五第九十节）以及表格结构信息（午休行文本、每周列数），这些字段分布在课程表的表头、不同日期列及不同时间段行中，需要查看整个表格区域以获取完整上下文和结构。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\0ac2b16ec203847827542e2559707852cd58338715d4d0239c9d1f3f4d51de31\\crop-01.jpg",
+            "width": 1920,
+            "height": 2716,
+            "sha256": "ae73307fdbf354fc78bae3a8c015fcc19d8cef65d0123b4ce7bcdfd4eaa39ab8"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 7.047,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"大学生心理健康教育(1-4周)\",\"网络设备及应用(1-16周)\",\"\",\"6\"]",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "284",
+      "question_type": "extract",
+      "fingerprint": "d9f688cb29416a13cc2ea1fa4e0dc6ac322452af49137a337a3f9f2ea6d47686",
+      "cached": false,
+      "answer": "33",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                250
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求提取“Matematikk R1 endelig valg”对应的值。该信息位于表格的第一行数据中，包含列标题“Antall endelig valg”和行名“Matematikk R1”。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              250
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求提取“Matematikk R1 endelig valg”对应的值。该信息位于表格的第一行数据中，包含列标题“Antall endelig valg”和行名“Matematikk R1”。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              265
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\d9f688cb29416a13cc2ea1fa4e0dc6ac322452af49137a337a3f9f2ea6d47686\\crop-01.jpg",
+            "width": 385,
+            "height": 240,
+            "sha256": "b536a0d2fbe41aafccf12c03ffa74276f1fd771e1af57a2840f503ba44fe651c"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 4.063,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "33",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "296",
+      "question_type": "extract",
+      "fingerprint": "7f2ddb6479f0d9007e823d82c903dc623c73754baf2a3a98017fcd93a0ce182d",
+      "cached": false,
+      "answer": "predložiť PDS potvrdenie o pôvode vyrobenej elektriny pre predchádzajúci kalendárny rok",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": ""
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\7f2ddb6479f0d9007e823d82c903dc623c73754baf2a3a98017fcd93a0ce182d\\crop-01.jpg",
+            "width": 986,
+            "height": 534,
+            "sha256": "32d794958deabedb563b487fcdcbdedcf7206644c9c94bf483e01da986ad8731"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 3.125,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "predložiť PDS potvrdenie o pôvode vyrobenej elektriny pre predchádzajúci kalendárny rok",
+      "answer_source": "new",
+      "changed": true
+    },
+    {
+      "id": "367",
+      "question_type": "extract",
+      "fingerprint": "8f71c8d7624902f2627583500fbd302712e332453289187d1ec9661c977d628b",
+      "cached": false,
+      "answer": "体育",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求提取“周一第三节”对应的值，需要查看课程表。该表格位于页面中央，包含时间、节次和星期几的列以及具体的课程内容。为了准确定位行（第三节）和列（星期一），需保留完整的表头结构。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求提取“周一第三节”对应的值，需要查看课程表。该表格位于页面中央，包含时间、节次和星期几的列以及具体的课程内容。为了准确定位行（第三节）和列（星期一），需保留完整的表头结构。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\8f71c8d7624902f2627583500fbd302712e332453289187d1ec9661c977d628b\\crop-01.jpg",
+            "width": 633,
+            "height": 318,
+            "sha256": "9b013658df8ff7ac7976fc1cb07f4301588a3ed8bf46af7612070ee27449c380"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 3.125,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "体育",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "384",
+      "question_type": "extract",
+      "fingerprint": "4ed956c4123ccf14b977d854a9975fb81f2155ed7f70708e213e05a6436e613b",
+      "cached": false,
+      "answer": "-0.0014",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求提取“Age utility coefficient”对应的值，需要查看包含变量（Variable）、类别（Category）和系数（Coefficient）的表格区域。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求提取“Age utility coefficient”对应的值，需要查看包含变量（Variable）、类别（Category）和系数（Coefficient）的表格区域。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\4ed956c4123ccf14b977d854a9975fb81f2155ed7f70708e213e05a6436e613b\\crop-01.jpg",
+            "width": 502,
+            "height": 324,
+            "sha256": "2a32c58ea956497e508c3d0cd284f19b7fa5d23d1257d3f8ec9561ad3a548a70"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 3.922,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "-0.0014",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "393",
+      "question_type": "extract",
+      "fingerprint": "21c1f15cb72dfa7b179214787522fb42510d7a362dea222562f8f55c7f81139f",
+      "cached": false,
+      "answer": "P",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目询问表格最右侧的表头或字段名，需要查看整个表格以确认其结构及最右侧列（P值列）的位置。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目询问表格最右侧的表头或字段名，需要查看整个表格以确认其结构及最右侧列（P值列）的位置。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\21c1f15cb72dfa7b179214787522fb42510d7a362dea222562f8f55c7f81139f\\crop-01.jpg",
+            "width": 486,
+            "height": 328,
+            "sha256": "05941cf5ae116cf4faaccdac91a9eafb8afc04b48af99dec251fcc2e2d004495"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 2.36,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "P",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "409",
+      "question_type": "extract",
+      "fingerprint": "43b777d1ced9803925b8d904c3ea12a214403f7d5d5ce530e1abbe3d6c0b2872",
+      "cached": false,
+      "answer": "[\"应用广度\",\"应用深度\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                685,
+                1000,
+                825
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目询问“应用能力”的分类，对应表格中“分类”列的“应用能力”行。该行的“一级”列包含“应用广度”和“应用深度”，即为其具体分类。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              685,
+              1000,
+              825
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目询问“应用能力”的分类，对应表格中“分类”列的“应用能力”行。该行的“一级”列包含“应用广度”和“应用深度”，即为其具体分类。",
+            "padded_bbox": [
+              0,
+              670,
+              1000,
+              840
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\43b777d1ced9803925b8d904c3ea12a214403f7d5d5ce530e1abbe3d6c0b2872\\crop-01.jpg",
+            "width": 803,
+            "height": 97,
+            "sha256": "65e798e2ccc2403b027b881bf990d912598254c6fcfe817588dd15005421b2ae"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 5.859,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"应用广度\",\"应用深度\"]",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "421",
+      "question_type": "extract",
+      "fingerprint": "abbb4b3f5af8a9256300213e2609cae0c5119c2985b58ef7ee232c214dca113b",
+      "cached": false,
+      "answer": "7",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求统计可见主表的列数，需要查看整个表格的表头及数据区域以确认所有列。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求统计可见主表的列数，需要查看整个表格的表头及数据区域以确认所有列。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\abbb4b3f5af8a9256300213e2609cae0c5119c2985b58ef7ee232c214dca113b\\crop-01.jpg",
+            "width": 1008,
+            "height": 408,
+            "sha256": "a58a5bf343c7ef633d49125e0ffa5549aa25643329c61d85564c22132470baa9"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 2.89,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "7",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "431",
+      "question_type": "extract",
+      "fingerprint": "255e5be82e3bf8a7f5403f9ff705689943012f8f60a97d118a59239041acd771",
+      "cached": false,
+      "answer": "4",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求给出可见主表的列数，需要查看整个表格的表头结构。图片中包含两个子表（FinTabNet和PubTabNet），它们共享相同的列结构（Methods, Training Dataset, S-TEDS, TEDS）。为了准确判断列数并确认是否有隐藏或合并的列，必须包含完整的表格区域。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求给出可见主表的列数，需要查看整个表格的表头结构。图片中包含两个子表（FinTabNet和PubTabNet），它们共享相同的列结构（Methods, Training Dataset, S-TEDS, TEDS）。为了准确判断列数并确认是否有隐藏或合并的列，必须包含完整的表格区域。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\255e5be82e3bf8a7f5403f9ff705689943012f8f60a97d118a59239041acd771\\crop-01.jpg",
+            "width": 488,
+            "height": 571,
+            "sha256": "21def9b3eb8155ac2533e1ca59591e948db92803349fe6423b49d492750f4b51"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 3.594,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "4",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "441",
+      "question_type": "extract",
+      "fingerprint": "d502eaab3840cb3c836136e4d44977d5e59e628988b183e73faee62bdae5b54f",
+      "cached": false,
+      "answer": "6",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求给出可见主表的列数，需要查看整个表格以确认其结构。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求给出可见主表的列数，需要查看整个表格以确认其结构。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\d502eaab3840cb3c836136e4d44977d5e59e628988b183e73faee62bdae5b54f\\crop-01.jpg",
+            "width": 901,
+            "height": 590,
+            "sha256": "74b2b78c8058e051ae15b8aba1161afab3fffdeb2d21a077905964ad7c6e7d91"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 3.5,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "6",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "509",
+      "question_type": "extract",
+      "fingerprint": "b03f1e137e5a16a3e1d20ff70355d9130e23f3154bace1aa434322929b1b9569",
+      "cached": false,
+      "answer": "Voeding / Nutrition",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目询问主表或主区域的标题，该信息位于页面左上角表格的顶部。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目询问主表或主区域的标题，该信息位于页面左上角表格的顶部。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\b03f1e137e5a16a3e1d20ff70355d9130e23f3154bace1aa434322929b1b9569\\crop-01.jpg",
+            "width": 400,
+            "height": 366,
+            "sha256": "d277b3b6bb70f7694d5788b66c978f03155b124b426809d3c6cb6be99564dada"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 2.469,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "Voeding / Nutrition",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "527",
+      "question_type": "extract",
+      "fingerprint": "abaff66d2ab4a0c5f365034d6c0e22c1a82c0bce611c25e07437ed53fdea158d",
+      "cached": false,
+      "answer": "是",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                580
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求提取“是否含价格列”对应的值，该信息隐含在表格的表头中。需要查看“套餐表”的完整表头以确认是否存在“价格”这一列。区域覆盖了从标题到主要数据行的范围，包含了所有必要的列名（如处理器、内存、...、价格、活动价）。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              580
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求提取“是否含价格列”对应的值，该信息隐含在表格的表头中。需要查看“套餐表”的完整表头以确认是否存在“价格”这一列。区域覆盖了从标题到主要数据行的范围，包含了所有必要的列名（如处理器、内存、...、价格、活动价）。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              595
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\abaff66d2ab4a0c5f365034d6c0e22c1a82c0bce611c25e07437ed53fdea158d\\crop-01.jpg",
+            "width": 790,
+            "height": 270,
+            "sha256": "492b1e747c2cfcadd8ae4a2c29379880cd15f2bb70de1d71ee0d4379be5f4806"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 5.328,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "是",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "554",
+      "question_type": "extract",
+      "fingerprint": "8c3267d8ad486667e3efbc5ab3524ebfd06f852753e34002b0b8f4332c25df28",
+      "cached": false,
+      "answer": "[\"62.8\",\"69.5\",\"76.8\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求从“Table 1 DeepSeek 基座模型对比”中提取 HumanEval (Pass@1) 的三列分数。该表格位于第1页，包含表头、行名及所有数据列，需完整查看以定位目标行和对应列的值。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求从“Table 1 DeepSeek 基座模型对比”中提取 HumanEval (Pass@1) 的三列分数。该表格位于第1页，包含表头、行名及所有数据列，需完整查看以定位目标行和对应列的值。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\8c3267d8ad486667e3efbc5ab3524ebfd06f852753e34002b0b8f4332c25df28\\crop-01.jpg",
+            "width": 2263,
+            "height": 3200,
+            "sha256": "f4991fe5d643d91abf04bc37c25521a0c45915b38becbbbfe14c4996c60bf1b2"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 5.562,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"62.8\",\"69.5\",\"76.8\"]",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "570",
+      "question_type": "extract",
+      "fingerprint": "3075a7c49aff7e6b2254f47e66307d234bd15fe6940ab6e5d0520ec94ff1b50d",
+      "cached": false,
+      "answer": "[\"869\",\"536\",\"159\",\"174\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                320,
+                890,
+                450
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求提取Table 9的Total行数据，该表格位于页面中上部，包含标题、表头及Total行。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              320,
+              890,
+              450
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求提取Table 9的Total行数据，该表格位于页面中上部，包含标题、表头及Total行。",
+            "padded_bbox": [
+              0,
+              305,
+              905,
+              465
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\3075a7c49aff7e6b2254f47e66307d234bd15fe6940ab6e5d0520ec94ff1b50d\\crop-01.jpg",
+            "width": 2245,
+            "height": 563,
+            "sha256": "0fc2873dbbdc6877307ccb99f3735ef4b39c6c11119f01bfd9e1406e88c1fc90"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 4.781,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"869\",\"536\",\"159\",\"174\"]",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "580",
+      "question_type": "extract",
+      "fingerprint": "f337a36a7b847fbc8974e384c2132ddb93ed73332d4ee5e50ef27924f0cd4ca6",
+      "cached": false,
+      "answer": "[\"Subtotal (小计)\",\"1349\",\"879\",\"436\",\"34\",\"65.16\",\"32.32\",\"2.52\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求提取Table 12中Business Writing的Subtotal行，该表格位于第1页。为确保完整包含表头、分类名称及目标数据行，选择整页作为定位区域。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求提取Table 12中Business Writing的Subtotal行，该表格位于第1页。为确保完整包含表头、分类名称及目标数据行，选择整页作为定位区域。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\f337a36a7b847fbc8974e384c2132ddb93ed73332d4ee5e50ef27924f0cd4ca6\\crop-01.jpg",
+            "width": 2263,
+            "height": 3200,
+            "sha256": "10a4466846ae0b275561bcfb5c4cc9a3d59da02b69a3c73c53ac7a52182e865f"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 5.75,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"Subtotal (小计)\",\"1349\",\"879\",\"436\",\"34\",\"65.16\",\"32.32\",\"2.52\"]",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "592",
+      "question_type": "extract",
+      "fingerprint": "4a53b13398d4d668dfe27baa35fce28a09294f43c094ff5d6e3fad24872b3540",
+      "cached": false,
+      "answer": "[\"24\",\"24\",\"0\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求从Table 13中提取特定行（Classical Poetry）的指令遵循数据。该表格位于第1页上半部分，包含多级表头、所有子类别行及总计行。为确保完整获取表头结构、单位说明及目标行的上下文，需框选整个Table 13区域。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求从Table 13中提取特定行（Classical Poetry）的指令遵循数据。该表格位于第1页上半部分，包含多级表头、所有子类别行及总计行。为确保完整获取表头结构、单位说明及目标行的上下文，需框选整个Table 13区域。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\4a53b13398d4d668dfe27baa35fce28a09294f43c094ff5d6e3fad24872b3540\\crop-01.jpg",
+            "width": 2263,
+            "height": 3200,
+            "sha256": "d8dffbe8b8459e504823e45e4b5eef191a86b4dfe97982ef89e96e28131e5c4b"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 5.734,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"24\",\"24\",\"0\"]",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "608",
+      "question_type": "thinking",
+      "fingerprint": "090d852063389cd7b30294d1d6c293609fbbf4b8a492c019e8812ba386a404fa",
+      "cached": false,
+      "answer": "8673",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 90,
+              "reason": "题目要求计算两个地点的面积差值，需要查看 Table 1。该表格位于页面左侧，文字方向为垂直（需旋转90度阅读），包含 'Area (ha)' 列以及 'Traralgon Ck' 和 'Biesievlei' 的行数据。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 90,
+            "reason": "题目要求计算两个地点的面积差值，需要查看 Table 1。该表格位于页面左侧，文字方向为垂直（需旋转90度阅读），包含 'Area (ha)' 列以及 'Traralgon Ck' 和 'Biesievlei' 的行数据。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\090d852063389cd7b30294d1d6c293609fbbf4b8a492c019e8812ba386a404fa\\crop-01.jpg",
+            "width": 3096,
+            "height": 2267,
+            "sha256": "65e2ccc180cf5c116d5cc273103d072b6d2151063a0270648ad9bdad9b3c3b6e"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 5.938,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "8673",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "611",
+      "question_type": "extract",
+      "fingerprint": "36da81494d18c6263cd70b3e6e7248f3e8a6840521e46df92c60bfd9de920f96",
+      "cached": false,
+      "answer": "78",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                60,
+                120,
+                930,
+                410
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求从Table 5中提取特定数据。该区域包含了完整的Table 5，包括标题、表头（如Catchment, Low flow reduction (%)等）、所有数据行（包含Lambrechtsbos B）以及必要的脚注。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              60,
+              120,
+              930,
+              410
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求从Table 5中提取特定数据。该区域包含了完整的Table 5，包括标题、表头（如Catchment, Low flow reduction (%)等）、所有数据行（包含Lambrechtsbos B）以及必要的脚注。",
+            "padded_bbox": [
+              45,
+              105,
+              945,
+              425
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\36da81494d18c6263cd70b3e6e7248f3e8a6840521e46df92c60bfd9de920f96\\crop-01.jpg",
+            "width": 2040,
+            "height": 991,
+            "sha256": "c85e1245404e4ddb055e006f07882dbed86f077cc921060294728ec419fb8fe4"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 4.281,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "78",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "628",
+      "question_type": "thinking",
+      "fingerprint": "e2ab142d3d7919a2344c9f9b6c0c6b960b1298a3a4e1f079c17bf80ec4b9f95c",
+      "cached": false,
+      "answer": "2023",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                50,
+                760,
+                620,
+                930
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求根据表格找出2022-2026E中PE最低的年份，需要查看“盈利预测和财务指标”表。该表位于页面左下角，包含年份列（2022至2026E）和市盈率（PE）行。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              50,
+              760,
+              620,
+              930
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求根据表格找出2022-2026E中PE最低的年份，需要查看“盈利预测和财务指标”表。该表位于页面左下角，包含年份列（2022至2026E）和市盈率（PE）行。",
+            "padded_bbox": [
+              35,
+              745,
+              635,
+              945
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\e2ab142d3d7919a2344c9f9b6c0c6b960b1298a3a4e1f079c17bf80ec4b9f95c\\crop-01.jpg",
+            "width": 1490,
+            "height": 703,
+            "sha256": "e07fdd0c08da2b30d3b3a418ca088ec45b174ef32fddb4553253b7ca5e656eb4"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 4.125,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "2023",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "632",
+      "question_type": "extract",
+      "fingerprint": "25baa7bbeb7bee6eae245ac05da0a113128827c08a7c862578d820e6f7d288a8",
+      "cached": false,
+      "answer": "[\"44.4%\",\"44.6%\",\"44.6%\"]",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                90,
+                385,
+                927,
+                765
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求从“图7 盈利预测假设拆分表”中提取数据，该表格位于页面下半部分。为了准确定位包含“调整后毛利率”（即表中“毛利率”行）及对应年份列的区域，需框选整个表格及其标题。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              90,
+              385,
+              927,
+              765
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求从“图7 盈利预测假设拆分表”中提取数据，该表格位于页面下半部分。为了准确定位包含“调整后毛利率”（即表中“毛利率”行）及对应年份列的区域，需框选整个表格及其标题。",
+            "padded_bbox": [
+              75,
+              370,
+              942,
+              780
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\25baa7bbeb7bee6eae245ac05da0a113128827c08a7c862578d820e6f7d288a8\\crop-01.jpg",
+            "width": 2151,
+            "height": 1440,
+            "sha256": "a126a5f48ab02fca03555a7c1448938ffdc1b8162604bcbade33538b27b1ff90"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 4.719,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "[\"44.4%\",\"44.6%\",\"44.6%\"]",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "647",
+      "question_type": "thinking",
+      "fingerprint": "0c02d28708f358d4dd02cb7191b287d99aa81f06525114ec39aa503b7340a450",
+      "cached": false,
+      "answer": "3580",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                500,
+                140,
+                920,
+                170
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求计算2024E到2026E的营业收入增量，需要定位包含“营业收入”行以及对应年份列（2024E、2025E、2026E）的数据区域。该区域位于页面右上方的利润表部分。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              500,
+              140,
+              920,
+              170
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求计算2024E到2026E的营业收入增量，需要定位包含“营业收入”行以及对应年份列（2024E、2025E、2026E）的数据区域。该区域位于页面右上方的利润表部分。",
+            "padded_bbox": [
+              485,
+              125,
+              935,
+              185
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\0c02d28708f358d4dd02cb7191b287d99aa81f06525114ec39aa503b7340a450\\crop-01.jpg",
+            "width": 1117,
+            "height": 211,
+            "sha256": "a1628b907a28e19fec409d3db5387bbdda6e50b510b6016a1d33f85baddbe336"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 5.609,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "3580",
+      "answer_source": "new",
+      "changed": true
+    },
+    {
+      "id": "665",
+      "question_type": "extract",
+      "fingerprint": "d223720479c783fa2ec0f68442f93a22372822851a5e838f7ad05ff545f6576f",
+      "cached": false,
+      "answer": "0.1%",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                526,
+                83,
+                864,
+                267
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求提取Table 1中特定行（TABLEFORMERBASE inter）和列（VP）的数据，该区域包含了完整的表格主体、表头以及目标数据所在的行列。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              526,
+              83,
+              864,
+              267
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求提取Table 1中特定行（TABLEFORMERBASE inter）和列（VP）的数据，该区域包含了完整的表格主体、表头以及目标数据所在的行列。",
+            "padded_bbox": [
+              511,
+              68,
+              879,
+              282
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\d223720479c783fa2ec0f68442f93a22372822851a5e838f7ad05ff545f6576f\\crop-01.jpg",
+            "width": 914,
+            "height": 752,
+            "sha256": "dbb0c7d412ea477d8c8e1b827e64a3d0300abb821e24044ba7c50abf4fff9a82"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 5.453,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "0.1%",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "687",
+      "question_type": "thinking",
+      "fingerprint": "fe484368d0824e474d8950337be09d5e79b3e71d4fc034053117b6721e78a306",
+      "cached": false,
+      "answer": "否",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 90,
+              "reason": "题目要求判断牌号 TA14 的主要成分中是否包含 Cu。需要查看表 1，该表列出了各合金牌号的化学成分。由于表格旋转了 90 度，且需要同时定位行（TA14）和列（Cu），因此选择整页作为区域以确保覆盖所有必要信息。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 90,
+            "reason": "题目要求判断牌号 TA14 的主要成分中是否包含 Cu。需要查看表 1，该表列出了各合金牌号的化学成分。由于表格旋转了 90 度，且需要同时定位行（TA14）和列（Cu），因此选择整页作为区域以确保覆盖所有必要信息。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\fe484368d0824e474d8950337be09d5e79b3e71d4fc034053117b6721e78a306\\crop-01.jpg",
+            "width": 3200,
+            "height": 2263,
+            "sha256": "6844abc43bd9fab712fec7564e2c54b31ee39f4e314fdf78c25056c91446af01"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 7.469,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "否",
+      "answer_source": "new",
+      "changed": true
+    },
+    {
+      "id": "689",
+      "question_type": "structure",
+      "fingerprint": "e143e8627a433381cfefee0f121c3b282ad31c0dc5138d5854d2552785eb69f5",
+      "cached": false,
+      "answer": "{\"row_count\":4,\"col_count\":25,\"cells\":[{\"text\":\"合金牌号\",\"row\":0,\"col\":0,\"rowspan\":4,\"colspan\":1},{\"text\":\"名义化学成分\",\"row\":0,\"col\":1,\"rowspan\":4,\"colspan\":1},{\"text\":\"化学成分(质量分数)/%\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":23},{\"text\":\"主要成分\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":16},{\"text\":\"杂质,不大于\",\"row\":1,\"col\":18,\"rowspan\":1,\"colspan\":7},{\"text\":\"Ti\",\"row\":2,\"col\":2,\"rowspan\":2,\"colspan\":1},{\"text\":\"Al\",\"row\":2,\"col\":3,\"rowspan\":2,\"colspan\":1},{\"text\":\"Si\",\"row\":2,\"col\":4,\"rowspan\":2,\"colspan\":1},{\"text\":\"V\",\"row\":2,\"col\":5,\"rowspan\":2,\"colspan\":1},{\"text\":\"Mn\",\"row\":2,\"col\":6,\"rowspan\":2,\"colspan\":1},{\"text\":\"Fe\",\"row\":2,\"col\":7,\"rowspan\":2,\"colspan\":1},{\"text\":\"Ni\",\"row\":2,\"col\":8,\"rowspan\":2,\"colspan\":1},{\"text\":\"Cu\",\"row\":2,\"col\":9,\"rowspan\":2,\"colspan\":1},{\"text\":\"Zr\",\"row\":2,\"col\":10,\"rowspan\":2,\"colspan\":1},{\"text\":\"Nb\",\"row\":2,\"col\":11,\"rowspan\":2,\"colspan\":1},{\"text\":\"Mo\",\"row\":2,\"col\":12,\"rowspan\":2,\"colspan\":1},{\"text\":\"Ru\",\"row\":2,\"col\":13,\"rowspan\":2,\"colspan\":1},{\"text\":\"Pd\",\"row\":2,\"col\":14,\"rowspan\":2,\"colspan\":1},{\"text\":\"Sn\",\"row\":2,\"col\":15,\"rowspan\":2,\"colspan\":1},{\"text\":\"Ta\",\"row\":2,\"col\":16,\"rowspan\":2,\"colspan\":1},{\"text\":\"Nd\",\"row\":2,\"col\":17,\"rowspan\":2,\"colspan\":1},{\"text\":\"Fe\",\"row\":2,\"col\":18,\"rowspan\":2,\"colspan\":1},{\"text\":\"C\",\"row\":2,\"col\":19,\"rowspan\":2,\"colspan\":1},{\"text\":\"N\",\"row\":2,\"col\":20,\"rowspan\":2,\"colspan\":1},{\"text\":\"H\",\"row\":2,\"col\":21,\"rowspan\":2,\"colspan\":1},{\"text\":\"O\",\"row\":2,\"col\":22,\"rowspan\":2,\"colspan\":1},{\"text\":\"其他元素\",\"row\":2,\"col\":23,\"rowspan\":1,\"colspan\":2},{\"text\":\"单一\",\"row\":3,\"col\":23,\"rowspan\":1,\"colspan\":1},{\"text\":\"总和\",\"row\":3,\"col\":24,\"rowspan\":1,\"colspan\":1}]}",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 90,
+              "reason": ""
+            },
+            {
+              "page": 2,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 90,
+              "reason": ""
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 90,
+            "reason": "",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\e143e8627a433381cfefee0f121c3b282ad31c0dc5138d5854d2552785eb69f5\\crop-01.jpg",
+            "width": 3200,
+            "height": 2263,
+            "sha256": "8b124e59eea8c0ccb2a8ce05e2091e8a9d4d0f54482b13c2761cccccc1cc2999"
+          },
+          {
+            "page": 2,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 90,
+            "reason": "",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\e143e8627a433381cfefee0f121c3b282ad31c0dc5138d5854d2552785eb69f5\\crop-02.jpg",
+            "width": 3200,
+            "height": 2263,
+            "sha256": "e83d97774b2a087f92083908d47cf308a6b774c41660bd061d003245f2147e92"
+          }
+        ],
+        "original_pages": 2
+      },
+      "seconds": 20.11,
+      "attempts": 2,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "structure_planned_v2",
+      "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+      "scope_validation": "passed",
+      "submitted_answer": "{\"row_count\":4,\"col_count\":25,\"cells\":[{\"text\":\"合金牌号\",\"row\":0,\"col\":0,\"rowspan\":4,\"colspan\":1},{\"text\":\"名义化学成分\",\"row\":0,\"col\":1,\"rowspan\":4,\"colspan\":1},{\"text\":\"化学成分(质量分数)/%\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":23},{\"text\":\"主要成分\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":16},{\"text\":\"杂质,不大于\",\"row\":1,\"col\":18,\"rowspan\":1,\"colspan\":7},{\"text\":\"Ti\",\"row\":2,\"col\":2,\"rowspan\":2,\"colspan\":1},{\"text\":\"Al\",\"row\":2,\"col\":3,\"rowspan\":2,\"colspan\":1},{\"text\":\"Si\",\"row\":2,\"col\":4,\"rowspan\":2,\"colspan\":1},{\"text\":\"V\",\"row\":2,\"col\":5,\"rowspan\":2,\"colspan\":1},{\"text\":\"Mn\",\"row\":2,\"col\":6,\"rowspan\":2,\"colspan\":1},{\"text\":\"Fe\",\"row\":2,\"col\":7,\"rowspan\":2,\"colspan\":1},{\"text\":\"Ni\",\"row\":2,\"col\":8,\"rowspan\":2,\"colspan\":1},{\"text\":\"Cu\",\"row\":2,\"col\":9,\"rowspan\":2,\"colspan\":1},{\"text\":\"Zr\",\"row\":2,\"col\":10,\"rowspan\":2,\"colspan\":1},{\"text\":\"Nb\",\"row\":2,\"col\":11,\"rowspan\":2,\"colspan\":1},{\"text\":\"Mo\",\"row\":2,\"col\":12,\"rowspan\":2,\"colspan\":1},{\"text\":\"Ru\",\"row\":2,\"col\":13,\"rowspan\":2,\"colspan\":1},{\"text\":\"Pd\",\"row\":2,\"col\":14,\"rowspan\":2,\"colspan\":1},{\"text\":\"Sn\",\"row\":2,\"col\":15,\"rowspan\":2,\"colspan\":1},{\"text\":\"Ta\",\"row\":2,\"col\":16,\"rowspan\":2,\"colspan\":1},{\"text\":\"Nd\",\"row\":2,\"col\":17,\"rowspan\":2,\"colspan\":1},{\"text\":\"Fe\",\"row\":2,\"col\":18,\"rowspan\":2,\"colspan\":1},{\"text\":\"C\",\"row\":2,\"col\":19,\"rowspan\":2,\"colspan\":1},{\"text\":\"N\",\"row\":2,\"col\":20,\"rowspan\":2,\"colspan\":1},{\"text\":\"H\",\"row\":2,\"col\":21,\"rowspan\":2,\"colspan\":1},{\"text\":\"O\",\"row\":2,\"col\":22,\"rowspan\":2,\"colspan\":1},{\"text\":\"其他元素\",\"row\":2,\"col\":23,\"rowspan\":1,\"colspan\":2},{\"text\":\"单一\",\"row\":3,\"col\":23,\"rowspan\":1,\"colspan\":1},{\"text\":\"总和\",\"row\":3,\"col\":24,\"rowspan\":1,\"colspan\":1}]}",
+      "answer_source": "new",
+      "changed": true
+    },
+    {
+      "id": "699",
+      "question_type": "structure",
+      "fingerprint": "61f993204b20def4e7eee965b9eefe450e976a1dda77e7b0d60624e1efd65e93",
+      "cached": false,
+      "answer": "{\"row_count\":4,\"col_count\":20,\"cells\":[{\"text\":\"合金牌号\",\"row\":0,\"col\":0,\"rowspan\":4,\"colspan\":1},{\"text\":\"名义化学成分\",\"row\":0,\"col\":1,\"rowspan\":4,\"colspan\":1},{\"text\":\"化学成分(质量分数)/%\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":18},{\"text\":\"主要成分\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":11},{\"text\":\"杂质,不大于\",\"row\":1,\"col\":13,\"rowspan\":1,\"colspan\":7},{\"text\":\"Ti\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Al\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Si\",\"row\":2,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"V\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Cr\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fe\",\"row\":2,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Zr\",\"row\":2,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"Nb\",\"row\":2,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"Mo\",\"row\":2,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pd\",\"row\":2,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"Sn\",\"row\":2,\"col\":12,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fe\",\"row\":2,\"col\":13,\"rowspan\":1,\"colspan\":1},{\"text\":\"C\",\"row\":2,\"col\":14,\"rowspan\":1,\"colspan\":1},{\"text\":\"N\",\"row\":2,\"col\":15,\"rowspan\":1,\"colspan\":1},{\"text\":\"H\",\"row\":2,\"col\":16,\"rowspan\":1,\"colspan\":1},{\"text\":\"O\",\"row\":2,\"col\":17,\"rowspan\":1,\"colspan\":1},{\"text\":\"其他元素\",\"row\":2,\"col\":18,\"rowspan\":1,\"colspan\":2},{\"text\":\"\",\"row\":3,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":12,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":13,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":14,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":15,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":16,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":17,\"rowspan\":1,\"colspan\":1},{\"text\":\"单一\",\"row\":3,\"col\":18,\"rowspan\":1,\"colspan\":1},{\"text\":\"总和\",\"row\":3,\"col\":19,\"rowspan\":1,\"colspan\":1}]}",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 90,
+              "reason": "题目要求恢复“表2（续）”的表头行结构。该表格位于第1页，且页面内容为横向排版（文字垂直显示），需旋转90度以便正常阅读和定位表头区域。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 90,
+            "reason": "题目要求恢复“表2（续）”的表头行结构。该表格位于第1页，且页面内容为横向排版（文字垂直显示），需旋转90度以便正常阅读和定位表头区域。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\61f993204b20def4e7eee965b9eefe450e976a1dda77e7b0d60624e1efd65e93\\crop-01.jpg",
+            "width": 3200,
+            "height": 2263,
+            "sha256": "e83d97774b2a087f92083908d47cf308a6b774c41660bd061d003245f2147e92"
+          }
+        ],
+        "original_pages": 2
+      },
+      "seconds": 26.906,
+      "attempts": 3,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "structure_planned_v2",
+      "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+      "scope_validation": "passed",
+      "submitted_answer": "{\"row_count\":4,\"col_count\":20,\"cells\":[{\"text\":\"合金牌号\",\"row\":0,\"col\":0,\"rowspan\":4,\"colspan\":1},{\"text\":\"名义化学成分\",\"row\":0,\"col\":1,\"rowspan\":4,\"colspan\":1},{\"text\":\"化学成分(质量分数)/%\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":18},{\"text\":\"主要成分\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":11},{\"text\":\"杂质,不大于\",\"row\":1,\"col\":13,\"rowspan\":1,\"colspan\":7},{\"text\":\"Ti\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Al\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Si\",\"row\":2,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"V\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Cr\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fe\",\"row\":2,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Zr\",\"row\":2,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"Nb\",\"row\":2,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"Mo\",\"row\":2,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pd\",\"row\":2,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"Sn\",\"row\":2,\"col\":12,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fe\",\"row\":2,\"col\":13,\"rowspan\":1,\"colspan\":1},{\"text\":\"C\",\"row\":2,\"col\":14,\"rowspan\":1,\"colspan\":1},{\"text\":\"N\",\"row\":2,\"col\":15,\"rowspan\":1,\"colspan\":1},{\"text\":\"H\",\"row\":2,\"col\":16,\"rowspan\":1,\"colspan\":1},{\"text\":\"O\",\"row\":2,\"col\":17,\"rowspan\":1,\"colspan\":1},{\"text\":\"其他元素\",\"row\":2,\"col\":18,\"rowspan\":1,\"colspan\":2},{\"text\":\"\",\"row\":3,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":12,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":13,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":14,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":15,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":16,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":17,\"rowspan\":1,\"colspan\":1},{\"text\":\"单一\",\"row\":3,\"col\":18,\"rowspan\":1,\"colspan\":1},{\"text\":\"总和\",\"row\":3,\"col\":19,\"rowspan\":1,\"colspan\":1}]}",
+      "answer_source": "new",
+      "changed": true
+    },
+    {
+      "id": "748",
+      "question_type": "thinking",
+      "fingerprint": "1bef3d47f73f4d9a6c7a2d7661c7e9c1a08984dc26d6b993ff890306b1929aa4",
+      "cached": false,
+      "answer": "3894904",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 2,
+              "bbox": [
+                0,
+                0,
+                1000,
+                500
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求计算2021、2020、2019三年NET INCOME合计。第2页为Monster Beverage合并利润表（CONSOLIDATED STATEMENTS OF INCOME），包含这三年的列标题及“NET INCOME”行数据，是定位该指标的主要表格区域。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 2,
+            "bbox": [
+              0,
+              0,
+              1000,
+              500
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求计算2021、2020、2019三年NET INCOME合计。第2页为Monster Beverage合并利润表（CONSOLIDATED STATEMENTS OF INCOME），包含这三年的列标题及“NET INCOME”行数据，是定位该指标的主要表格区域。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              515
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\1bef3d47f73f4d9a6c7a2d7661c7e9c1a08984dc26d6b993ff890306b1929aa4\\crop-01.jpg",
+            "width": 2479,
+            "height": 1807,
+            "sha256": "8b52a59d6e2e7f4c303fe4d714a17f07bbd55da3d4154651baf1886c65baa909"
+          }
+        ],
+        "original_pages": 3
+      },
+      "seconds": 6.5,
+      "attempts": 1,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "json",
+      "submitted_answer": "3894904",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "829",
+      "question_type": "structure",
+      "fingerprint": "f6bc91dd7fc5ad1a652e6b2ad652b3da1f2c087c8c21f0dc3c9fcba1e84291df",
+      "cached": false,
+      "answer": "{\"row_count\":17,\"col_count\":5,\"cells\":[{\"text\":\"id\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"entry_id\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"field_id\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"slug\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"value\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1}]}",
+      "status": "ok",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求恢复表头行结构，表格位于页面顶部，包含完整的列名（id, entry_id, field_id, slug, value），需查看该区域以确认表头内容。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求恢复表头行结构，表格位于页面顶部，包含完整的列名（id, entry_id, field_id, slug, value），需查看该区域以确认表头内容。",
+            "padded_bbox": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\f6bc91dd7fc5ad1a652e6b2ad652b3da1f2c087c8c21f0dc3c9fcba1e84291df\\crop-01.jpg",
+            "width": 475,
+            "height": 528,
+            "sha256": "7c0d04e9082f9a549d7b39fe9d2968fc1e5fac81efed718e06f729ca4f86fdfe"
+          }
+        ],
+        "original_pages": 1
+      },
+      "seconds": 9.422,
+      "attempts": 2,
+      "model_returned": "qwen3.8-flash",
+      "generation_mode": "structure_planned_v2",
+      "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+      "scope_validation": "passed",
+      "submitted_answer": "{\"row_count\":17,\"col_count\":5,\"cells\":[{\"text\":\"id\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"entry_id\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"field_id\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"slug\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"value\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1}]}",
+      "answer_source": "new",
+      "changed": false
+    },
+    {
+      "id": "889",
+      "question_type": "structure",
+      "fingerprint": "96bad7b448060ae14a8adf72eb92137c2e7574cf1ef71bdf054204c78da71bd2",
+      "cached": false,
+      "answer": "",
+      "status": "failed",
+      "crop": {
+        "localization_cached": false,
+        "plan": {
+          "regions": [
+            {
+              "page": 1,
+              "bbox": [
+                0,
+                250,
+                1000,
+                600
+              ],
+              "rotate_clockwise": 0,
+              "reason": "题目要求恢复“Funnel management plan conversion rates”的表头行结构。在提供的图像中，该标题位于表格上方（约y=280处），其下方的多级表头区域（包含列号、列名及子列说明）大致占据y轴300至600的范围。此区域完整包含了所需的表头信息。"
+            }
+          ],
+          "global_only": false,
+          "reason": ""
+        },
+        "views": [
+          {
+            "page": 1,
+            "bbox": [
+              0,
+              250,
+              1000,
+              600
+            ],
+            "rotate_clockwise": 0,
+            "reason": "题目要求恢复“Funnel management plan conversion rates”的表头行结构。在提供的图像中，该标题位于表格上方（约y=280处），其下方的多级表头区域（包含列号、列名及子列说明）大致占据y轴300至600的范围。此区域完整包含了所需的表头信息。",
+            "padded_bbox": [
+              0,
+              235,
+              1000,
+              615
+            ],
+            "image": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\review60_crop_dev\\crops\\96bad7b448060ae14a8adf72eb92137c2e7574cf1ef71bdf054204c78da71bd2\\crop-01.jpg",
+            "width": 839,
+            "height": 144,
+            "sha256": "7c0b1ac0a36c6241c3971fe47789340f1f2678b22319f361a765a1209795546f"
+          }
+        ],
+        "original_pages": 1
+      },
+      "error": "grid_v2 失败：texts 必须与 grid 使用的单元格ID严格对应；grid引用但texts缺少的ID=[]（共0个）；texts声明但grid未使用的ID=['ab', 'ac', 'ad', 'ae', 'af', 'ag', 'ah', 'ai', 'aj', 'ak', 'al', 'am', 'an', 'ao']（共14个）。请依据原图核对缺漏并重新输出完整JSON，确保texts键集合和grid非空ID集合完全一致。",
+      "seconds": 48.812,
+      "attempts": 4,
+      "generation_mode": "structure_planned_v2",
+      "submitted_answer": "{\"row_count\":11,\"col_count\":13,\"cells\":[{\"text\":\"FUNNEL MANAGEMENT PLAN BASED ON INDIVIDUAL CONVERSION RATES\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":13},{\"text\":\"Account Manager\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":6},{\"text\":\"Debaljit Mukherjee\",\"row\":1,\"col\":6,\"rowspan\":1,\"colspan\":7},{\"text\":\"1\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"3\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"4\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"5\",\"row\":2,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"6\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"7\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"8\",\"row\":2,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"9\",\"row\":2,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"10\",\"row\":2,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"11\",\"row\":2,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"12\",\"row\":2,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":12,\"rowspan\":1,\"colspan\":1}]}",
+      "answer_source": "baseline_fallback",
+      "changed": false
+    }
+  ]
+}

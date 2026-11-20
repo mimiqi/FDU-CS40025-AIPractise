@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-754cc480-b6e7-9023-bd45-ff28f86c6a14",
+  "object": "chat.completion",
+  "created": 1794972894,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":5,\"col_count\":9,\"cells\":[{\"text\":\"Predicted\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":8},{\"text\":\"Count\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":2},{\"text\":\"Overall Percent\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":2},{\"text\":\"Row Percent\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":2},{\"text\":\"Column Percent\",\"row\":1,\"col\":7,\"rowspan\":1,\"colspan\":2},{\"text\":\"Actual\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fail\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pass\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fail\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pass\",\"row\":2,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fail\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pass\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fail\",\"row\":2,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pass\",\"row\":2,\"col\":8,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1186,
+    "total_tokens": 1515,
+    "completion_tokens": 329,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 576,
+      "text_tokens": 610
+    },
+    "completion_tokens_details": {
+      "text_tokens": 329
+    }
+  },
+  "_pipeline_stage": "cells"
+}

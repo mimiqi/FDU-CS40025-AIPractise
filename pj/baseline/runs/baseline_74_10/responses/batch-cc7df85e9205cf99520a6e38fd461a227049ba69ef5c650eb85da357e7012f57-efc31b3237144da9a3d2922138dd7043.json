@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "249",
+    "q02": "250",
+    "q03": "251",
+    "q04": "252",
+    "q05": "253",
+    "q06": "254",
+    "q07": "255",
+    "q08": "256",
+    "q09": "257",
+    "q10": "258"
+  },
+  "response": {
+    "id": "chatcmpl-2ac4e993-31df-9476-a0eb-2dc4ca22f565",
+    "object": "chat.completion",
+    "created": 1795087181,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answer\":[\"3\",\"1\",\"\",\"\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Wrong Dose行：1Q2017=3, 2Q2017=1, 3Q2017空, 4Q2017空\"}},\n{\"key\":\"q02\",\"answer\":\"英语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头Baseline/Units/YTD及行标签Target/Wrong Dose等均为英文\"}},\n{\"key\":\"q03\",\"answer\":8,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"列：行标签、Units、Baseline 4Q2016、1Q2017、2Q2017、3Q2017、4Q2017、YTD共8列\"}},\n{\"key\":\"q04\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列为行标签列，左上角单元格为空无表头文字\"}},\n{\"key\":\"q05\",\"answer\":\"YTD\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头YTD\"}},\n{\"key\":\"q06\",\"answer\":11,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total行 Baseline 4Q2016列=11\"}},\n{\"key\":\"q07\",\"answer\":30,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total行 1Q2017列=30\"}},\n{\"key\":\"q08\",\"answer\":12,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total行 2Q2017列=12\"}},\n{\"key\":\"q09\",\"answer\":8,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total行 3Q2017列=8\"}},\n{\"key\":\"q10\",\"answer\":[\"1\",\"51\",\"4\",\"14\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total 4Q2017=1；Total YTD=51；Wrong Patient YTD=4；Procedure Not Followed YTD=14\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4148,
+      "total_tokens": 4644,
+      "completion_tokens": 496,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 202,
+        "text_tokens": 3946
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

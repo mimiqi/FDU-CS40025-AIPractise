@@ -1,0 +1,65 @@
+{
+  "338": {
+    "file": "034.png",
+    "question": "请按表中顺序列出以下字段的答案：手机、电子邮件、入职公司、职级。",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "answer": "[\"13902167523\",\"wangsong@wuyuan.com\",\"重庆因瀚信息技术有限公司\",\"5\"]",
+    "evidence": "同页四个字段按题干顺序读取。电子邮件位于与手机同行的右侧格，裁剪后核对邮箱拼写。公司和职级取各自标签右邻值格。"
+  },
+  "352": {
+    "file": "036.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+    "answer": "项号",
+    "evidence": "沿用同页可见主表列数题的对象。下方商品明细表有横排字段，最左边是项号，上方为报关资料区。"
+  },
+  "353": {
+    "file": "036.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+    "answer": "征免",
+    "evidence": "沿用同页可见主表列数题的对象。下方商品明细表最右边标题是征免。"
+  },
+  "481": {
+    "file": "051.jpg",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "answer": "9",
+    "evidence": "按下方商品明细表计数。逐项读项号、商品编号、商品名称及规格型号、数量及单位、单价/总价/币制、原产国、最终目的国、境内货源地、征免，共9列。"
+  },
+  "482": {
+    "file": "051.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "answer": "项号",
+    "evidence": "下方商品明细表的倾斜表头带左端显示项号。"
+  },
+  "483": {
+    "file": "051.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "answer": "征免",
+    "evidence": "下方商品明细表的倾斜表头带右端显示征免。"
+  },
+  "492": {
+    "file": "052.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "4dc5ea620d7ee114a8962a2d47d658d8768dad86dacc7efa6a8de5a5e53a7c72",
+    "answer": "项号",
+    "evidence": "下方列出两种注塑机的商品明细表第一列标题为项号。"
+  },
+  "493": {
+    "file": "052.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "4dc5ea620d7ee114a8962a2d47d658d8768dad86dacc7efa6a8de5a5e53a7c72",
+    "answer": "征免",
+    "evidence": "下方列出两种注塑机的商品明细表最后一列标题为征免。"
+  },
+  "832": {
+    "file": "086.png",
+    "question": "请从 86.png 的“entry field value table”中提取：entry_id 为 5 的 email_id。",
+    "source_sha256": "2baba321dab82ab7835f74001381dc1f6b73f1262a15f61cf211c0264c89f44c",
+    "answer": "kamboj@yahoo.com",
+    "evidence": "截图中 entry_id 为 5 且字段名为 email_id 的这一行只有一个对应值。裁剪该行已区分末尾 o、j 的原始顺序。"
+  }
+}

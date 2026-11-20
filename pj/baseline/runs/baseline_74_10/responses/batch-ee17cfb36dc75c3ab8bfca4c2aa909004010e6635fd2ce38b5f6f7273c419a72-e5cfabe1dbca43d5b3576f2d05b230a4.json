@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "810",
+    "q02": "811",
+    "q03": "812",
+    "q04": "813",
+    "q05": "814",
+    "q06": "815",
+    "q07": "816",
+    "q08": "817",
+    "q09": "818"
+  },
+  "response": {
+    "id": "chatcmpl-e66781a5-00f8-9191-a13e-6b78d761c76a",
+    "object": "chat.completion",
+    "created": 1795087480,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":\"Formosa\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Ferric Nitrate 行 Vendor 列\"}},{\"key\":\"q02\",\"answer\":4535.26,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"n-Pentane 行 Density 列\"}},{\"key\":\"q03\",\"answer\":250,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Glycol Ether PM 行 Pack size 列\"}},{\"key\":\"q04\",\"answer\":\"LG Chem.\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Zinc Oxide USP 行 Vendor 列\"}},{\"key\":\"q05\",\"answer\":95.91,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Ortho-Dichlorobenzene 行 Viscosity 列\"}},{\"key\":\"q06\",\"answer\":\"April 25, 2017\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Phosphoric Acid 85% 行 Last update 列\"}},{\"key\":\"q07\",\"answer\":4899.3,\"calculations\":[{\"index\":null,\"expression\":\"364.04+4535.26\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Ferric Nitrate Density=364.04; n-Pentane Density=4535.26\"}},{\"key\":\"q08\",\"answer\":\"Stearalkonium Chloride\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Resistance index 列最大值 0.9658，对应 Stearalkonium Chloride（Guar Gum 同为 0.9658）\"}},{\"key\":\"q09\",\"answer\":205,\"calculations\":[{\"index\":null,\"expression\":\"105+100\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Ortho-Dichlorobenzene Pack size=105.00; Ethoxylated Fatty Acid Pack size=100.00\"}}]}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10302,
+      "total_tokens": 10783,
+      "completion_tokens": 481,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 2852,
+        "text_tokens": 7450
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

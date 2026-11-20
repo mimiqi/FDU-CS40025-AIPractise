@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "529",
+    "q02": "530",
+    "q03": "531",
+    "q04": "532",
+    "q05": "533",
+    "q06": "534",
+    "q07": "535",
+    "q08": "536",
+    "q09": "537",
+    "q10": "538"
+  },
+  "response": {
+    "id": "chatcmpl-cfa23bd4-83d2-9775-8708-f5ef4a9d3827",
+    "object": "chat.completion",
+    "created": 1795087322,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"5\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Day2 BP模块:Problem, Day3 BP模块:Product, Day5 BP模块:Business, Day2 BP模块:Solution, Day5 Story|Pitch Deck\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"中文\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"表头及主要内容均为中文，如“机会发现”、“问题验证”等\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": \"7\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最左侧时间列 + Day1至Day6共6列\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最左侧列为时间段（9:30-12:00等），无明确表头文字\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"Day 6\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最右侧列顶部表头为Day 6\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"6\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"表头显示Day 1至Day 6\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"是\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"包含9:30-12:00(上午), 12:00-14:00(中午), 14:00-17:30(下午), 19:00-21:00(晚上)\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"是\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Day 6 9:30-12:00单元格内容为“项目路演”\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": \"是\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Day 3 14:00-17:30包含“MVP AI开发实战”，19:00-21:00包含“MVP开发推进”\"\n    }\n  },\n  {\n    \"key\": \"q10\",\n    \"answer\": [\n      \"是\",\n      \"是\",\n      \"是\",\n      \"22:00\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"自由调整(12:00/17:30行), 评审记录(Day2/4/5晚间), 阶段复盘(21:30行), 最后时间22:00\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6633,
+      "total_tokens": 7494,
+      "completion_tokens": 861,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 2339,
+        "text_tokens": 4294
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

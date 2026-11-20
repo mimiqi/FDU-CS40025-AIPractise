@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-e89dad5e-574d-9ba9-b8ab-74b2468a1f2b",
+  "object": "chat.completion",
+  "created": 1794972790,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":15,\"col_count\":20,\"cells\":[{\"text\":\"合金牌号\",\"row\":0,\"col\":0,\"rowspan\":3,\"colspan\":1},{\"text\":\"名义化学成分\",\"row\":0,\"col\":1,\"rowspan\":3,\"colspan\":1},{\"text\":\"主要成分\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":15},{\"text\":\"杂质，不大于\",\"row\":0,\"col\":17,\"rowspan\":1,\"colspan\":3},{\"text\":\"Ti\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Al\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Si\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"V\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Cr\",\"row\":1,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fe\",\"row\":1,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Cu\",\"row\":1,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"Zr\",\"row\":1,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"Nb\",\"row\":1,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"Mo\",\"row\":1,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"Ru\",\"row\":1,\"col\":12,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pd\",\"row\":1,\"col\":13,\"rowspan\":1,\"colspan\":1},{\"text\":\"Sn\",\"row\":1,\"col\":14,\"rowspan\":1,\"colspan\":1},{\"text\":\"Ta\",\"row\":1,\"col\":15,\"rowspan\":1,\"colspan\":1},{\"text\":\"W\",\"row\":1,\"col\":16,\"rowspan\":1,\"colspan\":1},{\"text\":\"C\",\"row\":1,\"col\":17,\"rowspan\":1,\"colspan\":1},{\"text\":\"N\",\"row\":1,\"col\":18,\"rowspan\":1,\"colspan\":1},{\"text\":\"H\",\"row\":1,\"col\":19,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 8040,
+    "total_tokens": 8561,
+    "completion_tokens": 521,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 6208,
+      "text_tokens": 1832
+    },
+    "completion_tokens_details": {
+      "text_tokens": 521
+    }
+  },
+  "_pipeline_stage": "cells"
+}

@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "790",
+    "q02": "791",
+    "q03": "792",
+    "q04": "793",
+    "q05": "794",
+    "q06": "795",
+    "q07": "796",
+    "q08": "797",
+    "q09": "798"
+  },
+  "response": {
+    "id": "chatcmpl-b7b2b798-2e29-93c2-bb88-3b5c033df186",
+    "object": "chat.completion",
+    "created": 1795087471,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":\"表1-2 分部分项工程量清单及计价表（号清单）\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表格顶部标题行\"}},{\"key\":\"q02\",\"answer\":\"第7页共10页\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"单位工程名称右侧页码标识\"}},{\"key\":\"q03\",\"answer\":\"现浇构件钢筋\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"序号24行，项目名称列\"}},{\"key\":\"q04\",\"answer\":2.238,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"序号24行，工程量列\"}},{\"key\":\"q05\",\"answer\":\"塑料管\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"序号28行，项目名称列\"}},{\"key\":\"q06\",\"answer\":82809,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"污水小计行，合价列\"}},{\"key\":\"q07\",\"answer\":12786,\"calculations\":[{\"index\":null,\"expression\":\"10260+619+1329+578\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"序号24、25、26、27行，合价列分别为10260、619、1329、578\"}},{\"key\":\"q08\",\"answer\":16196,\"calculations\":[{\"index\":null,\"expression\":\"12403+3793\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"污水小计行，人工费12403，机械费3793\"}},{\"key\":\"q09\",\"answer\":\"污水\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"序号27与28之间，项目名称列的分组小计行\"}}]}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6797,
+      "total_tokens": 7240,
+      "completion_tokens": 443,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 884,
+        "text_tokens": 5913
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

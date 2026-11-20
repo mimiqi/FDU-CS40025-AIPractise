@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-c66f9d9c-c20a-965e-ae85-fe9c586630cc",
+  "object": "chat.completion",
+  "created": 1794972556,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":10,\"col_count\":6,\"cells\":[{\"text\":\"类别\",\"row\":0,\"col\":0,\"rowspan\":3,\"colspan\":1},{\"text\":\"期末余额\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":5},{\"text\":\"账面余额\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":2},{\"text\":\"坏账准备\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":2},{\"text\":\"账面价值\",\"row\":1,\"col\":5,\"rowspan\":2,\"colspan\":1},{\"text\":\"单项计提坏账准备的应收账款\",\"row\":3,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"按组合计提坏账准备的应收账款\",\"row\":4,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"其中：信用风险特征组合\",\"row\":5,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"合计\",\"row\":6,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"类别\",\"row\":7,\"col\":0,\"rowspan\":3,\"colspan\":1},{\"text\":\"期初余额\",\"row\":7,\"col\":1,\"rowspan\":1,\"colspan\":5}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 7213,
+    "total_tokens": 7492,
+    "completion_tokens": 279,
+    "prompt_tokens_details": {
+      "cached_tokens": 6912,
+      "image_tokens": 6208,
+      "text_tokens": 1005
+    },
+    "completion_tokens_details": {
+      "text_tokens": 279
+    }
+  },
+  "_pipeline_stage": "cells"
+}

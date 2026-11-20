@@ -1,0 +1,14 @@
+{
+  "id": "649",
+  "question_type": "structure",
+  "fingerprint": "8c43cb0d05126371fc057e582c84285db77f16f2e0348146d0fa6cc45051eb0b",
+  "cached": false,
+  "answer": "{\"row_count\":12,\"col_count\":10,\"cells\":[{\"text\":\"Model\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"Before Perturb\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":5},{\"text\":\"After Perturb\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":4},{\"text\":\"dev\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"test\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"testsimple\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"testcomplex\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"testsmall\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"test\",\"row\":1,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"testsimple\",\"row\":1,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"testcomplex\",\"row\":1,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"testsmall\",\"row\":1,\"col\":9,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 8.938,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned_v2",
+  "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+  "scope_validation": "passed"
+}

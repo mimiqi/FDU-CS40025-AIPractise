@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "179",
+    "q02": "180",
+    "q03": "181",
+    "q04": "182",
+    "q05": "183",
+    "q06": "184",
+    "q07": "185",
+    "q08": "186",
+    "q09": "187",
+    "q10": "188"
+  },
+  "response": {
+    "id": "chatcmpl-bb6e24f1-c1e8-9b0d-8907-523a15d4d014",
+    "object": "chat.completion",
+    "created": 1795087141,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"2.1. Santechnikos įtaisai\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"页面顶部主区域标题：2.1.Santechnikos jtaisai\"}},{\"key\":\"q02\",\"answer\":\"立陶宛语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头及内容文字如 Gaminių pogrupis, Vandens srautas, Virtuvės čiaupai 均为立陶宛语\"}},{\"key\":\"q03\",\"answer\":3,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"左侧子表列结构：Nr. | Gaminių pogrupis | Vandens srautas [l/min.]，共3列\"}},{\"key\":\"q04\",\"answer\":\"Nr.\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"左侧子表最左列表头：Nr.\"}},{\"key\":\"q05\",\"answer\":\"Vandens srautas [l/min.]\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"左侧子表最右列表头：Vandens srautas [l/min.]\"}},{\"key\":\"q06\",\"answer\":\"Virtuvės čiaupai\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"左上子表(1. Maksimalus...)第1行 Gaminių pogrupis 列：Virtuves Ciaupai\"}},{\"key\":\"q07\",\"answer\":8.0,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"左上子表第1行 Vandens srautas 列：8,0\"}},{\"key\":\"q08\",\"answer\":\"Virtuvės kriauklės čiaupai Be srauto ribojimo įtaiso\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"右上子表(1. Maksimalus...)第1行 Gaminių pogrupis 列：Virtuvės kriaukles ciaupai Be srauto ribojimo jtaiso\"}},{\"key\":\"q09\",\"answer\":6.0,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"右上子表第1行 Vandens srautas 列：6,0\"}},{\"key\":\"q10\",\"answer\":[\"Virtuvės kriauklės čiaupai\",2.0,\"l/min.\",3],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"左下子表(2. Mažiausias...)第1行：Virtuves kriaukles Ciaupai / 2,0；单位 l/min.；可见子表共3个\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6617,
+      "total_tokens": 7193,
+      "completion_tokens": 576,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 496,
+        "text_tokens": 6121
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

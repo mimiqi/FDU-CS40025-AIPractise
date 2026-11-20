@@ -1,0 +1,282 @@
+{
+  "8": {
+    "file": "002.pdf",
+    "question": "列出所有非流动资产的上期末金额",
+    "source_sha256": "eb85f9bfa5695951f24e7a7d6505cc00a9f3ece8dfa97c85d08d2e3d17c75165",
+    "answer": "[\"\",\"\",\"\",\"17663778.06\",\"\",\"\",\"24132677.69\",\"908086512.30\",\"26653628.18\",\"\",\"\",\"3907669.91\",\"105814633.66\",\"\",\"135604327.01\",\"3531360.81\",\"25088416.69\",\"161613200.00\"]",
+    "evidence": "第1页非流动资产的18个项目按原表顺序读取上期期末余额，空格占位。十个非空金额合计1412096204.31，与小计一致。"
+  },
+  "11": {
+    "file": "002.pdf",
+    "question": "非流动资产有几项",
+    "source_sha256": "eb85f9bfa5695951f24e7a7d6505cc00a9f3ece8dfa97c85d08d2e3d17c75165",
+    "answer": "18",
+    "evidence": "第1页非流动资产分段从债权投资到其他非流动资产共18项。"
+  },
+  "12": {
+    "file": "002.pdf",
+    "question": "流动负债有几项",
+    "source_sha256": "eb85f9bfa5695951f24e7a7d6505cc00a9f3ece8dfa97c85d08d2e3d17c75165",
+    "answer": "13",
+    "evidence": "第2页流动负债分段从短期借款到其他流动负债共13项。"
+  },
+  "13": {
+    "file": "002.pdf",
+    "question": "应收账款+应收票据+应收款项融资+其他应收款项 本期合计金额",
+    "source_sha256": "eb85f9bfa5695951f24e7a7d6505cc00a9f3ece8dfa97c85d08d2e3d17c75165",
+    "answer": "200037797.59",
+    "evidence": "期末列应收账款168038519.79，其他应收款31999277.80，另两项为空。合计200037797.59。"
+  },
+  "21": {
+    "file": "005.pdf",
+    "question": "上年末，本年初和本年末，未分配利润各是多少？",
+    "source_sha256": "0830211f3616de82c9c517a3d47d8c0b3d8027ff4e6910912c781e4a4dff2607",
+    "answer": "[\"407166999.88\",\"407166999.88\",\"452817690.44\"]",
+    "evidence": "第1页本期金额表的未分配利润列，三个行位依次为407166999.88、407166999.88、452817690.44。第2页是上期金额表。"
+  },
+  "30": {
+    "file": "006.pdf",
+    "question": "应收账款表，2年以内账款，本期变动是多少？",
+    "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+    "answer": "-18037722.89",
+    "evidence": "第1页账龄表取1年以内与1－2年两档。期末合计175083428.50，期初合计193121151.39，按期末减期初。"
+  },
+  "31": {
+    "file": "006.pdf",
+    "question": "应收账款表，3年以内账款，本期变动是多少？",
+    "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+    "answer": "-18099563.84",
+    "evidence": "两年以内的两个档位再加2－3年一档。期末合计180403845.24，期初合计198503409.08，按期末减期初。"
+  },
+  "57": {
+    "file": "007.pdf",
+    "question": "固定资产情况表中账面原值期末余额按资产类别列出。",
+    "source_sha256": "9b406186166cb81c1b57492688a0aa7ff70ebbf60d1d7fc568f85750fee6d189",
+    "answer": "[\"311640136.81\",\"1502429632.12\",\"802815549.18\",\"33551089.51\",\"24711347.91\"]",
+    "evidence": "第2页账面原值末行，在合计之前按顺序读取五个资产类别。"
+  },
+  "58": {
+    "file": "007.pdf",
+    "question": "固定资产情况表本期购置的各分类资产金额是多少？",
+    "source_sha256": "9b406186166cb81c1b57492688a0aa7ff70ebbf60d1d7fc568f85750fee6d189",
+    "answer": "[\"\",\"\",\"81371.67\",\"1876349.13\",\"1767848.19\"]",
+    "evidence": "第2页购置行，前两列为空，其余三列为81371.67、1876349.13、1767848.19，合计3725568.99。"
+  },
+  "60": {
+    "file": "008.pdf",
+    "question": "关联租赁情况表中出租方有哪些？",
+    "source_sha256": "1eeeb909d9c40cd01ecf254a91cca2ac8aece711442b1ba6439888e1b4a56201",
+    "answer": "[\"新疆东方环宇投资（集团）有限公司\",\"昌吉环宅世纪城房地产开发有限公司\",\"昌吉市德声房地产经纪有限公司\"]",
+    "evidence": "三个出租方按关联租赁情况表的首列顺序。名称带物业服务的公司出现在上方另一表。"
+  },
+  "61": {
+    "file": "008.pdf",
+    "question": "关联租赁情况表中租赁资产种类是什么？",
+    "source_sha256": "1eeeb909d9c40cd01ecf254a91cca2ac8aece711442b1ba6439888e1b4a56201",
+    "answer": "[\"房屋\"]",
+    "evidence": "租赁资产种类列三行均为纵向排字的房屋，唯一种类。"
+  },
+  "123": {
+    "file": "013.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "answer": "Notes",
+    "evidence": "规格表最右标题 Notes。上方 Each 属于物品条带。"
+  },
+  "124": {
+    "file": "013.jpg",
+    "question": "请提取“设备名称”对应的值。",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "answer": "Air condition 2 ton",
+    "evidence": "黄色 Item Name 区原文 Air condition 2 ton。"
+  },
+  "128": {
+    "file": "013.jpg",
+    "question": "请按表中顺序列出以下字段的答案：电源、过滤网、室内机颜色、保修。",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "answer": "[\"AC≥(220)V/(50)Hz\",\"Available\",\"\",\"Compressor (5) Year. Other parts: ≥(2) Year\"]",
+    "evidence": "按 Rated voltage、Filter、Warranty 标签读值。颜色字段无值，保留空位。"
+  },
+  "174": {
+    "file": "018.jpg",
+    "question": "请提取“Teatro principal 消耗”对应的值。",
+    "source_sha256": "2bc1ed3bd2ca10b4eb66dc4b032fab40406d74a0a4a00e6394a983d29e81a53a",
+    "answer": "10200",
+    "evidence": "年度消耗表 Consumo 列中 Teatro Principal 为10.200升，点为千位分隔。"
+  },
+  "175": {
+    "file": "018.jpg",
+    "question": "请提取“Casa Consistorial 消耗”对应的值。",
+    "source_sha256": "2bc1ed3bd2ca10b4eb66dc4b032fab40406d74a0a4a00e6394a983d29e81a53a",
+    "answer": "16000",
+    "evidence": "年度消耗表 Consumo 列中 Casa Consistorial 为16.000升，点为千位分隔。"
+  },
+  "176": {
+    "file": "018.jpg",
+    "question": "请提取“Nuevas oficinas 消耗”对应的值。",
+    "source_sha256": "2bc1ed3bd2ca10b4eb66dc4b032fab40406d74a0a4a00e6394a983d29e81a53a",
+    "answer": "10000",
+    "evidence": "年度消耗表 Consumo 列中 Nuevas oficinas 为10.000升，点为千位分隔。"
+  },
+  "197": {
+    "file": "020.png",
+    "question": "请提取“2015-16 Expenses from own-source income”对应的值。",
+    "source_sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+    "answer": "2169",
+    "evidence": "2015-16年度与自有收入行 Revenues from independent sources 交叉值2169。21075是项目合计。"
+  },
+  "240": {
+    "file": "025.png",
+    "question": "住宅客户中，Inland 地区选择“Never”的比例是多少？",
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "answer": "36%",
+    "evidence": "住宅Inland与Never交叉为36，频率表以百分比表示。"
+  },
+  "244": {
+    "file": "025.png",
+    "question": "不考虑 Sample Size，住宅客户 Total 列中比例最高的选项是什么？比例是多少？",
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "answer": "[\"Never\",\"33%\"]",
+    "evidence": "住宅Total的Never行标33，高于该列其余频率或状态。"
+  },
+  "247": {
+    "file": "025.png",
+    "question": "所有样本量，总计是多少？",
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "answer": "597",
+    "evidence": "住宅Total297与小型商业Total300相加为597。"
+  },
+  "248": {
+    "file": "025.png",
+    "question": "在小型商业客户 Total 列中，找出比例低于10%的所有频率选项。",
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "answer": "[\"Once every two years\",\"Once every three years\",\"Once every four years or less frequently\",\"Don't know/Refused\"]",
+    "evidence": "商业Total列这四行读取6、2、5、4。样本量和n/a没有对应比例。"
+  },
+  "398": {
+    "file": "040.png",
+    "question": "请按表中顺序列出以下字段的答案：Current smoker control percent、Current smoker case percent、Age mean control、Age mean case。",
+    "source_sha256": "124d566b9d565eb12dee940adeae0001c51864da37f708913352122b488362f8",
+    "answer": "[\"14.1\",\"18.0\",\"54.5\",\"55.1\"]",
+    "evidence": "Current smoker 两个百分比为14.1、18.0。下方 Age Mean 在 Control、Case 为54.5、55.1。"
+  },
+  "436": {
+    "file": "045.jpg",
+    "question": "请提取“PubTabNet TabStructNet TEDS”对应的值。",
+    "source_sha256": "2945e4cc694935c8e6c433ba75972c1f63555e1185702fb949f28f3977e902cd",
+    "answer": "90.1",
+    "evidence": "PubTabNet 第一条 TabStructNet 的最右 TEDS 为90.10。"
+  },
+  "438": {
+    "file": "045.jpg",
+    "question": "请按表中顺序列出以下字段的答案：PubTabNet VAST TEDS、PubTabNet TSRFormer S-TEDS、训练数据集类型之一、表中分组数量。",
+    "source_sha256": "2945e4cc694935c8e6c433ba75972c1f63555e1185702fb949f28f3977e902cd",
+    "answer": "[96.31,97.5,\"PTN\",2]",
+    "evidence": "PubTabNet 下 VAST TEDS 96.31、TSRFormer S-TEDS 97.50。数据集包含 PTN，上下各为一组。"
+  },
+  "518": {
+    "file": "054.jpg",
+    "question": "请按表中顺序列出以下字段的答案：Carbohydrates 125g、Proteins 100g、Proteins 125g、Salt 100g。",
+    "source_sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+    "answer": "[\"4,4 g\",\"12 g\",\"14 g\",\"0,11 g\"]",
+    "evidence": "Koolhydraten/Glucides 在125g列为4,4g，两列蛋白质为12g和14g，盐在100g列为0,11g。"
+  },
+  "667": {
+    "file": "069.pdf",
+    "question": "请找出表中 VP 最高的模型。",
+    "source_sha256": "c768e1c1d84f899604e06b2e441889cae6fd9d161dfdb15258a7fb601327c035",
+    "answer": "TAPASLARGE",
+    "evidence": "Table 1 最右 VP 列 TAPAS LARGE 15.1%最高，BASE为14.0%，BASE inter为14.3%。"
+  },
+  "700": {
+    "file": "073.pdf",
+    "question": "请从 73.pdf 的“表2（续）”中一共分析了多少种材料",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "answer": "13",
+    "evidence": "第1页目标表逐格 OCR，牌号 TB5 至 TB17 共13条。表头和表内脚注另列。"
+  },
+  "727": {
+    "file": "075.jpg",
+    "question": "请计算 Total Founders 在 Exit 列的金额。",
+    "source_sha256": "17b1fbbe6b59043ab97825e560a689ab3c5419e643c276c2e94bcb04076212f5",
+    "answer": "9000000",
+    "evidence": "Exit 列两位创始人的6750000和2250000之和为9000000，符合 Total Founders 原表值。"
+  },
+  "773": {
+    "file": "080.png",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2016 Total Assets。",
+    "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+    "answer": "295951",
+    "evidence": "Balance Sheet 的 Total Assets 在2016列为295951。"
+  },
+  "776": {
+    "file": "080.png",
+    "question": "请计算 2017 Revenue 减 2017 COGS。",
+    "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+    "answer": "99736",
+    "evidence": "2017的 Revenue 158311 减 COGS 58575，同列 Gross Profit 为99736。"
+  },
+  "777": {
+    "file": "080.png",
+    "question": "请计算 2013 Closing Cash Balance 与 2012 Closing Cash Balance 的差值。",
+    "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+    "answer": "13239",
+    "evidence": "Closing Cash Balance 的2013列181210减2012列167971。"
+  },
+  "871": {
+    "file": "090.png",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：Row 3-5 中黄色纵向合并区域显示的文本。",
+    "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+    "answer": "RowSpan=\"3\" ColumnSpan=\"2\"",
+    "evidence": "中上方浅黄色合并格内两行依次为 RowSpan=\"3\" 和 ColumnSpan=\"2\"。"
+  },
+  "873": {
+    "file": "090.png",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：Row 7 蓝色区域显示的文本。",
+    "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+    "answer": "ColumnSpan=\"2\"",
+    "evidence": "Row 7 蓝色合并格有 ColumnSpan=\"2\"，最左边另为行标签。"
+  },
+  "874": {
+    "file": "090.png",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：Row 8 灰色区域显示的文本。",
+    "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+    "answer": "ColumnSpan=\"2\"",
+    "evidence": "Row 8 灰色合并格有 ColumnSpan=\"2\"。"
+  },
+  "875": {
+    "file": "090.png",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：可见总行数。",
+    "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+    "answer": "8",
+    "evidence": "有独立边框的表从 Row 1 到 Row 8，Excel 界面空行属于表外。"
+  },
+  "878": {
+    "file": "090.png",
+    "question": "请计算 Row 1、Row 7、Row 8 中标注 ColumnSpan=\"2\" 的区域数量。",
+    "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+    "answer": "4",
+    "evidence": "Row 1 两个独立绿色格有标注，Row 7 蓝格和 Row 8 灰格各一。"
+  },
+  "890": {
+    "file": "092.jpg",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：Account Manager。",
+    "source_sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+    "answer": "Debajit Mukherjee",
+    "evidence": "顶部 Account Manager 对应大合并格显示 Debajit Mukherjee。"
+  },
+  "893": {
+    "file": "092.jpg",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：Rework 行 Contracts Required。",
+    "source_sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+    "answer": "32",
+    "evidence": "Rework 与第3项 NO. OF CONTRACTS REQUIRED 相交为32。"
+  },
+  "895": {
+    "file": "092.jpg",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：Individual Best Average 的 Proposal to Orderbook Ratio。",
+    "source_sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+    "answer": "84%",
+    "evidence": "Individual Best Average 行在第8项 Proposal to Orderbook Ratio 为84%，79%是第5项。"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "820",
+    "q02": "821",
+    "q03": "822",
+    "q04": "823",
+    "q05": "824",
+    "q06": "825",
+    "q07": "826",
+    "q08": "827",
+    "q09": "828"
+  },
+  "response": {
+    "id": "chatcmpl-4c45ce7a-eedb-9a7a-a0b7-e95d3453b07f",
+    "object": "chat.completion",
+    "created": 1795087484,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"Warning\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"DowDuPont 汇总行 Status=Warning\"}},{\"key\":\"q02\",\"answer\":244.97,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"DowDuPont 汇总行 Planned MT=244.97\"}},{\"key\":\"q03\",\"answer\":61.67,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Ammonium Persulfate Produced MT=61.67\"}},{\"key\":\"q04\",\"answer\":\"Warning\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Caustic Potash Status=Warning\"}},{\"key\":\"q05\",\"answer\":11026.43,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Formosa 汇总行 Sold Total M$=11026.43\"}},{\"key\":\"q06\",\"answer\":\"Risk\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"LG Chem. 汇总行 Status=Risk\"}},{\"key\":\"q07\",\"answer\":36.49,\"calculations\":[{\"index\":null,\"expression\":\"281.46-244.97\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"DowDuPont Produced 281.46 - Planned 244.97\"}},{\"key\":\"q08\",\"answer\":33761.56,\"calculations\":[{\"index\":null,\"expression\":\"15712.75+18048.81\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Formosa Sold Europe 15712.75 + Sold Asia 18048.81\"}},{\"key\":\"q09\",\"answer\":\"DowDuPont\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Planned: DowDuPont 244.97 > LG Chem. 212.62 > Formosa 191.89\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9317,
+      "total_tokens": 9791,
+      "completion_tokens": 474,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 2852,
+        "text_tokens": 6465
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "229",
+    "q02": "230",
+    "q03": "231",
+    "q04": "232",
+    "q05": "233",
+    "q06": "234",
+    "q07": "235",
+    "q08": "236",
+    "q09": "237",
+    "q10": "238"
+  },
+  "response": {
+    "id": "chatcmpl-ca347980-add0-9e2b-b64c-c51cd619fbbe",
+    "object": "chat.completion",
+    "created": 1795087174,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"Services Performed\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"左上角主表标题 Services Performed\"}},\n{\"key\":\"q02\",\"answer\":\"英语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头 Residential Customers / Small Commercial Customers 及行标签均为英文\"}},\n{\"key\":\"q03\",\"answer\":7,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"列：Services Performed + Inland/Mild/Total(Residential) + Inland/Mild/Total(Small Commercial) = 7\"}},\n{\"key\":\"q04\",\"answer\":\"Services Performed\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头 Services Performed\"}},\n{\"key\":\"q05\",\"answer\":\"Total\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列为 Small Commercial Customers 下的 Total\"}},\n{\"key\":\"q06\",\"answer\":236,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Sample Size 行 × Residential Inland 列 = 236\"}},\n{\"key\":\"q07\",\"answer\":65,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Sample Size 行 × Small Commercial Mild 列 = 65\"}},\n{\"key\":\"q08\",\"answer\":\"51%\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Routine tune up and maintenance 行 × Residential Total 列 = 51%\"}},\n{\"key\":\"q09\",\"answer\":61,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Routine tune up and maintenance 行 × Small Commercial Mild 列 = 61%\"}},\n{\"key\":\"q10\",\"answer\":[\"20\",\"2\",\"n/a\",2],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Have never had equipment serviced 行 Residential Inland=20；Don't recall last time equipment was serviced 行 Residential Total=2；Frequency once every two years 行不存在→空；主分区 Residential Customers 与 Small Commercial Customers 共2个\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3961,
+      "total_tokens": 4437,
+      "completion_tokens": 476,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 170,
+        "text_tokens": 3791
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

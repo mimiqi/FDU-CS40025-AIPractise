@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "109",
+    "q02": "110",
+    "q03": "111",
+    "q04": "112",
+    "q05": "113",
+    "q06": "114",
+    "q07": "115",
+    "q08": "116",
+    "q09": "117",
+    "q10": "118"
+  },
+  "response": {
+    "id": "chatcmpl-7cbc0594-b566-9743-b708-ae4d8d1d029b",
+    "object": "chat.completion",
+    "created": 1795087096,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":\"(B) Co-Scholastic Achievement :\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"页面上方主区域标题 (B) Co-Scholastic Achievement\"}},{\"key\":\"q02\",\"answer\":\"英语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头与内容均为英文，如 Representing National/SGFI in Sports and Games、Attach copy of certificate\"}},{\"key\":\"q03\",\"answer\":3,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Co-Scholastic 主表纵向分隔：序号列、项目描述列、证书要求列，共3列\"}},{\"key\":\"q04\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"主表最左列为无表头的序号列（1-9）\"}},{\"key\":\"q05\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"主表最右列无表头，单元格内容为 Attach copy of certificate\"}},{\"key\":\"q06\",\"answer\":\"Representing National/SGFI in Sports and Games\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第1行体育项目：Representing National/SGFI in Sports and Games\"}},{\"key\":\"q07\",\"answer\":\"Attach copy of certificate\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"各行右列统一为 Attach copy of certificate\"}},{\"key\":\"q08\",\"answer\":\"NCC 'C' / 'B' / 'A' Certificate\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第4行 NCC 'C'/'B'/'A' Certificate\"}},{\"key\":\"q09\",\"answer\":\"Art/Music/Literature\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第7、8行 Certificate of performance ... in Art/Music/Literature at National level / State Level\"}},{\"key\":\"q10\",\"answer\":[\"3\",\"Maths, Physics, Chemistry\",\"History, Geography\",\"是\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"数学表 Ist/IInd/IIIrd Year 三阶段；科学表科目 Chemistry/Biology/Zoology 对应 Maths 表 Maths/Physics/Chemistry；社科表 History/Geography；年份下再分 Subject Offered 与 %age of Marks obtained 为多级表头\"}}]}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6333,
+      "total_tokens": 6851,
+      "completion_tokens": 518,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 496,
+        "text_tokens": 5837
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

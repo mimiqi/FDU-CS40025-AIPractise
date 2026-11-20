@@ -1,0 +1,415 @@
+{
+  "baseline_score": 81.7,
+  "baseline_sha256": "738b80e8e7f4d0bab7dc6b7a4893975ca304355d51782bbd296ee4cd83656c69",
+  "previous_scope_trial_score": 81.3,
+  "independent_answers_sha256": "0ef9617299e2650d891143172bd6817ec2d6c051800957e5a07106b86bd1175d",
+  "api_requests": 0,
+  "counts": {
+    "same_value": 22,
+    "representation_only": 8,
+    "ambiguous": 5,
+    "candidate_correction": 1
+  },
+  "supplemental_checks": [
+    {
+      "id": "19",
+      "file": "003.pdf",
+      "source_sha256": "be5874f100e8690b553159a1eaaf9a60371436d9fe0efaaa64a12f2b8c960d7c",
+      "evidence": "003.pdf 第1页只列营业总收入和附注36索引，原图无分项，未用会计常识覆盖。",
+      "decision": "preserve_baseline"
+    },
+    {
+      "id": "42",
+      "file": "006.pdf",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "evidence": "006.pdf 第2页第3和第4节分别为单项计提和按组合计提。",
+      "decision": "preserve_baseline"
+    },
+    {
+      "id": "44",
+      "file": "006.pdf",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "evidence": "006.pdf 第2页第3节单位名称列的四个主体完整列出。",
+      "decision": "preserve_baseline"
+    },
+    {
+      "id": "56",
+      "file": "007.pdf",
+      "source_sha256": "9b406186166cb81c1b57492688a0aa7ff70ebbf60d1d7fc568f85750fee6d189",
+      "evidence": "007.pdf 第2页表头有五种资产类别，另有项目与合计字段。",
+      "decision": "preserve_baseline"
+    },
+    {
+      "id": "60",
+      "file": "008.pdf",
+      "source_sha256": "1eeeb909d9c40cd01ecf254a91cca2ac8aece711442b1ba6439888e1b4a56201",
+      "evidence": "008.pdf 第1页关联租赁情况表含三行出租方和一个合计行。",
+      "decision": "preserve_baseline"
+    },
+    {
+      "id": "157",
+      "file": "016.jpg",
+      "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+      "evidence": "016.jpg Item 1.22 的 Material 行为 Copper。",
+      "decision": "preserve_baseline"
+    },
+    {
+      "id": "158",
+      "file": "016.jpg",
+      "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+      "evidence": "016.jpg 的九件套行用 pieces，页尾印有编号和页码，两个产品标题和内容与底稿各字段相符。",
+      "decision": "preserve_baseline"
+    },
+    {
+      "id": "243",
+      "file": "025.png",
+      "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+      "evidence": "025.png 的住宅 Total 仅年一次 15% 和 Never 33% 达到阈值。",
+      "decision": "preserve_baseline"
+    },
+    {
+      "id": "245",
+      "file": "025.png",
+      "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+      "evidence": "025.png 的住宅 Total 在每两年和每三年两行均为 10%。",
+      "decision": "preserve_baseline"
+    },
+    {
+      "id": "597",
+      "file": "062.pdf",
+      "source_sha256": "c057c53f4b9d73e25132da6704a03e58a1c932d0eb645da6bf3e47c8a631b210",
+      "evidence": "062.pdf Table 13 指令遵循 DS% 中只有 Lyrics 低于 30%，为 26.67%。",
+      "decision": "preserve_baseline"
+    }
+  ],
+  "changes": [
+    "248"
+  ],
+  "corrections_sha256": "39e8fc9f89ff62a64d168403a80075ca12f03e4c5edfe8c6dadc5ad1326c1e75",
+  "results": [
+    {
+      "id": "7",
+      "type": "extract",
+      "file": "002.pdf",
+      "before": "[\"95250987.68\",\"\",\"\",\"\",\"881323.23\",\"\",\"\",\"\",\"15401527.35\",\"10540766.93\",\"\"]",
+      "independent": "[95250987.68,\"\",\"\",\"\",881323.23,\"\",\"\",\"\",15401527.35,10540766.93,\"\"]",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "8",
+      "type": "extract",
+      "file": "002.pdf",
+      "before": "[\"\",\"\",\"\",\"17663778.06\",\"\",\"\",\"24132677.69\",\"908086512.30\",\"26653628.18\",\"\",\"\",\"3907669.91\",\"105814633.66\",\"\",\"135604327.01\",\"3531360.81\",\"25088416.69\",\"161613200.00\"]",
+      "independent": "[\"\",\"\",\"\",17663778.06,\"\",\"\",24132677.69,908086512.3,26653628.18,\"\",\"\",3907669.91,105814633.66,\"\",135604327.01,3531360.81,25088416.69,161613200]",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "11",
+      "type": "thinking",
+      "file": "002.pdf",
+      "before": "18",
+      "independent": "18",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "100",
+      "type": "extract",
+      "file": "011.jpg",
+      "before": "中文/英文",
+      "independent": "中英双语",
+      "decision": "representation_only",
+      "reason": "中文/英文和中英双语指同一语言组合。"
+    },
+    {
+      "id": "101",
+      "type": "thinking",
+      "file": "011.jpg",
+      "before": "6",
+      "independent": "6",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "108",
+      "type": "thinking",
+      "file": "011.jpg",
+      "before": "[\"双语/全英文Chinese or English\",\"生命科学技术学院School of Life Sciences and Biotechnology\",\"概率统计Probability and Statistics\",\"韦朝春\"]",
+      "independent": "[\"双语/全英文 Chinese or English\",\"生命科学技术学院 School of Life Sciences and Biotechnology\",\"概率统计 Probability and Statistics\",\"韦朝春\"]",
+      "decision": "representation_only",
+      "reason": "三个中英文连接处增加空格，四个字段内容一致。"
+    },
+    {
+      "id": "120",
+      "type": "extract",
+      "file": "013.jpg",
+      "before": "English",
+      "independent": "英语",
+      "decision": "representation_only",
+      "reason": "English 和英语指同一语言。"
+    },
+    {
+      "id": "123",
+      "type": "extract",
+      "file": "013.jpg",
+      "before": "Notes",
+      "independent": "Notes",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "124",
+      "type": "extract",
+      "file": "013.jpg",
+      "before": "Air condition 2 ton",
+      "independent": "Air condition 2 ton",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "152",
+      "type": "extract",
+      "file": "016.jpg",
+      "before": "Component & Specification",
+      "independent": "Item No:",
+      "decision": "ambiguous",
+      "reason": "上半截断表、商品元数据和规格明细有各自的左端字段。"
+    },
+    {
+      "id": "154",
+      "type": "extract",
+      "file": "016.jpg",
+      "before": "Photoelectric effect apparatus with solar cell",
+      "independent": "Photoelectric effect apparatus with solar cell",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "156",
+      "type": "extract",
+      "file": "016.jpg",
+      "before": "Banana plugs, Flexible leads, Double (PVC) covered.",
+      "independent": "(25) cm long (red, black, and yellow); (50) cm long (red, black, and green); (100) cm long (red, black, and blue)",
+      "decision": "ambiguous",
+      "reason": "Leads Set 合并行的三条构造说明与 set of (9) pieces consist of 三条长度配色同时存在。题干未写九件套，原答案有直接相邻字段支持。"
+    },
+    {
+      "id": "218",
+      "type": "thinking",
+      "file": "022.png",
+      "before": "[\"2806\",\"6485\",\"5735\",3]",
+      "independent": "[2806,6485,5735,5]",
+      "decision": "ambiguous",
+      "reason": "五个年度标题都有 estimate，但只有三个明确为 Forward estimate。"
+    },
+    {
+      "id": "240",
+      "type": "extract",
+      "file": "025.png",
+      "before": "36%",
+      "independent": "36%",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "246",
+      "type": "extract",
+      "file": "025.png",
+      "before": "小型商业客户",
+      "independent": "小型商业客户",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "248",
+      "type": "thinking",
+      "file": "025.png",
+      "before": "[\"Once every two years\",\"Once every three years\",\"Once every four years or less frequently\",\"Don't know/Refused\"]",
+      "independent": "[\"Once every two years\",\"Once every three years\",\"Once every four years or less frequently\"]",
+      "decision": "candidate_correction",
+      "reason": "先按题干限定实际频率，再筛比例低于10%。原答案的 Don’t know/Refused 为未表明频率的应答状态；6%、2%、5% 三项均保留。历史复核按该列四条低于阈值的比例行取值，保存在原快照。"
+    },
+    {
+      "id": "314",
+      "type": "extract",
+      "file": "032.jpg",
+      "before": "江风",
+      "independent": "江风",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "328",
+      "type": "thinking",
+      "file": "033.jpg",
+      "before": "[\"46768.6㎡\",\"116.03㎡\",\"2077年08月31日止\",\"纵向\"]",
+      "independent": "[\"46768.6m²\",\"116.03m²\",\"2077年08月31日止\",\"纵向\"]",
+      "decision": "representation_only",
+      "reason": "㎡ 与 m² 是同一面积单位，数值和其他字段一致。"
+    },
+    {
+      "id": "469",
+      "type": "extract",
+      "file": "049.jpg",
+      "before": "商品名称",
+      "independent": "NIKE SB COACHES 樱花粉 男女教练夹克",
+      "decision": "ambiguous",
+      "reason": "首行左格是字段名，右格是商品名称。问题使用标题一词，存在两种读法。"
+    },
+    {
+      "id": "477",
+      "type": "extract",
+      "file": "049.jpg",
+      "before": "印尼829509-678",
+      "independent": "印尼 829509 -678",
+      "decision": "representation_only",
+      "reason": "两者均是同一产地及商品编号，空格位置不同。"
+    },
+    {
+      "id": "479",
+      "type": "extract",
+      "file": "051.jpg",
+      "before": "项号,商品编号,商品名称及规格型号,数量及单位,单价/总价/币制,原产国（地区）,最终目的国（地区）,境内货源地,征免",
+      "independent": "项号、商品编号、商品名称及规格型号、数量及单位、单价/总价/币制、原产国（地区）、最终目的国（地区）、境内货源地、征免",
+      "decision": "representation_only",
+      "reason": "九个字段按同一顺序排列，分隔符不同。"
+    },
+    {
+      "id": "481",
+      "type": "extract",
+      "file": "051.jpg",
+      "before": "9",
+      "independent": "9",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "482",
+      "type": "extract",
+      "file": "051.jpg",
+      "before": "项号",
+      "independent": "项号",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "521",
+      "type": "extract",
+      "file": "055.jpg",
+      "before": "13",
+      "independent": "13",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "557",
+      "type": "thinking",
+      "file": "058.pdf",
+      "before": "DeepSeek-V4-Pro Base",
+      "independent": "DeepSeek-V4-Pro-Base",
+      "decision": "representation_only",
+      "reason": "两个写法都指 Table 1 的 DeepSeek-V4-Pro Base 模型。"
+    },
+    {
+      "id": "580",
+      "type": "extract",
+      "file": "061.pdf",
+      "before": "[\"Subtotal (小计)\",\"1349\",\"879\",\"436\",\"34\",\"65.16\",\"32.32\",\"2.52\"]",
+      "independent": "[\"Subtotal (小计)\",1349,879,436,34,65.16,32.32,2.52]",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "598",
+      "type": "thinking",
+      "file": "062.pdf",
+      "before": "591",
+      "independent": "591",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "604",
+      "type": "extract",
+      "file": "063.pdf",
+      "before": "1504",
+      "independent": "1504",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "606",
+      "type": "thinking",
+      "file": "063.pdf",
+      "before": "2940",
+      "independent": "2940",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "607",
+      "type": "thinking",
+      "file": "063.pdf",
+      "before": "Lambrechtbos B (SA)",
+      "independent": "Lambrechtbos B (SA)",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "701",
+      "type": "extract",
+      "file": "073.pdf",
+      "before": "1.6～2.2",
+      "independent": "1.6～2.2",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "702",
+      "type": "extract",
+      "file": "073.pdf",
+      "before": "TB8",
+      "independent": "TB8",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "705",
+      "type": "extract",
+      "file": "073.pdf",
+      "before": "8",
+      "independent": "8",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "788",
+      "type": "thinking",
+      "file": "081.png",
+      "before": "XYZ Public School XII",
+      "independent": "XYZ Public School，XII",
+      "decision": "representation_only",
+      "reason": "同一学校及同一班级，独立答案多一个分隔符。"
+    },
+    {
+      "id": "859",
+      "type": "thinking",
+      "file": "089.png",
+      "before": "10",
+      "independent": "10",
+      "decision": "same_value",
+      "reason": "按原题格式规范化后相同。"
+    },
+    {
+      "id": "861",
+      "type": "extract",
+      "file": "089.png",
+      "before": "3",
+      "independent": "2",
+      "decision": "ambiguous",
+      "reason": "上方窄小编号 2 是橙黄，编号 3 在紧邻下方的亮黄色长条，题干未定义色块尺度与色名。"
+    }
+  ]
+}

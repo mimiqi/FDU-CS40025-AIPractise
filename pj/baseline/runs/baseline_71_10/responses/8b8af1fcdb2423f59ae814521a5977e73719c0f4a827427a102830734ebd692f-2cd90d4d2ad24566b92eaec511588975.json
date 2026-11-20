@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-31a9777a-a41e-9ab2-ac00-05a296c7478c",
+  "object": "chat.completion",
+  "created": 1794972810,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":26,\"col_count\":2,\"header_rows\":2,\"row_labels\":[\"Income Statement:\",\"Revenue: Year 1\",\"(+) Online Courses: $ 900\",\"(+) Resume/CV Editing and Coaching: 100\",\"Total Revenue: 1,000\",\"Cost of Goods Sold (COGS):\",\"(-) Online Courses: (50)\",\"(-) Resume/CV Editing and Coaching: (50)\",\"Total Cost of Goods Sold (COGS): (100)\",\"Gross Profit:\",\"Online Courses: 850\",\"Resume/CV Editing and Coaching: 50\",\"Total Gross Profit: 900\",\"Gross Margin %: 90.0%\",\"Operating Expenses:\",\"(-) Sales & Marketing: (300)\",\"(-) Research & Development: (250)\",\"(-) General & Administrative: (150)\",\"Total Operating Expenses: (700)\",\"Operating Income: 200\",\"Operating Margin: 20.0%\",\"(+) Other Income / (-) Expenses: -\",\"(+) Interest Income / (-) Expense: -\",\"Pre-Tax Income: 200\",\"(-) Income Taxes: (50)\",\"Net Income (Profit After Taxes): $ 150\",\"Net Income Margin: 15.0%\"],\"column_labels\":[\"项目描述\",\"金额\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1750,
+    "total_tokens": 2046,
+    "completion_tokens": 296,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 1410,
+      "text_tokens": 340
+    },
+    "completion_tokens_details": {
+      "text_tokens": 296
+    }
+  },
+  "_pipeline_stage": "plan"
+}

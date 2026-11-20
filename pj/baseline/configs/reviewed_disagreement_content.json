@@ -1,0 +1,44 @@
+{
+  "143": {
+    "file": "015.jpg",
+    "question": "该表可见主表最右侧的表头或字段名是什么？",
+    "source_sha256": "a33cb360c998f2b055bb5e03caa281bec62395c23ecb1019d4f41b8fe2e77717",
+    "answer": "Component & Specification",
+    "evidence": "015.jpg 的 Circular Coil、Conical Conductor、Electric Fan 三个规格表均在上方使用跨列的 Component & Specification。旧值 Input 是圆形线圈的数据行名称，位于左边。"
+  },
+  "148": {
+    "file": "015.jpg",
+    "question": "请按表中顺序列出以下字段的答案：电风扇颜色、表格所在页码、圆形线圈表包含规格区、电风扇表包含 Specifications 区。",
+    "source_sha256": "a33cb360c998f2b055bb5e03caa281bec62395c23ecb1019d4f41b8fe2e77717",
+    "answer": "[\"\",37,\"是\",\"是\"]",
+    "evidence": "015.jpg 页脚印有 Page 37 of 81。Circular Coil 和 Electric Fan 的表内都有 Component & Specification；原图没有给出电风扇的颜色。"
+  },
+  "153": {
+    "file": "016.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "answer": "Component & Specification",
+    "evidence": "016.jpg 中 Photoelectric effect apparatus 和 Leads Set 两个完整表的上方均有跨列的 Component & Specification。顶部 (4) mm socket with working values. 是上一物品 Socket 行的内容。"
+  },
+  "358": {
+    "file": "036.jpg",
+    "question": "请按表中顺序列出以下字段的答案：是否横向拍摄、是否含金额列、是否含订单号字段、是否含明细行。",
+    "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+    "answer": "[\"是\",\"是\",\"否\",\"是\"]",
+    "evidence": "036.jpg 转正后宽1957高1035像素，横向展示。可见单价、总价/币制和 LED LAMP 明细；沿用订单号字段的原判断。"
+  },
+  "529": {
+    "file": "056.png",
+    "question": "包含蓝色标签的模块一共有多少个？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "6",
+    "evidence": "056.png 的活动区有六个蓝色标签：Day 2 上午 Problem、Day 3 上午 Product、Day 5 上午 Business、Day 2 下午 Problem 和 Solution、Day 5 下午 Story | Pitch Deck。浅蓝底色连通区域复得六个。"
+  },
+  "685": {
+    "file": "071.pdf",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：表格左侧竖排标题。",
+    "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+    "answer": "表1 工业纯钛、α型和近α型钛及钛合金牌号和化学成分",
+    "evidence": "071.pdf 第1页原方向下，左侧表框外竖排标题为“表1 工业纯钛、α型和近α型钛及钛合金牌号和化学成分”。合金牌号是表框内的第一列字段。"
+  }
+}

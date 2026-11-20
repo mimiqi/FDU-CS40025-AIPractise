@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-9c11e54b-94f2-970f-92f9-4d0451ae3114",
+  "object": "chat.completion",
+  "created": 1794972821,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":2,\"col_count\":4,\"texts\":{\"a\":\"\",\"b\":\"2021\",\"c\":\"2020\",\"d\":\"2019\"},\"grid\":[[\"a\",\"b\",\"c\",\"d\"],[\"a\",null,null,null]]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9652,
+    "total_tokens": 9709,
+    "completion_tokens": 57,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 9114,
+      "text_tokens": 538
+    },
+    "completion_tokens_details": {
+      "text_tokens": 57
+    }
+  },
+  "_pipeline_stage": "grid"
+}

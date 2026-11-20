@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-654b16eb-e3d0-9ce6-90b4-3dd4ff45f0bf",
+  "object": "chat.completion",
+  "created": 1794972903,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":10,\"col_count\":13,\"header_rows\":4,\"row_labels\":[\"Account Manager | <select>\",\"Financial Year | <select>\",\"FUNNEL MANAGEMENT PLAN BASED ON INDIVIDUAL CONVERSION RATES\",\"Account Manager | 1 | 2 | 3 | 4 | 5 | # | 7 | 8 | 9 | 10 | 11 | 12\",\"ANNUAL TARGET | AVG CONTRACT VALUE (CURRENT AVG VALUE) | NO. OF CONTRACTS REQUIRED | TOTAL MEETINGS TO BE DONE PER MONTH | DISCUSSION TO PROPOSAL CONVERSION RATIO (CURRENT RATIO) | # PROPOSALS TO BE GENERATED PER MONTH | PIPELINE VALUE PER MONTH | PROPOSAL TO ORDERBOOK (CURRENT RATIO) | # CONTRACTS GENERATED PER MONTH | ORDER BOOK VALUE GENERATED PER MONTH | AVG TARGET PER MONTH | SHORTFALL / SURPLUS\",\"ANNUAL\",\"DATA FROM | TARGET SHEET | APRIL TO JAN CONTRACT AVG | STEP 1 / STEP 2 | ACCOUNT MANAGEMENT PLAN | YTD DAILY ACTIVITY REPORT (PROPOSAL / DISCUSSION %) | STEP 4 * STEP 5 | STEP 6 * STEP 2 | YTD DAILY ACTIVITY REPORT (PROPOSAL / BUSINESS GENERATED %) | STEP 6 * STEP 8 | STEP 9 * STEP 2 | STEP 1 / 12 | STEP 10- STEP 11\",\"2016-17 | 16000000 | 214500 | 75 | 19 | 13% | 2 | 535113 | 42% | 1.05 | 224426 | 1333333 | -1108907\",\"Rework | 16000000 | 500000 | 32 | 30 | 25% | 8 | 3750000 | 90% | 6.75 | 3375000 | 1333333 | 2041667\",\"City Average | | 416260 | | | 32% | | | 71% | | | | \",\"India Average | | 541281 | | | 29% | | | 63% | | | | \",\"Individual Best Average | | 1510630 | | | 79% | | | 84% | | | | \"],\"column_labels\":[\"Row Label / Account Manager\",\"Column 1: ANNUAL TARGET\",\"Column 2: AVG CONTRACT VALUE (CURRENT AVG VALUE)\",\"Column 3: NO. OF CONTRACTS REQUIRED\",\"Column 4: TOTAL MEETINGS TO BE DONE PER MONTH\",\"Column 5: DISCUSSION TO PROPOSAL CONVERSION RATIO (CURRENT RATIO)\",\"Column 6: # PROPOSALS TO BE GENERATED PER MONTH\",\"Column 7: PIPELINE VALUE PER MONTH\",\"Column 8: PROPOSAL TO ORDERBOOK (CURRENT RATIO)\",\"Column 9: # CONTRACTS GENERATED PER MONTH\",\"Column 10: ORDER BOOK VALUE GENERATED PER MONTH\",\"Column 11: AVG TARGET PER MONTH\",\"Column 12: SHORTFALL / SURPLUS\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 660,
+    "total_tokens": 1393,
+    "completion_tokens": 733,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 314,
+      "text_tokens": 346
+    },
+    "completion_tokens_details": {
+      "text_tokens": 733
+    }
+  },
+  "_pipeline_stage": "plan"
+}

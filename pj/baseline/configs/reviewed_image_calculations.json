@@ -1,0 +1,247 @@
+{
+  "792": {
+    "file": "082.png",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号24的项目名称。",
+    "source_sha256": "ef5c65fc77a02daead8fbf856d5f5664535a55d4dbb64515dbd89e538ad71bee",
+    "answer": "现浇构件钢筋",
+    "evidence": "第 7 页工程量清单的序号 24，项目名称为现浇构件钢筋。右侧 HRB400 是项目特征。"
+  },
+  "793": {
+    "file": "082.png",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号24的工程量。",
+    "source_sha256": "ef5c65fc77a02daead8fbf856d5f5664535a55d4dbb64515dbd89e538ad71bee",
+    "answer": "2.238",
+    "evidence": "第 7 页序号 24 所在行的工程量列为 2.238，计量单位为 t。"
+  },
+  "794": {
+    "file": "082.png",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号28的项目名称。",
+    "source_sha256": "ef5c65fc77a02daead8fbf856d5f5664535a55d4dbb64515dbd89e538ad71bee",
+    "answer": "塑料管",
+    "evidence": "第 7 页污水分组的序号 28，项目名称列为塑料管。"
+  },
+  "795": {
+    "file": "082.png",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：污水小计行的合价。",
+    "source_sha256": "ef5c65fc77a02daead8fbf856d5f5664535a55d4dbb64515dbd89e538ad71bee",
+    "answer": "82809",
+    "evidence": "第 7 页污水分组小计行的合价为 82809。"
+  },
+  "796": {
+    "file": "082.png",
+    "question": "请计算序号24、25、26、27 四行合价合计。",
+    "source_sha256": "ef5c65fc77a02daead8fbf856d5f5664535a55d4dbb64515dbd89e538ad71bee",
+    "answer": "12786",
+    "evidence": "第 7 页序号 24 至 27 对应合价 10260、619、1329、578，相加为 12786。"
+  },
+  "797": {
+    "file": "082.png",
+    "question": "请计算污水小计行人工费与机械费之和。",
+    "source_sha256": "ef5c65fc77a02daead8fbf856d5f5664535a55d4dbb64515dbd89e538ad71bee",
+    "answer": "16196",
+    "evidence": "第 7 页污水小计行，人工费 12403、机械费 3793，相加为 16196。"
+  },
+  "798": {
+    "file": "082.png",
+    "question": "请找出显示在名称列中作为分组小计的类别名称。",
+    "source_sha256": "ef5c65fc77a02daead8fbf856d5f5664535a55d4dbb64515dbd89e538ad71bee",
+    "answer": "污水",
+    "evidence": "第 7 页项目名称列在序号 27 与 28 之间有一行分组小计，名称为污水。"
+  },
+  "808": {
+    "file": "083.png",
+    "question": "请找出 %age 最高的表单名称。",
+    "source_sha256": "2d3b32ae900621eb61e53d4bf6e8dcd82dd7bf92c621e1d190405ab673e47a06",
+    "answer": "Breast pathology",
+    "evidence": "原图网格的 %age 列五个表单数据依次为 0.53、0.01、0.26、0.13、0.34。最大值 0.53 对应 Breast pathology，Total 与分组标题不参与比较。"
+  },
+  "821": {
+    "file": "085.png",
+    "question": "请从 85.png 的“Production and distribution”中提取：DowDuPont 汇总行 Planned。",
+    "source_sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+    "answer": "244.97",
+    "evidence": "第一条粗体 DowDuPont 汇总行，在 Planned 列读取 244.97。"
+  },
+  "822": {
+    "file": "085.png",
+    "question": "请从 85.png 的“Production and distribution”中提取：Ammonium Persulfate 的 Produced。",
+    "source_sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+    "answer": "61.67",
+    "evidence": "DowDuPont 下的 Ammonium Persulfate 行，Produced 列为 61.67。"
+  },
+  "824": {
+    "file": "085.png",
+    "question": "请从 85.png 的“Production and distribution”中提取：Formosa 汇总行 Sold Total。",
+    "source_sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+    "answer": "11026.43",
+    "evidence": "Formosa 粗体汇总行最右 Sold, Total 列印着 11026.43，保留原表总值。"
+  },
+  "826": {
+    "file": "085.png",
+    "question": "请计算 DowDuPont 汇总行 Produced 减 Planned。",
+    "source_sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+    "answer": "36.49",
+    "evidence": "DowDuPont 汇总行的 Produced 281.46 减 Planned 244.97，得到 36.49。"
+  },
+  "827": {
+    "file": "085.png",
+    "question": "请计算 Formosa 汇总行 Sold Europe 与 Sold Asia 合计。",
+    "source_sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+    "answer": "33761.56",
+    "evidence": "Formosa 汇总行 Sold, Europe 15712.75 与 Sold, Asia 18048.81 相加为 33761.56。"
+  },
+  "828": {
+    "file": "085.png",
+    "question": "请找出可见汇总行中 Planned 最大的生产商。",
+    "source_sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+    "answer": "DowDuPont",
+    "evidence": "可见顶层生产商 DowDuPont、Formosa、LG Chem. 的 Planned 分别为 244.97、191.89、212.62。最大值为 DowDuPont。"
+  },
+  "840": {
+    "file": "087.png",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Apple 在 Data1-Recall 的值。",
+    "source_sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+    "answer": "0.91",
+    "evidence": "转正后的列标签 Data1-Recall 与 Apple 行交叉格 [134,110,162,134] 印有 0.91。"
+  },
+  "841": {
+    "file": "087.png",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Banana 在 Data2-Orig-Precision 的值。",
+    "source_sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+    "answer": "0.86",
+    "evidence": "转正后的列标签 Data2-Orig-Precision 与 Banana 行交叉格 [273,259,302,282] 印有 0.86。"
+  },
+  "842": {
+    "file": "087.png",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Grapes 在 Data2-Exp3-Recall 的值。",
+    "source_sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+    "answer": "0.28",
+    "evidence": "转正后的列标签 Data2-Exp3-Recall 与 Grapes 行交叉格 [552,408,581,431] 印有 0.28。"
+  },
+  "843": {
+    "file": "087.png",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Mango 在 Data2-Orig-Precision 的值。",
+    "source_sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+    "answer": "0.87",
+    "evidence": "转正后的列标签 Data2-Orig-Precision 与 Mango 行交叉格 [273,556,301,579] 印有 0.87。"
+  },
+  "844": {
+    "file": "087.png",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Orange 在 Data1-F1 的值。",
+    "source_sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+    "answer": "0.18",
+    "evidence": "转正后的列标签 Data1-F1 与 Orange 行交叉格 [205,705,233,728] 印有 0.18。"
+  },
+  "845": {
+    "file": "087.png",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Apple 在 Data2-Exp4-F1 的值。",
+    "source_sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+    "answer": "0.87",
+    "evidence": "转正后的列标签 Data2-Exp4-F1 与 Apple 行交叉格 [831,110,858,134] 印有 0.87。"
+  },
+  "846": {
+    "file": "087.png",
+    "question": "请计算 Apple 的 Data1-Precision 与 Data1-Recall 的平均值。",
+    "source_sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+    "answer": "0.76",
+    "evidence": "Apple 的 Data1-Precision 0.61 与 Data1-Recall 0.91 的均值为 0.76。"
+  },
+  "847": {
+    "file": "087.png",
+    "question": "请找出 Data1-F1 最低的水果。",
+    "source_sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+    "answer": "Orange",
+    "evidence": "按 Apple、Banana、Grapes、Mango、Orange 顺序读出的 Data1-F1 分别为 0.71、0.36、0.76、0.45、0.18，最小值对应 Orange。"
+  },
+  "848": {
+    "file": "087.png",
+    "question": "请计算 Banana 在前三个 Data2-Orig 指标的平均值，保留两位小数。",
+    "source_sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+    "answer": "0.73",
+    "evidence": "Banana 的前三个 Data2-Orig 指标 Precision、Recall、F1 为 0.86、0.81、0.53，均值四舍五入至两位小数为 0.73。"
+  },
+  "860": {
+    "file": "089.png",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：最上方左侧红色合并块编号。",
+    "source_sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+    "answer": "1",
+    "evidence": "彩图左上角红色纵向合并块内印有编号 1。"
+  },
+  "862": {
+    "file": "089.png",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：紫色大块内黄色小块编号。",
+    "source_sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+    "answer": "[\"9\",\"10\"]",
+    "evidence": "中部左侧紫色区域右下有两个标号的黄色小块，上为 9、下为 10。"
+  },
+  "863": {
+    "file": "089.png",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：底部绿色横条编号。",
+    "source_sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+    "answer": "18",
+    "evidence": "最底部横贯图像的绿色合并区域内的编号为 18。"
+  },
+  "864": {
+    "file": "089.png",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：中部红色大块编号。",
+    "source_sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+    "answer": "8",
+    "evidence": "图像中部大面积红色合并块的可见编号为 8。"
+  },
+  "865": {
+    "file": "089.png",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：蓝色大块编号。",
+    "source_sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+    "answer": "13",
+    "evidence": "下半部左侧深蓝色大块中印有编号 13。"
+  },
+  "866": {
+    "file": "089.png",
+    "question": "请计算紫色区域内黄色编号 9 和 10 的和。",
+    "source_sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+    "answer": "19",
+    "evidence": "中部紫色区域边缘的黄色小块编号 9 与 10 相加为 19。"
+  },
+  "867": {
+    "file": "089.png",
+    "question": "请计算所有绿色块编号 4、11、18 的和。",
+    "source_sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+    "answer": "33",
+    "evidence": "图中印有数字的绿色块为 4、11、18，相加为 33。"
+  },
+  "868": {
+    "file": "089.png",
+    "question": "请按从上到下列出最左列可见编号。",
+    "source_sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+    "answer": "[\"1\",\"4\",\"5\",\"6\",\"7\",\"11\",\"12\",\"13\",\"17\",\"18\"]",
+    "evidence": "沿最左列从上到下读出可见号码；12、13 位于覆盖最左列的横向合并区域。"
+  },
+  "872": {
+    "file": "090.png",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：Row 6-8 左侧黄色纵向合并区域显示的文本。",
+    "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+    "answer": "RowSpan=\"5\"",
+    "evidence": "原图 Row 6 到 Row 8 左侧可见的黄色纵向块位于 B 列，打印文本为 RowSpan=\"5\"。"
+  },
+  "877": {
+    "file": "090.png",
+    "question": "请判断是否存在同时跨行和跨列的合并单元格。",
+    "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+    "answer": "是",
+    "evidence": "Row 2 至 Row 4 的 C–D 区域纵跨三行、横跨两列。右侧 E–F 区域也同时跨行跨列。"
+  },
+  "887": {
+    "file": "091.png",
+    "question": "请计算预测正确的 Count 合计。",
+    "source_sha256": "ae4e289b65f0969ae5c4cbce53a5360efe815855946186dbc107d573867e5be0",
+    "answer": "69",
+    "evidence": "原图混淆矩阵 Count 部分的正确预测对应 Fail/Fail 的 34 与 Pass/Pass 的 35，合计 69。"
+  },
+  "888": {
+    "file": "091.png",
+    "question": "请计算 Actual Fail 行 Count 的 Pass 占该行总数的百分比，保留一位小数。",
+    "source_sha256": "ae4e289b65f0969ae5c4cbce53a5360efe815855946186dbc107d573867e5be0",
+    "answer": "20.9%",
+    "evidence": "在 Actual Fail 行，Count 两格为 34 和 9。Pass 的 9 占该行 43 的 20.9302…%，保留一位小数为 20.9%。"
+  }
+}

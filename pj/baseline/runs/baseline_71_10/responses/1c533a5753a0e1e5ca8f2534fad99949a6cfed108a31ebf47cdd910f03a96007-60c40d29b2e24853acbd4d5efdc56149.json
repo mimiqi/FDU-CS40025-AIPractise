@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-8e4bc40f-2f71-9abe-a785-7472c67ba73d",
+  "object": "chat.completion",
+  "created": 1794972667,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":14,\"col_count\":6,\"header_rows\":1,\"row_labels\":[\"关键财务与估值指标 2022 2023 2024E 2025E 2026E\",\"每股收益 0.50 0.67 0.50 0.58 0.63\",\"每股红利 0.52 0.43 0.45 0.52 0.56\",\"每股净资产 3.38 3.66 3.39 3.45 3.51\",\"ROIC 14% 19% 17% 23% 26%\",\"ROE 15% 18% 15% 17% 18%\",\"毛利率 43% 44% 44% 45% 45%\",\"EBIT Margin 19% 19% 15% 17% 17%\",\"EBITDA Margin 25% 25% 17% 19% 19%\",\"收入增长 -8% 16% -2% 8% 8%\",\"净利润增长率 -13% 37% -19% 15% 9%\",\"资产负债率 55% 52% 54% 56% 57%\",\"息率 9.0% 7.7% 8.7% 10.0% 10.9%\",\"P/E 11.3 8.4 11.3 9.8 9.0\",\"P/B 1.7 1.5 1.7 1.6 1.6\",\"EV/EBITDA 9.1 7.9 12.7 11.3 10.8\"],\"column_labels\":[\"指标名称\",\"2022年数据\",\"2023年数据\",\"2024E预测数据\",\"2025E预测数据\",\"2026E预测数据\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3447,
+    "total_tokens": 3920,
+    "completion_tokens": 473,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 343
+    },
+    "completion_tokens_details": {
+      "text_tokens": 473
+    }
+  },
+  "_pipeline_stage": "plan"
+}

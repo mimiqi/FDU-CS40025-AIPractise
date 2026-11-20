@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "880",
+    "q02": "881",
+    "q03": "882",
+    "q04": "883",
+    "q05": "884",
+    "q06": "885",
+    "q07": "886",
+    "q08": "887",
+    "q09": "888"
+  },
+  "response": {
+    "id": "chatcmpl-1ed75344-388c-989a-9a80-feb63cfe7850",
+    "object": "chat.completion",
+    "created": 1795087512,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\":[{\"key\":\"q01\",\"answer\":34,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Actual Fail 行 Count Fail 列 = 34\"}},{\"key\":\"q02\",\"answer\":9,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Actual Fail 行 Count Pass 列 = 9\"}},{\"key\":\"q03\",\"answer\":6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Actual Pass 行 Count Fail 列 = 6\"}},{\"key\":\"q04\",\"answer\":35,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Actual Pass 行 Count Pass 列 = 35\"}},{\"key\":\"q05\",\"answer\":85.4,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Actual Pass 行 Row Percent Pass 列 = 85.4%\"}},{\"key\":\"q06\",\"answer\":85.0,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Actual Fail 行 Column Percent Fail 列 = 85.0%\"}},{\"key\":\"q07\",\"answer\":84,\"calculations\":[{\"index\":null,\"expression\":\"34+9+6+35\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Count 四格 34,9,6,35\"}},{\"key\":\"q08\",\"answer\":69,\"calculations\":[{\"index\":null,\"expression\":\"34+35\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"对角线 Actual Fail/Predicted Fail=34, Actual Pass/Predicted Pass=35\"}},{\"key\":\"q09\",\"answer\":\"20.9%\",\"calculations\":[{\"index\":null,\"expression\":\"9/(34+9)*100\",\"decimals\":1,\"suffix\":\"%\"}],\"evidence\":{\"page\":1,\"anchor\":\"Actual Fail 行 Count Pass=9, 行总数=34+9=43\"}}]}]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3466,
+      "total_tokens": 3915,
+      "completion_tokens": 449,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 576,
+        "text_tokens": 2890
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

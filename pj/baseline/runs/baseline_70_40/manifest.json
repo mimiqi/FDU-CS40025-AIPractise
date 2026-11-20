@@ -1,0 +1,35 @@
+{
+  "kind": "baseline_snapshot",
+  "score": 70.4,
+  "score_source": "reported by user; no per-question labels",
+  "created_at_utc": "2026-11-18T03:07:50.723227+00:00",
+  "origin": "runs/full",
+  "files_sha256": {
+    "run_report.json": "c7515339eb3a5aaf2b9bcd2c99817afb434f85e75108f736a7bffed5b9ed52cb",
+    "submission.xlsx": "f657b98b9945cbec96c8b57099618d12dcac3533e7dede8c8dd83ef5a5acc3b7",
+    "source/baseline.py": "02853433e2973d1c5704e48ec80810789dd9dc3f422ad068c436c7a9ba7eef4a",
+    "source/manage.py": "228b15275c9914dea11e88a23770c2775bf8b1917069f473f49120bdc73540f8",
+    "source/offline_check.py": "00d9ebb3d676890174c15431d0a9e49198021f6a9faafa96a959288f4415dbc1",
+    "source/README.md": "188a98309c262b6ee2dfc755ab0790e6d5627a00711f02403d6ab14af31b4c8c",
+    "source/requirements.txt": "0c6bb25f8d2c1d697b5818a801840bfada35b675b85adbd80436661e70ab6480",
+    "source/run.ps1": "820bd73c207ddb34efde26e5e7aef2096e3aae9a84509708f2ac058053e2cda7",
+    "source/UPSTREAM.md": "19b85f760f194da94e944a076bc0188b69087d15b566dcf044a59472bb1c6513",
+    "source/configs/downloaded_data_fixes.json": "0f8b04523549bc3807abcf66ddbdfc7da9e6b65415a16a1e03b1a4f30424e79a",
+    "source/tableqa/cloud.py": "1c3da14b79842e167393d294b58aa31e8331ed1eec7f2e47b95c72925a2be075",
+    "source/tableqa/documents.py": "785a8f6bf4f41ef4e7f429cfd2c919cc32b34e9fb9193d416dcc4e46187ed97d",
+    "source/tableqa/pipeline.py": "60714b2454b4cd100de760ba2ed25761acb6a28431accdbb621e19829823c904",
+    "source/tableqa/prompts.py": "f277abd46b175be4048bab72b4aadaf4e99df7f428ce47c04c25fb5878e3b3ae",
+    "source/tableqa/recovery.py": "05fae2c2dbf4a4a60c3b28fa3126762e075c005df2eaf8718b8643e175809cce",
+    "source/tableqa/schema.py": "71915d37e480627ca860fc229625283cfcfadb66b2c10e91553accdb0236838b",
+    "source/tableqa/xlsxio.py": "63e69164d8e02a5974257a00cec2ca66c6ce1412dd0f38d1e559bf23b8a58aaf",
+    "source/tableqa/__init__.py": "5de135f8c0d44f928392c79171f72f980d878b131007aeee6b7c690e5d316c7e",
+    "source/tests/test_local_entry.py": "66d0da1b1f0121374d8eeeea204d299c50f3c89caee9b0d63f0800d60e7b6328",
+    "source/tests/test_windows_launcher.py": "a78b2485aca20242611cd586523ea021931a4e747046b5ca1e22f2fb1aeddd59"
+  },
+  "excluded": [
+    ".env",
+    ".venv",
+    "API credentials"
+  ],
+  "note": "Original model answers and pre-round-1 source. Do not overwrite."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-1dd65372-f042-974a-838c-d49fc45acde7",
+  "object": "chat.completion",
+  "created": 1794982201,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"texts\":{\"a\":\"Common Stock\",\"b\":\"Investor Rounds\",\"c\":\"Exit\",\"d\":\"Founders' Shares\",\"e\":\"Stock Options\",\"f\":\"Round 1\",\"g\":\"Round 2\",\"h\":\"$20,000,000 Multiple\",\"i\":\"Shares\",\"j\":\"%\",\"k\":\"Shares\",\"l\":\"%\",\"m\":\"$\",\"n\":\"Shares\",\"o\":\"%\",\"p\":\"$\",\"q\":\"Shares\",\"r\":\"%\",\"s\":\"$\",\"t\":\"\"},\"grid\":[{\"row\":0,\"cells\":[\"a\",null,null,\"b\",null,\"c\"]},{\"row\":1,\"cells\":[null,\"d\",null,\"e\",null,\"f\",null,\"g\",null,\"h\",null]},{\"row\":2,\"cells\":[null,\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\"]}]}\n}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1699,
+    "total_tokens": 1890,
+    "completion_tokens": 191,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 842,
+      "text_tokens": 857
+    },
+    "completion_tokens_details": {
+      "text_tokens": 191
+    }
+  },
+  "_pipeline_stage": "grid_v2"
+}

@@ -1,0 +1,35 @@
+{
+  "row_count": 20,
+  "col_count": 6,
+  "header_rows": 3,
+  "row_labels": [
+    "Common Stock / Investor Rounds / Exit",
+    "Founders' Shares / Stock Options / Round 1 / Round 2 / $20,000,000 Multiple",
+    "Shares / % / Shares / % / $ / Shares / % / $ / Shares / %",
+    "Common",
+    "Founders",
+    "Founder 1",
+    "Founder 2",
+    "Total Founders",
+    "Stock Options",
+    "",
+    "Total Common",
+    "Investor Rounds",
+    "Round 1",
+    "Total Round 1",
+    "Round 2",
+    "Total Round 2",
+    "Total Investor Rounds",
+    "Total",
+    "Pre-money Valuation",
+    "Post-money Valuation"
+  ],
+  "column_labels": [
+    "Row Labels",
+    "Founders' Shares",
+    "Stock Options",
+    "Round 1",
+    "Round 2",
+    "Exit"
+  ]
+}

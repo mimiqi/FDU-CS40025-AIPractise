@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "339",
+    "q02": "340",
+    "q03": "341",
+    "q04": "342",
+    "q05": "343",
+    "q06": "344",
+    "q07": "345",
+    "q08": "346",
+    "q09": "347",
+    "q10": "348"
+  },
+  "response": {
+    "id": "chatcmpl-d93bae56-61c6-94a1-b0b8-c19959c753e2",
+    "object": "chat.completion",
+    "created": 1795087228,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"Quarkdown\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Quarkdown列：Concise and readable✅、Full document control✅、Scripting✅、Book/article export✅、Presentation export✅、Static site export✅、Docs/wiki export✅，全部支持\"}},{\"key\":\"q02\",\"answer\":\"English\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头与行名均为英文：Quarkdown/LaTeX/Typst/AsciiDoc/MDX；Concise and readable等\"}},{\"key\":\"q03\",\"answer\":6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"列：字段名列+Quarkdown+LaTeX+Typst+AsciiDoc+MDX=6\"}},{\"key\":\"q04\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头单元格为空（无文字）\"}},{\"key\":\"q05\",\"answer\":\"MDX\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头 MDX (x≈907-954)\"}},{\"key\":\"q06\",\"answer\":4,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Concise and readable行：Quarkdown✅ Typst✅ AsciiDoc✅ MDX✅，LaTeX❌，支持数4\"}},{\"key\":\"q07\",\"answer\":[\"AsciiDoc\",\"MDX\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Full document control行：AsciiDoc❌(x≈985)、MDX❌(x≈1170)\"}},{\"key\":\"q08\",\"answer\":\"Partial\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Scripting行×LaTeX列=Partial (x≈453-508,y≈382)\"}},{\"key\":\"q09\",\"answer\":\"Experimental\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Static site export行×Typst列=Experimental (x≈573-682,y≈623)\"}},{\"key\":\"q10\",\"answer\":[\"Third-party\",\"HTML, PDF, TXT\",\"HTML, PDF, ePub\",\"HTML\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Book/article export×MDX=Third-party；Targets行 Quarkdown=HTML, PDF, TXT；AsciiDoc=HTML, PDF, ePub；MDX=HTML\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3539,
+      "total_tokens": 4078,
+      "completion_tokens": 539,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 842,
+        "text_tokens": 2697
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

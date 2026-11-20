@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-ed356ac1-5de7-945a-8441-f8f0064ecc16",
+  "object": "chat.completion",
+  "created": 1794972843,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":10,\"col_count\":7,\"header_rows\":3,\"row_labels\":[\"The Error Rate on Different Forms\",\"Form name | A | B | Total fields (X = A × B) | Fields with errors (Y) | Error rate' (Y/X) × 100 (%)\",\"High Risk Errors\",\"Breast pathology | 48 | 733 | 35,184 | 188 | 0.0053 | 0.53\",\"Clinical follow-up | 15 | 1,115 | 16,725 | 2 | 0.0001 | 0.01\",\"Patient consent | 11 | 379 | 4,169 | 11 | 0.0026 | 0.26\",\"Low Risk Errors\",\"Demographics | 20 | 348 | 6,960 | 9 | 0.0013 | 0.13\",\"Specimen accession | 28 | 667 | 18,676 | 63 | 0.0034 | 0.34\",\"Total | 122 | 3,242 | 81,714 | 273 | 0.0033 | 0.33\"],\"column_labels\":[\"Form name\",\"A\",\"B\",\"Total fields (X = A × B)\",\"Fields with errors (Y)\",\"Error rate' (Y/X) × 100 (%) - X/Y\",\"Error rate' (Y/X) × 100 (%) - %age\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 617,
+    "total_tokens": 986,
+    "completion_tokens": 369,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 272,
+      "text_tokens": 345
+    },
+    "completion_tokens_details": {
+      "text_tokens": 369
+    }
+  },
+  "_pipeline_stage": "plan"
+}

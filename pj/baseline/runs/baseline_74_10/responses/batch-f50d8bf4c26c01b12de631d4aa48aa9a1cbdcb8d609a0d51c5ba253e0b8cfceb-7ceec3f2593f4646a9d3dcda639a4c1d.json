@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "690",
+    "q02": "691",
+    "q03": "692",
+    "q04": "693",
+    "q05": "694",
+    "q06": "695",
+    "q07": "696",
+    "q08": "697",
+    "q09": "698"
+  },
+  "response": {
+    "id": "chatcmpl-14a0be18-055f-9e67-8e57-473d1697f10b",
+    "object": "chat.completion",
+    "created": 1795087415,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":2,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"文档共提供第1页和第2页\"}},{\"key\":\"q02\",\"answer\":\"GB/T 3620.1—2016\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第1页右上角标准号 GB/T 3620.1—2016\"}},{\"key\":\"q03\",\"answer\":\"表1（续）\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第1页左侧竖排表名 表1（续）\"}},{\"key\":\"q04\",\"answer\":\"表2 β型和近β型钛合金牌号及化学成分\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第1页右侧竖排表名 表2 β型和近β型钛合金牌号及化学成分\"}},{\"key\":\"q05\",\"answer\":\"Ti-5Mo-5V-8Cr-3Al\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表2 TB2行名义化学成分 Ti-5Mo-5V-8Cr-3Al\"}},{\"key\":\"q06\",\"answer\":\"3.0～4.5\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表2 TB4行 Al列 3.0～4.5\"}},{\"key\":\"q07\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第1页同时含表1（续）与表2 β型和近β型钛合金牌号及化学成分\"}},{\"key\":\"q08\",\"answer\":4,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"TB2名义成分Ti-5Mo-5V-8Cr-3Al，除Ti外为Mo、V、Cr、Al共4种\"}},{\"key\":\"q09\",\"answer\":\"TB4\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表2 V列9.0～10.5对应牌号TB4\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 8905,
+      "total_tokens": 9351,
+      "completion_tokens": 446,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 6208,
+        "text_tokens": 2697
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

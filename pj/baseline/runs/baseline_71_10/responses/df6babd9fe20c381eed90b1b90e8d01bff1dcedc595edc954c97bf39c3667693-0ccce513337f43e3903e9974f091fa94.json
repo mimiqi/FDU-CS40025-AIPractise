@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-46a5a34e-8a51-9093-a22f-80942da42490",
+  "object": "chat.completion",
+  "created": 1794972798,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\": {\"row_count\": 9, \"col_count\": 4, \"header_rows\": 3, \"row_labels\": [\"Invoice #123456789 | 14 January 2025\", \"Pay to: Acme Billing Co. ... | Customer: John Smith ...\", \"Name / Description | Qty. | @ | Cost\", \"Paperclips | 1000 | 0.01 | 10.00\", \"Staples (box) | 100 | 1.00 | 100.00\", \"Subtotal | | | 110.00\", \"Tax | 8% | | 8.80\", \"Grand Total | | | $ 118.80\"], \"column_labels\": [\"项目描述/标签列\", \"数量/税率列\", \"单价列\", \"金额/总价列\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1023,
+    "total_tokens": 1226,
+    "completion_tokens": 203,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 442,
+      "text_tokens": 581
+    },
+    "completion_tokens_details": {
+      "text_tokens": 203
+    }
+  },
+  "_pipeline_stage": "plan"
+}

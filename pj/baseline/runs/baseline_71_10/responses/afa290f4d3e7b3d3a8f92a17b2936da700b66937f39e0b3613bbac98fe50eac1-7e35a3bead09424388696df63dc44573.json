@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-b5bf1b0c-84f5-97ad-b231-e9bf9b15e15c",
+  "object": "chat.completion",
+  "created": 1794972838,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":10,\"col_count\":5,\"cells\":[{\"text\":\"SCHOOL\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"BOARD\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"CLASSES\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":3}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1224,
+    "total_tokens": 1310,
+    "completion_tokens": 86,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 682,
+      "text_tokens": 542
+    },
+    "completion_tokens_details": {
+      "text_tokens": 86
+    }
+  },
+  "_pipeline_stage": "cells"
+}

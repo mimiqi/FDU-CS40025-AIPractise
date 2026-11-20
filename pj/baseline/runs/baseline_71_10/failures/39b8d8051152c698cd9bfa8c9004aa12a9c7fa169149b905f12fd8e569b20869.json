@@ -1,0 +1,12 @@
+{
+  "id": "599",
+  "question_type": "structure",
+  "fingerprint": "39b8d8051152c698cd9bfa8c9004aa12a9c7fa169149b905f12fd8e569b20869",
+  "cached": false,
+  "answer": "",
+  "status": "failed",
+  "error": "整表分析失败：column_labels 必须逐项列出完整表的 10 个字符串摘要",
+  "seconds": 6.797,
+  "attempts": 2,
+  "generation_mode": "structure_planned"
+}

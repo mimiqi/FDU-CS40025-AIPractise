@@ -1,0 +1,12 @@
+{
+  "id": "32",
+  "question_type": "structure",
+  "fingerprint": "31adab7393f36004f2b3e3e807a89a4f01328c5002f5d21ce619ffd34ba139b4",
+  "cached": false,
+  "answer": "",
+  "status": "failed",
+  "error": "结构范围恢复失败：网格位置(1,4)的ID='g'未正确引用texts。真实空白格也须独立ID和空文本；局部范围外用null；grid引用但texts缺少的ID=['g', 'h']（共2个）；texts声明但grid未使用的ID=[]（共0个）。请依据原图核对缺漏并重新输出完整JSON，确保texts键集合和grid非空ID集合完全一致。",
+  "seconds": 18.172,
+  "attempts": 4,
+  "generation_mode": "structure_planned"
+}

@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "439",
+    "q02": "440",
+    "q03": "441",
+    "q04": "442",
+    "q05": "443",
+    "q06": "444",
+    "q07": "445",
+    "q08": "446",
+    "q09": "447",
+    "q10": "448"
+  },
+  "response": {
+    "id": "chatcmpl-6fd75bca-81ab-904d-8b32-110a647f887c",
+    "object": "chat.completion",
+    "created": 1795087281,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"上海工业园区88号\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Pick-Up Locations接送地点列，数据行值：上海工业园区88号\"}},{\"key\":\"q02\",\"answer\":\"英文和中文\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"所有表头均为英文+中文双语，如Vehicle department/用车部门、Transport time/用车时间等\"}},{\"key\":\"q03\",\"answer\":6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"第一行可见6个单元格：Vehicle department | 合合信息 | Transport time | 2020年5月20日 | Number of passengers | 14人；第三行同样6格\"}},{\"key\":\"q04\",\"answer\":\"Vehicle department\\n用车部门\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头：Vehicle department / 用车部门\"}},{\"key\":\"q05\",\"answer\":\"Number of passengers\\n乘车人数\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头：Number of passengers / 乘车人数\"}},{\"key\":\"q06\",\"answer\":\"合合信息\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Vehicle department对应值：合合信息\"}},{\"key\":\"q07\",\"answer\":\"2020年5月20日\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Transport time对应值：2020年5月20日\"}},{\"key\":\"q08\",\"answer\":\"14人\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Number of passengers对应值：14人\"}},{\"key\":\"q09\",\"answer\":\"上海静安区市北·云立方A座\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Destination目的地对应值：上海静安区市北·云立方A座\"}},{\"key\":\"q10\",\"answer\":[\"021-88888888\",\"公务出行\",\"沪M888888\",\"合小安\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Driver contact number=021-88888888；Car reason=公务出行；License plate number=沪M888888；Driver name=合小安\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3681,
+      "total_tokens": 4193,
+      "completion_tokens": 512,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 506,
+        "text_tokens": 3175
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

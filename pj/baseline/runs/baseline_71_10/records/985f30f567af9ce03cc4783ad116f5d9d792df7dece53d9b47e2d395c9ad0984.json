@@ -1,0 +1,14 @@
+{
+  "id": "689",
+  "question_type": "structure",
+  "fingerprint": "985f30f567af9ce03cc4783ad116f5d9d792df7dece53d9b47e2d395c9ad0984",
+  "cached": false,
+  "answer": "{\"row_count\":23,\"col_count\":21,\"cells\":[{\"text\":\"合金牌号\",\"row\":0,\"col\":0,\"rowspan\":4,\"colspan\":1},{\"text\":\"名义化学成分\",\"row\":0,\"col\":1,\"rowspan\":4,\"colspan\":1},{\"text\":\"主要成分\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":13},{\"text\":\"杂质,不大于\",\"row\":0,\"col\":15,\"rowspan\":1,\"colspan\":6},{\"text\":\"Ti\",\"row\":1,\"col\":2,\"rowspan\":3,\"colspan\":1},{\"text\":\"Al\",\"row\":1,\"col\":3,\"rowspan\":3,\"colspan\":1},{\"text\":\"Si\",\"row\":1,\"col\":4,\"rowspan\":3,\"colspan\":1},{\"text\":\"V\",\"row\":1,\"col\":5,\"rowspan\":3,\"colspan\":1},{\"text\":\"Fe\",\"row\":1,\"col\":6,\"rowspan\":3,\"colspan\":1},{\"text\":\"Cu\",\"row\":1,\"col\":7,\"rowspan\":3,\"colspan\":1},{\"text\":\"Zr\",\"row\":1,\"col\":8,\"rowspan\":3,\"colspan\":1},{\"text\":\"Nb\",\"row\":1,\"col\":9,\"rowspan\":3,\"colspan\":1},{\"text\":\"Mo\",\"row\":1,\"col\":10,\"rowspan\":3,\"colspan\":1},{\"text\":\"Pd\",\"row\":1,\"col\":11,\"rowspan\":3,\"colspan\":1},{\"text\":\"Sn\",\"row\":1,\"col\":12,\"rowspan\":3,\"colspan\":1},{\"text\":\"Ta\",\"row\":1,\"col\":13,\"rowspan\":3,\"colspan\":1},{\"text\":\"Nd\",\"row\":1,\"col\":14,\"rowspan\":3,\"colspan\":1},{\"text\":\"Fe\",\"row\":1,\"col\":15,\"rowspan\":3,\"colspan\":1},{\"text\":\"C\",\"row\":1,\"col\":16,\"rowspan\":3,\"colspan\":1},{\"text\":\"N\",\"row\":1,\"col\":17,\"rowspan\":3,\"colspan\":1},{\"text\":\"H\",\"row\":1,\"col\":18,\"rowspan\":3,\"colspan\":1},{\"text\":\"O\",\"row\":1,\"col\":19,\"rowspan\":3,\"colspan\":1},{\"text\":\"其他元素\",\"row\":1,\"col\":20,\"rowspan\":2,\"colspan\":1},{\"text\":\"单一\",\"row\":3,\"col\":20,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 39.359,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

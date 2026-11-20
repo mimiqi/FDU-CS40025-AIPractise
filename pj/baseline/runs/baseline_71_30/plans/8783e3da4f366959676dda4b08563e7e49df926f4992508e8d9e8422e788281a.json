@@ -1,0 +1,40 @@
+{
+  "row_count": 27,
+  "col_count": 4,
+  "header_rows": 2,
+  "row_labels": [
+    "Year Ended December 31,",
+    "2015",
+    "Net product sales",
+    "Net service sales",
+    "Total net sales",
+    "Operating expenses:",
+    "Cost of sales",
+    "Fulfillment",
+    "Marketing",
+    "Technology and content",
+    "General and administrative",
+    "Other operating expense, net",
+    "Total operating expenses",
+    "Operating income",
+    "Interest income",
+    "Interest expense",
+    "Other income (expense), net",
+    "Total non-operating income (expense)",
+    "Income before income taxes",
+    "Provision for income taxes",
+    "Equity-method investment activity, net of tax",
+    "Net income",
+    "Basic earnings per share",
+    "Diluted earnings per share",
+    "Weighted-average shares used in computation of earnings per share:",
+    "Basic",
+    "Diluted"
+  ],
+  "column_labels": [
+    "项目",
+    "2015",
+    "2016",
+    "2017"
+  ]
+}

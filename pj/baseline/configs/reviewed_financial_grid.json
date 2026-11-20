@@ -1,0 +1,429 @@
+{
+  "001.pdf": {
+    "source_sha256": "eea4261c420dd6c877587281e992141a5b22438f56daaf959dcbb79aa148bd8d",
+    "questions": {
+      "2": {
+        "question": "扣子的产品功能是什么？",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t1",
+        "header_rows": 1,
+        "columns": [
+          [
+            "功能"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "工具名称"
+            ],
+            "value": "扣子"
+          }
+        ]
+      },
+      "3": {
+        "question": "属于美国的产品有多少个？",
+        "kind": "pdf_grid_query",
+        "operation": "count",
+        "table": "p1t1",
+        "header_rows": 1,
+        "where": [
+          {
+            "column": [
+              "国别"
+            ],
+            "value": "美国"
+          }
+        ]
+      },
+      "4": {
+        "question": "属于Openai的产品有多少个？",
+        "kind": "pdf_grid_query",
+        "operation": "count",
+        "table": "p1t1",
+        "header_rows": 1,
+        "where": [
+          {
+            "column": [
+              "公司名称"
+            ],
+            "value": "OpenAI"
+          }
+        ]
+      }
+    }
+  },
+  "006.pdf": {
+    "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+    "questions": {
+      "33": {
+        "question": "坏账表中，期末余额中单项计提坏账准备的金额和计提比例是分别是多少？",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t3",
+        "header_rows": 3,
+        "columns": [
+          [
+            "期末余额",
+            "坏账准备",
+            "金额"
+          ],
+          [
+            "期末余额",
+            "坏账准备",
+            "计提比例（%）"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "类别"
+            ],
+            "value": "单项计提坏账准备的应收账款"
+          }
+        ]
+      },
+      "34": {
+        "question": "坏账表中，期末余额中坏账准备总计是多少",
+        "component_rows": [3, 5],
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t3",
+        "header_rows": 3,
+        "columns": [
+          [
+            "期末余额",
+            "坏账准备",
+            "金额"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "类别"
+            ],
+            "value": "合计"
+          }
+        ]
+      },
+      "36": {
+        "question": "坏账表中，期初余额中单项计提坏账准备的金额和计提比例是分别是多少？",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t4",
+        "header_rows": 3,
+        "columns": [
+          [
+            "期初余额",
+            "坏账准备",
+            "金额"
+          ],
+          [
+            "期初余额",
+            "坏账准备",
+            "计提比例（%）"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "类别"
+            ],
+            "value": "单项计提坏账准备的应收账款"
+          }
+        ]
+      },
+      "37": {
+        "question": "坏账表中，期初余额中坏账准备总计是多少",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p2t1",
+        "header_rows": 3,
+        "columns": [
+          [
+            "期初余额",
+            "坏账准备",
+            "金额"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "类别"
+            ],
+            "value": "合计"
+          }
+        ]
+      },
+      "42": {
+        "question": "坏账表中，坏账的分类有哪些？",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t3",
+        "header_rows": 3,
+        "columns": [
+          [
+            "类别"
+          ]
+        ],
+        "data_rows": [
+          3,
+          5
+        ]
+      },
+      "44": {
+        "question": "单项计提坏账准备表，所有应收账款的公司有哪些？",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p2t2",
+        "header_rows": 2,
+        "columns": [
+          [
+            "单位名称"
+          ]
+        ],
+        "data_rows": [
+          2,
+          6
+        ]
+      },
+      "45": {
+        "question": "单项计提坏账准备表，新疆海联三邦投资有限公司的坏账准备是多少?",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p2t2",
+        "header_rows": 2,
+        "columns": [
+          [
+            "期末余额",
+            "坏账准备"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "单位名称"
+            ],
+            "value": "新疆海联三邦投资有限公司"
+          }
+        ]
+      },
+      "46": {
+        "question": "单项计提坏账准备表，坏账准备总计是多少?",
+        "component_rows": [2, 6],
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p2t2",
+        "header_rows": 2,
+        "columns": [
+          [
+            "期末余额",
+            "坏账准备"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "单位名称"
+            ],
+            "value": "合计"
+          }
+        ]
+      },
+      "47": {
+        "question": "单项计提坏账准备表，坏账准备最高的是哪家公司?",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p2t2",
+        "header_rows": 2,
+        "columns": [
+          [
+            "单位名称"
+          ]
+        ],
+        "data_rows": [
+          2,
+          6
+        ],
+        "maximum": [
+          "期末余额",
+          "坏账准备"
+        ]
+      },
+      "50": {
+        "question": "单项计提坏账准备表，预计无法回收的公司包括？",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p2t2",
+        "header_rows": 2,
+        "columns": [
+          [
+            "单位名称"
+          ]
+        ],
+        "data_rows": [
+          2,
+          6
+        ],
+        "where": [
+          {
+            "column": [
+              "期末余额",
+              "计提理由"
+            ],
+            "value": "预计无法收回"
+          }
+        ]
+      }
+    }
+  },
+  "008.pdf": {
+    "source_sha256": "1eeeb909d9c40cd01ecf254a91cca2ac8aece711442b1ba6439888e1b4a56201",
+    "questions": {
+      "62": {
+        "question": "关联租赁情况表合计行中，承担的租赁负债利息支出本期发生额是多少？",
+        "component_rows": [2, 5],
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t2",
+        "header_rows": 2,
+        "columns": [
+          [
+            "承担的租赁负债利息支出",
+            "本期发生额"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "出租方名称"
+            ],
+            "value": "合计"
+          }
+        ]
+      },
+      "63": {
+        "question": "关键管理人员薪酬本期发生额和上期发生额分别是多少？",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t3",
+        "header_rows": 1,
+        "columns": [
+          [
+            "本期发生额"
+          ],
+          [
+            "上期发生额"
+          ]
+        ],
+        "where": [
+          {
+            "column": [
+              "项目"
+            ],
+            "value": "关键管理人员薪酬"
+          }
+        ]
+      },
+      "65": {
+        "question": "关联租赁情况表中有多少个出租方？",
+        "kind": "pdf_grid_query",
+        "operation": "count",
+        "table": "p1t2",
+        "header_rows": 2,
+        "data_rows": [
+          2,
+          5
+        ],
+        "nonempty": [
+          [
+            "出租方名称"
+          ]
+        ]
+      },
+      "66": {
+        "question": "本期支付租金最高的出租方是哪一个？",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t2",
+        "header_rows": 2,
+        "columns": [
+          [
+            "出租方名称"
+          ]
+        ],
+        "data_rows": [
+          2,
+          5
+        ],
+        "maximum": [
+          "支付的租金",
+          "本期发生额"
+        ]
+      },
+      "67": {
+        "question": "应收账款中昌吉高新明德燃气有限责任公司的期末账面余额是多少？",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t4",
+        "header_rows": 2,
+        "columns": [
+          [
+            "期末余额",
+            "账面余额"
+          ]
+        ],
+        "data_rows": [
+          3,
+          5
+        ],
+        "where": [
+          {
+            "column": [
+              "关联方"
+            ],
+            "value": "昌吉高新明德燃气有限责任公司"
+          }
+        ]
+      },
+      "68": {
+        "question": "应收账款中昌吉高新明德燃气有限责任公司的期末坏账准备是多少？",
+        "kind": "pdf_grid_query",
+        "operation": "read",
+        "table": "p1t4",
+        "header_rows": 2,
+        "columns": [
+          [
+            "期末余额",
+            "坏账准备"
+          ]
+        ],
+        "data_rows": [
+          3,
+          5
+        ],
+        "where": [
+          {
+            "column": [
+              "关联方"
+            ],
+            "value": "昌吉高新明德燃气有限责任公司"
+          }
+        ]
+      },
+      "69": {
+        "question": "本公司应收关联方款项表中出现了几类项目名称？",
+        "kind": "pdf_grid_query",
+        "operation": "count",
+        "table": "p1t4",
+        "header_rows": 2,
+        "nonempty": [
+          [
+            "项目名称"
+          ]
+        ]
+      }
+    }
+  }
+}

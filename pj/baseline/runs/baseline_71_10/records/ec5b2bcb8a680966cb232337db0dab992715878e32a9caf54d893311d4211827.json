@@ -1,0 +1,14 @@
+{
+  "id": "799",
+  "question_type": "structure",
+  "fingerprint": "ec5b2bcb8a680966cb232337db0dab992715878e32a9caf54d893311d4211827",
+  "cached": false,
+  "answer": "{\"row_count\":10,\"col_count\":7,\"cells\":[{\"text\":\"The Error Rate on Different Forms\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":7},{\"text\":\"Form name\",\"row\":1,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"A\",\"row\":1,\"col\":1,\"rowspan\":2,\"colspan\":1},{\"text\":\"B\",\"row\":1,\"col\":2,\"rowspan\":2,\"colspan\":1},{\"text\":\"Total fields\\n(X = A × B)\",\"row\":1,\"col\":3,\"rowspan\":2,\"colspan\":1},{\"text\":\"Fields with errors (Y)\",\"row\":1,\"col\":4,\"rowspan\":2,\"colspan\":1},{\"text\":\"Error rate' (Y/X) × 100 (%)\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":2},{\"text\":\"X/Y\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"%age\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 9.281,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

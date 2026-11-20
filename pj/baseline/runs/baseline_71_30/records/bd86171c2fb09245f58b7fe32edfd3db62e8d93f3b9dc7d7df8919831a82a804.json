@@ -1,0 +1,14 @@
+{
+  "id": "889",
+  "question_type": "structure",
+  "fingerprint": "bd86171c2fb09245f58b7fe32edfd3db62e8d93f3b9dc7d7df8919831a82a804",
+  "cached": false,
+  "answer": "{\"row_count\":11,\"col_count\":13,\"cells\":[{\"text\":\"FUNNEL MANAGEMENT PLAN BASED ON INDIVIDUAL CONVERSION RATES\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":13},{\"text\":\"Account Manager\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":6},{\"text\":\"Debaljit Mukherjee\",\"row\":1,\"col\":6,\"rowspan\":1,\"colspan\":7},{\"text\":\"1\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"3\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"4\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"5\",\"row\":2,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"6\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"7\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"8\",\"row\":2,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"9\",\"row\":2,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"10\",\"row\":2,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"11\",\"row\":2,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"12\",\"row\":2,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":12,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 8.11,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned_v2",
+  "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+  "scope_validation": "passed"
+}

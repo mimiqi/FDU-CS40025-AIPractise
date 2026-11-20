@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "620",
+    "q02": "621",
+    "q03": "622",
+    "q04": "623",
+    "q05": "624",
+    "q06": "625",
+    "q07": "626",
+    "q08": "627",
+    "q09": "628"
+  },
+  "response": {
+    "id": "chatcmpl-c8bfb165-b7df-9fbf-be1b-86d5c959106f",
+    "object": "chat.completion",
+    "created": 1795087382,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"index\": null, \"expression\": \"24601-21021\", \"decimals\": null, \"suffix\": \"\"},\n  {\"index\": null, \"expression\": \"2397+2764+3002\", \"decimals\": null, \"suffix\": \"\"}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5629,
+      "total_tokens": 5704,
+      "completion_tokens": 75,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 3104,
+        "text_tokens": 2525
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

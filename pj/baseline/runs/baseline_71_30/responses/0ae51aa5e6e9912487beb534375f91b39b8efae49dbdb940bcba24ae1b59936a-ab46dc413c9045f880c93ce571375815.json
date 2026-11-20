@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-306c3ba3-79ef-90a3-84de-820cc608ebfb",
+  "object": "chat.completion",
+  "created": 1794982207,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"header_rows\":1,\"row_labels\":[\"December 31, 2021 / December 31, 2020\",\"CURRENT ASSETS:\",\"Cash and cash equivalents\",\"Short-term investments\",\"Accounts receivable, net\",\"Inventories\",\"Prepaid expenses and other current assets\",\"Prepaid income taxes\",\"Total current assets\",\"INVESTMENTS\",\"PROPERTY AND EQUIPMENT, net\",\"DEFERRED INCOME TAXES\",\"GOODWILL\",\"OTHER INTANGIBLE ASSETS, net\",\"OTHER ASSETS\",\"Total Assets\",\"LIABILITIES AND STOCKHOLDERS' EQUITY\",\"CURRENT LIABILITIES:\",\"Accounts payable\",\"Accrued liabilities\",\"Accrued promotional allowances\",\"Deferred revenue\",\"Accrued compensation\",\"Income taxes payable\",\"Total current liabilities\",\"DEFERRED REVENUE\",\"OTHER LIABILITIES\",\"COMMITMENTS AND CONTINGENCIES (Note 12)\",\"STOCKHOLDERS' EQUITY:\",\"Common stock - $0.005 par value; 1,250,000 shares authorized; 640,043 shares issued and 529,323 shares outstanding as of December 31, 2021; 638,662 shares issued and 528,097 shares outstanding as of December 31, 2020\",\"Additional paid-in capital\",\"Retained earnings\",\"Accumulated other comprehensive (loss) income\",\"Common stock in treasury, at cost; 110,720 shares and 110,565 shares as of December 31, 2021 and December 31, 2020, respectively\",\"Total stockholders' equity\",\"Total Liabilities and Stockholders' Equity\"],\"column_labels\":[\"项目描述\",\"December 31, 2021\",\"December 31, 2020\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9460,
+    "total_tokens": 9866,
+    "completion_tokens": 406,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 9114,
+      "text_tokens": 346
+    },
+    "completion_tokens_details": {
+      "text_tokens": 406
+    }
+  },
+  "_pipeline_stage": "plan_v2"
+}

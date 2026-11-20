@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "449",
+    "q02": "450",
+    "q03": "451",
+    "q04": "452",
+    "q05": "453",
+    "q06": "454",
+    "q07": "455",
+    "q08": "456",
+    "q09": "457",
+    "q10": "458"
+  },
+  "response": {
+    "id": "chatcmpl-874f1619-4c6a-93f4-aee7-13b96921cf30",
+    "object": "chat.completion",
+    "created": 1795087282,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"index\": null, \"expression\": \"4\", \"decimals\": null, \"suffix\": \"\"},\n  {\"index\": null, \"expression\": \"\", \"decimals\": null, \"suffix\": \"\"},\n  {\"index\": null, \"expression\": \"8\", \"decimals\": null, \"suffix\": \"\"},\n  {\"index\": null, \"expression\": \"\", \"decimals\": null, \"suffix\": \"\"},\n  {\"index\": null, \"expression\": \"\", \"decimals\": null, \"suffix\": \"\"},\n  {\"index\": null, \"expression\": \"\", \"decimals\": null, \"suffix\": \"\"},\n  {\"index\": null, \"expression\": \"\", \"decimals\": null, \"suffix\": \"\"},\n  {\"index\": null, \"expression\": \"\", \"decimals\": null, \"suffix\": \"\"},\n  {\"index\": null, \"expression\": \"\", \"decimals\": null, \"suffix\": \"\"},\n  {\"index\": null, \"expression\": \"\", \"decimals\": null, \"suffix\": \"\"}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4263,
+      "total_tokens": 4491,
+      "completion_tokens": 228,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 527,
+        "text_tokens": 3736
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

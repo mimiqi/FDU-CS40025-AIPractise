@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-20d96b49-bac8-9556-9ada-7940e85a5f3f",
+  "object": "chat.completion",
+  "created": 1794972811,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":18,\"col_count\":4,\"header_rows\":2,\"row_labels\":[\"表头行：包含年份列标题 2021, 2020, 2019\",\"NET SALES (净销售额)\",\"COST OF SALES (销售成本)\",\"GROSS PROFIT (毛利)\",\"OPERATING EXPENSES (营业费用)\",\"OPERATING INCOME (营业收入)\",\"OTHER INCOME (EXPENSE), NET (其他收入/支出净额)\",\"INCOME BEFORE PROVISION FOR INCOME TAXES (所得税前收入)\",\"PROVISION FOR INCOME TAXES (所得税准备)\",\"NET INCOME (净利润)\",\"NET INCOME PER COMMON SHARE: (每股普通股收益：)\",\"Basic (基本)\",\"Diluted (稀释)\",\"WEIGHTED AVERAGE NUMBER OF SHARES... (加权平均股数...)\",\"Basic (基本)\",\"Diluted (稀释)\",\"\",\"\"],\"column_labels\":[\"项目描述 (Item Description)\",\"2021年金额 (Amount for 2021)\",\"2020年金额 (Amount for 2020)\",\"2019年金额 (Amount for 2019)\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9474,
+    "total_tokens": 9716,
+    "completion_tokens": 242,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 9114,
+      "text_tokens": 360
+    },
+    "completion_tokens_details": {
+      "text_tokens": 242
+    }
+  },
+  "_pipeline_stage": "plan"
+}

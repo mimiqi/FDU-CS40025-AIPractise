@@ -1,0 +1,25 @@
+{
+  "kind": "baseline_snapshot",
+  "score": 71.6,
+  "score_source": "reported by user after submitting the five-question source-reviewed candidate",
+  "origin": "runs/candidate_71_30_reviewed5",
+  "parent_baseline_sha256": "e844fd364aac8dcc852b39124a3c3860dd8f502c176db387251900ea8a536cad",
+  "files_sha256": {
+    "submission.xlsx": "5e9bacb0d87fb1493c135093b606291581b6e6962024cf0dad583e0d8af688ca",
+    "review_manifest.json": "2840ee7b6eab5f0effd8e3adcd9754fddb9cf6005504104580d582b803782cc1",
+    "verification.json": "3557475bb999d14ec3a8bed35f1aa8124740ea496e108b08a4529387e1f9b3cf"
+  },
+  "submission_check": {
+    "rows": 908,
+    "nonempty": 905,
+    "blank": 3,
+    "format_valid": true
+  },
+  "changed_ids": [
+    "126",
+    "247",
+    "278",
+    "647",
+    "687"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "780",
+    "q02": "781",
+    "q03": "782",
+    "q04": "783",
+    "q05": "784",
+    "q06": "785",
+    "q07": "786",
+    "q08": "787",
+    "q09": "788"
+  },
+  "response": {
+    "id": "chatcmpl-c7e9a380-89cc-9524-82c6-ecac4e20edfa",
+    "object": "chat.completion",
+    "created": 1795087468,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"key\":\"q01\",\"answer\":\"CBSE\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"ABC Public School row, BOARD column\"}},\n  {\"key\":\"q02\",\"answer\":65,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"ABC Public School, CLASS XI, STRENGTH column\"}},\n  {\"key\":\"q03\",\"answer\":\"Sports facility is not available for this class\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"ABC Public School, CLASS XII, SPORTS column\"}},\n  {\"key\":\"q04\",\"answer\":45,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"XYZ Public School, CLASS X, STRENGTH column\"}},\n  {\"key\":\"q05\",\"answer\":82,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"XYZ Public School, CLASS XII, STRENGTH column\"}},\n  {\"key\":\"q06\",\"answer\":\"Sports facility is available for this class\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"XYZ Public School, CLASS XI, SPORTS column\"}},\n  {\"key\":\"q07\",\"answer\":105,\"calculations\":[{\"index\":null,\"expression\":\"65+40\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"ABC Public School Strength: XI=65, XII=40\"}},\n  {\"key\":\"q08\",\"answer\":165,\"calculations\":[{\"index\":null,\"expression\":\"45+38+82\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"XYZ Public School Strength: X=45, XI=38, XII=82\"}},\n  {\"key\":\"q09\",\"answer\":\"XYZ Public School XII\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Max strength is 82 at XYZ Public School Class XII\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3863,
+      "total_tokens": 4290,
+      "completion_tokens": 427,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 682,
+        "text_tokens": 3181
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

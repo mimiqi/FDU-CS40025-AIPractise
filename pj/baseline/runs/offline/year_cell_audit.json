@@ -1,0 +1,1854 @@
+{
+  "api_requests": 0,
+  "submission_sha256": "738b80e8e7f4d0bab7dc6b7a4893975ca304355d51782bbd296ee4cd83656c69",
+  "query_types": {
+    "read": 45,
+    "subtract": 11,
+    "sum": 6,
+    "argmin_year": 1,
+    "argmax_year": 1
+  },
+  "resolved_questions": 55,
+  "counts": {
+    "agrees": 55
+  },
+  "differences": [],
+  "report": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\offline\\year_cell_audit.json",
+  "results": [
+    {
+      "id": "194",
+      "file": "020.png",
+      "question": "请提取“2011-12 Total for Program 1.1”对应的值。",
+      "source_sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "22429",
+      "submitted": "22429",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 24.0,
+          "row_y": 725.5,
+          "section": "",
+          "row": "TotalforProgram1.1",
+          "period": "2011-12",
+          "source_text": "22,429",
+          "value": "22429",
+          "x_range": [
+            434,
+            505
+          ]
+        }
+      ]
+    },
+    {
+      "id": "195",
+      "file": "020.png",
+      "question": "请提取“2012-13 Total expenses for Outcome 1”对应的值。",
+      "source_sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "21572",
+      "submitted": "21572",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 24.0,
+          "row_y": 800.5,
+          "section": "",
+          "row": "TotalexpensesforOutcome1",
+          "period": "2012-13",
+          "source_text": "21,572",
+          "value": "21572",
+          "x_range": [
+            555,
+            627
+          ]
+        }
+      ]
+    },
+    {
+      "id": "214",
+      "file": "022.png",
+      "question": "请提取“2011-12 Total assets”对应的值。",
+      "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "12884",
+      "submitted": "12884",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 51.5,
+          "row_y": 405.5,
+          "section": "",
+          "row": "Total assets",
+          "period": "2011-12",
+          "source_text": "12,884",
+          "value": "12884",
+          "x_range": [
+            429,
+            501
+          ]
+        }
+      ]
+    },
+    {
+      "id": "215",
+      "file": "022.png",
+      "question": "请提取“2012-13 Total assets”对应的值。",
+      "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "13178",
+      "submitted": "13178",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 51.5,
+          "row_y": 405.5,
+          "section": "",
+          "row": "Total assets",
+          "period": "2012-13",
+          "source_text": "13,178",
+          "value": "13178",
+          "x_range": [
+            549,
+            621
+          ]
+        }
+      ]
+    },
+    {
+      "id": "216",
+      "file": "022.png",
+      "question": "请提取“2013-14 Total liabilities”对应的值。",
+      "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "7615",
+      "submitted": "7615",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 51.5,
+          "row_y": 791.5,
+          "section": "",
+          "row": "Total liabilities",
+          "period": "2013-14",
+          "source_text": "7,615",
+          "value": "7615",
+          "x_range": [
+            682,
+            744
+          ]
+        }
+      ]
+    },
+    {
+      "id": "217",
+      "file": "022.png",
+      "question": "请提取“2015-16 Total equity”对应的值。",
+      "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "5563",
+      "submitted": "5563",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 51.5,
+          "row_y": 987.5,
+          "section": "",
+          "row": "Total equity",
+          "period": "2015-16",
+          "source_text": "5,563",
+          "value": "5563",
+          "x_range": [
+            924,
+            986
+          ]
+        }
+      ]
+    },
+    {
+      "id": "620",
+      "file": "065.pdf",
+      "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2024E 营业收入(百万元)。",
+      "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "21021",
+      "submitted": "21021",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 802.9,
+          "section": "盈利预测和财务指标",
+          "row": "营业收入(百万元)",
+          "period": "2024E",
+          "source_text": "21,021",
+          "value": "21021",
+          "x_range": [
+            419,
+            450
+          ]
+        }
+      ]
+    },
+    {
+      "id": "621",
+      "file": "065.pdf",
+      "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2025E 净利润(百万元)。",
+      "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "2764",
+      "submitted": "2764",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 826.6,
+          "section": "盈利预测和财务指标",
+          "row": "净利润(百万元)",
+          "period": "2025E",
+          "source_text": "2764",
+          "value": "2764",
+          "x_range": [
+            506,
+            526
+          ]
+        }
+      ]
+    },
+    {
+      "id": "622",
+      "file": "065.pdf",
+      "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2026E 每股收益（元）。",
+      "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "0.63",
+      "submitted": "0.63",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 850.1,
+          "section": "盈利预测和财务指标",
+          "row": "每股收益（元）",
+          "period": "2026E",
+          "source_text": "0.63",
+          "value": "0.63",
+          "x_range": [
+            582,
+            603
+          ]
+        }
+      ]
+    },
+    {
+      "id": "623",
+      "file": "065.pdf",
+      "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2024E EBIT Margin。",
+      "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "15.5%",
+      "submitted": "15.5%",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 861.9,
+          "section": "盈利预测和财务指标",
+          "row": "EB IT Margin",
+          "period": "2024E",
+          "source_text": "15.5%",
+          "value": "15.5%",
+          "x_range": [
+            425,
+            450
+          ]
+        }
+      ]
+    },
+    {
+      "id": "624",
+      "file": "065.pdf",
+      "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2023 市盈率（PE）。",
+      "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "8.4",
+      "submitted": "8.4",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 885.6,
+          "section": "盈利预测和财务指标",
+          "row": "市盈率（PE）",
+          "period": "2023",
+          "source_text": "8.4",
+          "value": "8.4",
+          "x_range": [
+            359,
+            374
+          ]
+        }
+      ]
+    },
+    {
+      "id": "626",
+      "file": "065.pdf",
+      "question": "请计算 2024E 到 2026E 营业收入增加了多少百万元。",
+      "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+      "source_kind": "pdf_native",
+      "operation": "subtract",
+      "source_value": "3580",
+      "submitted": "3580",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 802.9,
+          "section": "盈利预测和财务指标",
+          "row": "营业收入(百万元)",
+          "period": "2026E",
+          "source_text": "24,601",
+          "value": "24601",
+          "x_range": [
+            571,
+            602
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 802.9,
+          "section": "盈利预测和财务指标",
+          "row": "营业收入(百万元)",
+          "period": "2024E",
+          "source_text": "21,021",
+          "value": "21021",
+          "x_range": [
+            419,
+            450
+          ]
+        }
+      ]
+    },
+    {
+      "id": "627",
+      "file": "065.pdf",
+      "question": "请计算 2024E、2025E、2026E 三年净利润合计。",
+      "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+      "source_kind": "pdf_native",
+      "operation": "sum",
+      "source_value": "8163",
+      "submitted": "8163",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 826.6,
+          "section": "盈利预测和财务指标",
+          "row": "净利润(百万元)",
+          "period": "2024E",
+          "source_text": "2397",
+          "value": "2397",
+          "x_range": [
+            429,
+            450
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 826.6,
+          "section": "盈利预测和财务指标",
+          "row": "净利润(百万元)",
+          "period": "2025E",
+          "source_text": "2764",
+          "value": "2764",
+          "x_range": [
+            506,
+            526
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 826.6,
+          "section": "盈利预测和财务指标",
+          "row": "净利润(百万元)",
+          "period": "2026E",
+          "source_text": "3002",
+          "value": "3002",
+          "x_range": [
+            582,
+            603
+          ]
+        }
+      ]
+    },
+    {
+      "id": "628",
+      "file": "065.pdf",
+      "question": "请根据表格找出 2022-2026E 中 PE 最低的年份。",
+      "source_sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+      "source_kind": "pdf_native",
+      "operation": "argmin_year",
+      "source_value": "2023",
+      "submitted": "2023",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 885.6,
+          "section": "盈利预测和财务指标",
+          "row": "市盈率（PE）",
+          "period": "2022",
+          "source_text": "11.3",
+          "value": "11.3",
+          "x_range": [
+            278,
+            298
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 885.6,
+          "section": "盈利预测和财务指标",
+          "row": "市盈率（PE）",
+          "period": "2023",
+          "source_text": "8.4",
+          "value": "8.4",
+          "x_range": [
+            359,
+            374
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 885.6,
+          "section": "盈利预测和财务指标",
+          "row": "市盈率（PE）",
+          "period": "2024E",
+          "source_text": "11.3",
+          "value": "11.3",
+          "x_range": [
+            430,
+            450
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 885.6,
+          "section": "盈利预测和财务指标",
+          "row": "市盈率（PE）",
+          "period": "2025E",
+          "source_text": "9.8",
+          "value": "9.8",
+          "x_range": [
+            511,
+            527
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 787.1,
+          "row_y": 885.6,
+          "section": "盈利预测和财务指标",
+          "row": "市盈率（PE）",
+          "period": "2026E",
+          "source_text": "9.0",
+          "value": "9.0",
+          "x_range": [
+            587,
+            603
+          ]
+        }
+      ]
+    },
+    {
+      "id": "640",
+      "file": "067.pdf",
+      "question": "请从 67.pdf 的“财务预测与估值”中提取：资产负债表中 2026E 资产总计。",
+      "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "39270",
+      "submitted": "39270",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 321.2,
+          "section": "资产负债表（百万元）",
+          "row": "资产总计",
+          "period": "2026E",
+          "source_text": "39270",
+          "value": "39270",
+          "x_range": [
+            458,
+            487
+          ]
+        }
+      ]
+    },
+    {
+      "id": "641",
+      "file": "067.pdf",
+      "question": "请从 67.pdf 的“财务预测与估值”中提取：利润表中 2024E 营业收入。",
+      "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "21021",
+      "submitted": "21021",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 169.2,
+          "section": "利润表（百万元）",
+          "row": "营业收入",
+          "period": "2024E",
+          "source_text": "21021",
+          "value": "21021",
+          "x_range": [
+            766,
+            796
+          ]
+        }
+      ]
+    },
+    {
+      "id": "642",
+      "file": "067.pdf",
+      "question": "请从 67.pdf 的“财务预测与估值”中提取：利润表中 2025E 销售费用。",
+      "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "4897",
+      "submitted": "4897",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 217.7,
+          "section": "利润表（百万元）",
+          "row": "销售费用",
+          "period": "2025E",
+          "source_text": "4897",
+          "value": "4897",
+          "x_range": [
+            826,
+            849
+          ]
+        }
+      ]
+    },
+    {
+      "id": "643",
+      "file": "067.pdf",
+      "question": "请从 67.pdf 的“财务预测与估值”中提取：现金流量表中 2022 净利润。",
+      "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "2155",
+      "submitted": "2155",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 440.5,
+          "row_y": 457.2,
+          "section": "现金流量表（百万元）",
+          "row": "净利润",
+          "period": "2022",
+          "source_text": "2155",
+          "value": "2155",
+          "x_range": [
+            664,
+            687
+          ]
+        }
+      ]
+    },
+    {
+      "id": "644",
+      "file": "067.pdf",
+      "question": "请从 67.pdf 的“财务预测与估值”中提取：2026E 负债合计。",
+      "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "22388",
+      "submitted": "22388",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 457.2,
+          "section": "资产负债表（百万元）",
+          "row": "负债合计",
+          "period": "2026E",
+          "source_text": "22388",
+          "value": "22388",
+          "x_range": [
+            458,
+            487
+          ]
+        }
+      ]
+    },
+    {
+      "id": "645",
+      "file": "067.pdf",
+      "question": "请从 67.pdf 的“财务预测与估值”中提取：2023 股东权益。",
+      "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "16050",
+      "submitted": "16050",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 489.4,
+          "section": "资产负债表（百万元）",
+          "row": "股东权益",
+          "period": "2023",
+          "source_text": "16050",
+          "value": "16050",
+          "x_range": [
+            296,
+            325
+          ]
+        }
+      ]
+    },
+    {
+      "id": "646",
+      "file": "067.pdf",
+      "question": "请计算 2026E 资产总计减去负债合计。",
+      "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+      "source_kind": "pdf_native",
+      "operation": "subtract",
+      "source_value": "16882",
+      "submitted": "16882",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 321.2,
+          "section": "资产负债表（百万元）",
+          "row": "资产总计",
+          "period": "2026E",
+          "source_text": "39270",
+          "value": "39270",
+          "x_range": [
+            458,
+            487
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 457.2,
+          "section": "资产负债表（百万元）",
+          "row": "负债合计",
+          "period": "2026E",
+          "source_text": "22388",
+          "value": "22388",
+          "x_range": [
+            458,
+            487
+          ]
+        }
+      ]
+    },
+    {
+      "id": "647",
+      "file": "067.pdf",
+      "question": "请计算 2024E 到 2026E 营业收入增量。",
+      "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+      "source_kind": "pdf_native",
+      "operation": "subtract",
+      "source_value": "3580",
+      "submitted": "3580",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 169.2,
+          "section": "利润表（百万元）",
+          "row": "营业收入",
+          "period": "2026E",
+          "source_text": "24601",
+          "value": "24601",
+          "x_range": [
+            874,
+            903
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 169.2,
+          "section": "利润表（百万元）",
+          "row": "营业收入",
+          "period": "2024E",
+          "source_text": "21021",
+          "value": "21021",
+          "x_range": [
+            766,
+            796
+          ]
+        }
+      ]
+    },
+    {
+      "id": "648",
+      "file": "067.pdf",
+      "question": "请计算 2022-2026E 归属于母公司净利润合计。",
+      "source_sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+      "source_kind": "pdf_native",
+      "operation": "sum",
+      "source_value": "13270",
+      "submitted": "13270",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 408.4,
+          "section": "利润表（百万元）",
+          "row": "归属于母公司净利润",
+          "period": "2022",
+          "source_text": "2155",
+          "value": "2155",
+          "x_range": [
+            664,
+            687
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 408.4,
+          "section": "利润表（百万元）",
+          "row": "归属于母公司净利润",
+          "period": "2023",
+          "source_text": "2952",
+          "value": "2952",
+          "x_range": [
+            718,
+            741
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 408.4,
+          "section": "利润表（百万元）",
+          "row": "归属于母公司净利润",
+          "period": "2024E",
+          "source_text": "2397",
+          "value": "2397",
+          "x_range": [
+            772,
+            795
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 408.4,
+          "section": "利润表（百万元）",
+          "row": "归属于母公司净利润",
+          "period": "2025E",
+          "source_text": "2764",
+          "value": "2764",
+          "x_range": [
+            826,
+            849
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 152.7,
+          "row_y": 408.4,
+          "section": "利润表（百万元）",
+          "row": "归属于母公司净利润",
+          "period": "2026E",
+          "source_text": "3002",
+          "value": "3002",
+          "x_range": [
+            880,
+            903
+          ]
+        }
+      ]
+    },
+    {
+      "id": "740",
+      "file": "077.pdf",
+      "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2021 Total Assets。",
+      "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "7804784",
+      "submitted": "7804784",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 139.0,
+          "row_y": 290.5,
+          "section": "",
+          "row": "Total Assets",
+          "period": "2021",
+          "source_text": "7,804,784",
+          "value": "7804784",
+          "x_range": [
+            745,
+            793
+          ]
+        }
+      ]
+    },
+    {
+      "id": "741",
+      "file": "077.pdf",
+      "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2020 Total current liabilities。",
+      "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "749988",
+      "submitted": "749988",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 139.0,
+          "row_y": 381.9,
+          "section": "",
+          "row": "Total current liabilities",
+          "period": "2020",
+          "source_text": "749,988",
+          "value": "749988",
+          "x_range": [
+            872,
+            911
+          ]
+        }
+      ]
+    },
+    {
+      "id": "742",
+      "file": "077.pdf",
+      "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Income Statement 中 2021 NET SALES。",
+      "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "5541352",
+      "submitted": "5541352",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 2,
+          "header_y": 146.2,
+          "row_y": 159.0,
+          "section": "",
+          "row": "NET SALES",
+          "period": "2021",
+          "source_text": "5,541,352",
+          "value": "5541352",
+          "x_range": [
+            644,
+            705
+          ]
+        }
+      ]
+    },
+    {
+      "id": "744",
+      "file": "077.pdf",
+      "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2021 Net cash provided by operating activities。",
+      "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "1155741",
+      "submitted": "1155741",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 3,
+          "header_y": 129.4,
+          "row_y": 306.6,
+          "section": "",
+          "row": "Net cash provided by operating activities",
+          "period": "2021",
+          "source_text": "1,155,741",
+          "value": "1155741",
+          "x_range": [
+            647,
+            689
+          ]
+        }
+      ]
+    },
+    {
+      "id": "745",
+      "file": "077.pdf",
+      "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2019 CASH AND CASH EQUIVALENTS, end of year。",
+      "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+      "source_kind": "pdf_native",
+      "operation": "read",
+      "source_value": "797957",
+      "submitted": "797957",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 3,
+          "header_y": 129.4,
+          "row_y": 478.1,
+          "section": "",
+          "row": "CASH AND CASH EQUIVALENTS, end of year",
+          "period": "2019",
+          "source_text": "797,957",
+          "value": "797957",
+          "x_range": [
+            878,
+            913
+          ]
+        }
+      ]
+    },
+    {
+      "id": "746",
+      "file": "077.pdf",
+      "question": "请计算 2021 Total Assets 与 2020 Total Assets 的差值。",
+      "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+      "source_kind": "pdf_native",
+      "operation": "subtract",
+      "source_value": "1602068",
+      "submitted": "1602068",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 139.0,
+          "row_y": 290.5,
+          "section": "",
+          "row": "Total Assets",
+          "period": "2021",
+          "source_text": "7,804,784",
+          "value": "7804784",
+          "x_range": [
+            745,
+            793
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 139.0,
+          "row_y": 290.5,
+          "section": "",
+          "row": "Total Assets",
+          "period": "2020",
+          "source_text": "6,202,716",
+          "value": "6202716",
+          "x_range": [
+            863,
+            911
+          ]
+        }
+      ]
+    },
+    {
+      "id": "747",
+      "file": "077.pdf",
+      "question": "请计算 2021 NET SALES 减 2021 COST OF SALES。",
+      "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+      "source_kind": "pdf_native",
+      "operation": "subtract",
+      "source_value": "3108513",
+      "submitted": "3108513",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 2,
+          "header_y": 146.2,
+          "row_y": 159.0,
+          "section": "",
+          "row": "NET SALES",
+          "period": "2021",
+          "source_text": "5,541,352",
+          "value": "5541352",
+          "x_range": [
+            644,
+            705
+          ]
+        },
+        {
+          "page": 2,
+          "header_y": 146.2,
+          "row_y": 185.5,
+          "section": "",
+          "row": "COST OF SALES",
+          "period": "2021",
+          "source_text": "2,432,839",
+          "value": "2432839",
+          "x_range": [
+            644,
+            705
+          ]
+        }
+      ]
+    },
+    {
+      "id": "750",
+      "file": "078.png",
+      "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Net product sales。",
+      "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "118573",
+      "submitted": "118573",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 229.5,
+          "section": "",
+          "row": "Net product sales",
+          "period": "2017",
+          "source_text": "118,573",
+          "value": "118573",
+          "x_range": [
+            876,
+            935
+          ]
+        }
+      ]
+    },
+    {
+      "id": "751",
+      "file": "078.png",
+      "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2016 Net service sales。",
+      "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "41322",
+      "submitted": "41322",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 256.0,
+          "section": "",
+          "row": "Net service sales",
+          "period": "2016",
+          "source_text": "41,322",
+          "value": "41322",
+          "x_range": [
+            768,
+            819
+          ]
+        }
+      ]
+    },
+    {
+      "id": "752",
+      "file": "078.png",
+      "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2015 Total net sales。",
+      "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "107006",
+      "submitted": "107006",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 284.0,
+          "section": "",
+          "row": "Total net sales",
+          "period": "2015",
+          "source_text": "107,006",
+          "value": "107006",
+          "x_range": [
+            647,
+            706
+          ]
+        }
+      ]
+    },
+    {
+      "id": "753",
+      "file": "078.png",
+      "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Cost of sales。",
+      "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "111934",
+      "submitted": "111934",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 340.0,
+          "section": "",
+          "row": "Cost of sales",
+          "period": "2017",
+          "source_text": "111,934",
+          "value": "111934",
+          "x_range": [
+            877,
+            936
+          ]
+        }
+      ]
+    },
+    {
+      "id": "754",
+      "file": "078.png",
+      "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2016 Net income。",
+      "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "2371",
+      "submitted": "2371",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 759.0,
+          "section": "",
+          "row": "Net income",
+          "period": "2016",
+          "source_text": "2,371",
+          "value": "2371",
+          "x_range": [
+            776,
+            818
+          ]
+        }
+      ]
+    },
+    {
+      "id": "755",
+      "file": "078.png",
+      "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Diluted earnings per share。",
+      "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "6.15",
+      "submitted": "6.15",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 815.0,
+          "section": "",
+          "row": "Diluted earnings per share",
+          "period": "2017",
+          "source_text": "6.15",
+          "value": "6.15",
+          "x_range": [
+            901,
+            936
+          ]
+        }
+      ]
+    },
+    {
+      "id": "756",
+      "file": "078.png",
+      "question": "请计算 2017 Total net sales 减 2017 Total operating expenses。",
+      "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+      "source_kind": "ocr",
+      "operation": "subtract",
+      "source_value": "4106",
+      "submitted": "4106",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 284.0,
+          "section": "",
+          "row": "Total net sales",
+          "period": "2017",
+          "source_text": "177,866",
+          "value": "177866",
+          "x_range": [
+            877,
+            936
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 508.5,
+          "section": "",
+          "row": "Total operating expenses",
+          "period": "2017",
+          "source_text": "173,760",
+          "value": "173760",
+          "x_range": [
+            877,
+            936
+          ]
+        }
+      ]
+    },
+    {
+      "id": "757",
+      "file": "078.png",
+      "question": "请计算 2015-2017 三年 Net income 合计。",
+      "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+      "source_kind": "ocr",
+      "operation": "sum",
+      "source_value": "6000",
+      "submitted": "6000",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 759.0,
+          "section": "",
+          "row": "Net income",
+          "period": "2015",
+          "source_text": "596",
+          "value": "596",
+          "x_range": [
+            676,
+            706
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 759.0,
+          "section": "",
+          "row": "Net income",
+          "period": "2016",
+          "source_text": "2,371",
+          "value": "2371",
+          "x_range": [
+            776,
+            818
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 759.0,
+          "section": "",
+          "row": "Net income",
+          "period": "2017",
+          "source_text": "3,033",
+          "value": "3033",
+          "x_range": [
+            892,
+            936
+          ]
+        }
+      ]
+    },
+    {
+      "id": "758",
+      "file": "078.png",
+      "question": "请计算 2017 Net product sales 与 Net service sales 的差值。",
+      "source_sha256": "5259874e14dc1f0ec4f37a84c5c7f33accc57f007234ea5635e3b3e88ab6d988",
+      "source_kind": "ocr",
+      "operation": "subtract",
+      "source_value": "59280",
+      "submitted": "59280",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 229.5,
+          "section": "",
+          "row": "Net product sales",
+          "period": "2017",
+          "source_text": "118,573",
+          "value": "118573",
+          "x_range": [
+            876,
+            935
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 205.0,
+          "row_y": 256.0,
+          "section": "",
+          "row": "Net service sales",
+          "period": "2017",
+          "source_text": "59,293",
+          "value": "59293",
+          "x_range": [
+            884,
+            935
+          ]
+        }
+      ]
+    },
+    {
+      "id": "760",
+      "file": "079.png",
+      "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2015 beginning cash and cash equivalents。",
+      "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "14557",
+      "submitted": "14557",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 153.5,
+          "section": "",
+          "row": "CASHANDCASHEQUIVALENTS,BEGINNINGOFPERIOD",
+          "period": "2015",
+          "source_text": "14,557",
+          "value": "14557",
+          "x_range": [
+            668,
+            714
+          ]
+        }
+      ]
+    },
+    {
+      "id": "761",
+      "file": "079.png",
+      "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash provided by operating activities。",
+      "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "18434",
+      "submitted": "18434",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 473.0,
+          "section": "",
+          "row": "Net cash provided by (used in) operating activities",
+          "period": "2017",
+          "source_text": "18,434",
+          "value": "18434",
+          "x_range": [
+            882,
+            930
+          ]
+        }
+      ]
+    },
+    {
+      "id": "762",
+      "file": "079.png",
+      "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2016 Purchases of marketable securities。",
+      "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "-7756",
+      "submitted": "-7756",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 603.0,
+          "section": "",
+          "row": "Purchasesofmarketablesecurities",
+          "period": "2016",
+          "source_text": "(7,756)",
+          "value": "-7756",
+          "x_range": [
+            777,
+            825
+          ]
+        }
+      ]
+    },
+    {
+      "id": "763",
+      "file": "079.png",
+      "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash used in investing activities。",
+      "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "-27819",
+      "submitted": "-27819",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 623.0,
+          "section": "",
+          "row": "Net cash provided by (used in) investing activities",
+          "period": "2017",
+          "source_text": "(27,819)",
+          "value": "-27819",
+          "x_range": [
+            878,
+            934
+          ]
+        }
+      ]
+    },
+    {
+      "id": "764",
+      "file": "079.png",
+      "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash provided by financing activities。",
+      "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "9860",
+      "submitted": "9860",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 744.5,
+          "section": "",
+          "row": "Net cash provided by (used in) financing activities",
+          "period": "2017",
+          "source_text": "9,860",
+          "value": "9860",
+          "x_range": [
+            890,
+            929
+          ]
+        }
+      ]
+    },
+    {
+      "id": "765",
+      "file": "079.png",
+      "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 ending cash and cash equivalents。",
+      "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "20522",
+      "submitted": "20522",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 805.5,
+          "section": "",
+          "row": "CASH AND CASH EQUIVALENTS, END OF PERIOD",
+          "period": "2017",
+          "source_text": "20,522",
+          "value": "20522",
+          "x_range": [
+            883,
+            929
+          ]
+        }
+      ]
+    },
+    {
+      "id": "766",
+      "file": "079.png",
+      "question": "请计算 2017 期末现金减期初现金。",
+      "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+      "source_kind": "ocr",
+      "operation": "subtract",
+      "source_value": "1188",
+      "submitted": "1188",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 805.5,
+          "section": "",
+          "row": "CASH AND CASH EQUIVALENTS, END OF PERIOD",
+          "period": "2017",
+          "source_text": "20,522",
+          "value": "20522",
+          "x_range": [
+            883,
+            929
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 153.5,
+          "section": "",
+          "row": "CASHANDCASHEQUIVALENTS,BEGINNINGOFPERIOD",
+          "period": "2017",
+          "source_text": "19,334",
+          "value": "19334",
+          "x_range": [
+            882,
+            930
+          ]
+        }
+      ]
+    },
+    {
+      "id": "767",
+      "file": "079.png",
+      "question": "请计算 2015-2017 三年 Cash paid for income taxes 合计。",
+      "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+      "source_kind": "ocr",
+      "operation": "sum",
+      "source_value": "1642",
+      "submitted": "1642",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 886.0,
+          "section": "",
+          "row": "Cash paid for income taxes, net of refunds",
+          "period": "2015",
+          "source_text": "273",
+          "value": "273",
+          "x_range": [
+            685,
+            712
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 886.0,
+          "section": "",
+          "row": "Cash paid for income taxes, net of refunds",
+          "period": "2016",
+          "source_text": "412",
+          "value": "412",
+          "x_range": [
+            793,
+            821
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 886.0,
+          "section": "",
+          "row": "Cash paid for income taxes, net of refunds",
+          "period": "2017",
+          "source_text": "957",
+          "value": "957",
+          "x_range": [
+            901,
+            929
+          ]
+        }
+      ]
+    },
+    {
+      "id": "768",
+      "file": "079.png",
+      "question": "请计算 2017 Sales and maturities of marketable securities 减 Purchases of marketable securities。",
+      "source_sha256": "826f2ce5f45d2407cdce44151627576c7ab9419ce1b63758e77a95466e8d576e",
+      "source_kind": "ocr",
+      "operation": "subtract",
+      "source_value": "23765",
+      "submitted": "23765",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 582.0,
+          "section": "",
+          "row": "Sales andmaturities of marketable securities",
+          "period": "2017",
+          "source_text": "9,988",
+          "value": "9988",
+          "x_range": [
+            890,
+            929
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 138.0,
+          "row_y": 603.0,
+          "section": "",
+          "row": "Purchasesofmarketablesecurities",
+          "period": "2017",
+          "source_text": "(13,777)",
+          "value": "-13777",
+          "x_range": [
+            878,
+            933
+          ]
+        }
+      ]
+    },
+    {
+      "id": "770",
+      "file": "080.png",
+      "question": "请从 80.png 的“Historical Results financial statements”中提取：2013 Closing Cash Balance。",
+      "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "181210",
+      "submitted": "181210",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 27.0,
+          "row_y": 976.5,
+          "section": "FINANCIALSTATEMENTS",
+          "row": "Closing Cash Balance",
+          "period": "2013",
+          "source_text": "181,210",
+          "value": "181210",
+          "x_range": [
+            442,
+            511
+          ]
+        }
+      ]
+    },
+    {
+      "id": "771",
+      "file": "080.png",
+      "question": "请从 80.png 的“Historical Results financial statements”中提取：2017 Revenue。",
+      "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "158311",
+      "submitted": "158311",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 27.0,
+          "row_y": 85.5,
+          "section": "FINANCIALSTATEMENTS",
+          "row": "Revenue",
+          "period": "2017",
+          "source_text": "158,311",
+          "value": "158311",
+          "x_range": [
+            899,
+            971
+          ]
+        }
+      ]
+    },
+    {
+      "id": "773",
+      "file": "080.png",
+      "question": "请从 80.png 的“Historical Results financial statements”中提取：2016 Total Assets。",
+      "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "295951",
+      "submitted": "295951",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 27.0,
+          "row_y": 441.5,
+          "section": "FINANCIALSTATEMENTS",
+          "row": "Total Assets",
+          "period": "2016",
+          "source_text": "295,951",
+          "value": "295951",
+          "x_range": [
+            778,
+            856
+          ]
+        }
+      ]
+    },
+    {
+      "id": "774",
+      "file": "080.png",
+      "question": "请从 80.png 的“Historical Results financial statements”中提取：2014 Cash from Operations。",
+      "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "37505",
+      "submitted": "37505",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 27.0,
+          "row_y": 748.5,
+          "section": "FINANCIALSTATEMENTS",
+          "row": "Cash from Operations",
+          "period": "2014",
+          "source_text": "37,505",
+          "value": "37505",
+          "x_range": [
+            556,
+            626
+          ]
+        }
+      ]
+    },
+    {
+      "id": "775",
+      "file": "080.png",
+      "question": "请从 80.png 的“Historical Results financial statements”中提取：2017 Shareholder’s Equity。",
+      "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+      "source_kind": "ocr",
+      "operation": "read",
+      "source_value": "293627",
+      "submitted": "293627",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 27.0,
+          "row_y": 602.5,
+          "section": "FINANCIALSTATEMENTS",
+          "row": "Shareholder'sEquity",
+          "period": "2017",
+          "source_text": "293,627",
+          "value": "293627",
+          "x_range": [
+            890,
+            970
+          ]
+        }
+      ]
+    },
+    {
+      "id": "776",
+      "file": "080.png",
+      "question": "请计算 2017 Revenue 减 2017 COGS。",
+      "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+      "source_kind": "ocr",
+      "operation": "subtract",
+      "source_value": "99736",
+      "submitted": "99736",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 27.0,
+          "row_y": 85.5,
+          "section": "FINANCIALSTATEMENTS",
+          "row": "Revenue",
+          "period": "2017",
+          "source_text": "158,311",
+          "value": "158311",
+          "x_range": [
+            899,
+            971
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 27.0,
+          "row_y": 102.0,
+          "section": "FINANCIALSTATEMENTS",
+          "row": "Cost of Goods Sold (COGS)",
+          "period": "2017",
+          "source_text": "58,575",
+          "value": "58575",
+          "x_range": [
+            914,
+            975
+          ]
+        }
+      ]
+    },
+    {
+      "id": "777",
+      "file": "080.png",
+      "question": "请计算 2013 Closing Cash Balance 与 2012 Closing Cash Balance 的差值。",
+      "source_sha256": "3556cdabe3db23178696e53d051ee6a0ef5831a467263ac894d4a470038ff2cd",
+      "source_kind": "ocr",
+      "operation": "subtract",
+      "source_value": "13239",
+      "submitted": "13239",
+      "status": "agrees",
+      "operands": [
+        {
+          "page": 1,
+          "header_y": 27.0,
+          "row_y": 976.5,
+          "section": "FINANCIALSTATEMENTS",
+          "row": "Closing Cash Balance",
+          "period": "2013",
+          "source_text": "181,210",
+          "value": "181210",
+          "x_range": [
+            442,
+            511
+          ]
+        },
+        {
+          "page": 1,
+          "header_y": 27.0,
+          "row_y": 976.5,
+          "section": "FINANCIALSTATEMENTS",
+          "row": "Closing Cash Balance",
+          "period": "2012",
+          "source_text": "167,971",
+          "value": "167971",
+          "x_range": [
+            323,
+            398
+          ]
+        }
+      ]
+    }
+  ]
+}

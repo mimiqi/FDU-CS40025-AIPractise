@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "499",
+    "q02": "500",
+    "q03": "501",
+    "q04": "502",
+    "q05": "503",
+    "q06": "504",
+    "q07": "505",
+    "q08": "506",
+    "q09": "507",
+    "q10": "508"
+  },
+  "response": {
+    "id": "chatcmpl-8e7ac32a-472a-9ab5-baf5-bad03cbff8b3",
+    "object": "chat.completion",
+    "created": 1795087310,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"key\":\"q01\",\"answer\":\"Nutrition Facts\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"顶部标题 Nutrition Facts\"}},\n  {\"key\":\"q02\",\"answer\":\"英语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头与内容均为英文\"}},\n  {\"key\":\"q03\",\"answer\":2,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"左侧字段名列与右侧数值列，共2列\"}},\n  {\"key\":\"q04\",\"answer\":\"Amount Per Serving\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头 Amount Per Serving\"}},\n  {\"key\":\"q05\",\"answer\":\"% Daily Value\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头 % Daily Value（OCR作%Dally Value）\"}},\n  {\"key\":\"q06\",\"answer\":\"About 1/4 cup (7g)\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Serving Size About 1/4 cup (7g)\"}},\n  {\"key\":\"q07\",\"answer\":\"About 4\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Servings Per Container About 4\"}},\n  {\"key\":\"q08\",\"answer\":25,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Calories 25\"}},\n  {\"key\":\"q09\",\"answer\":\"0g\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total Fat 0g\"}},\n  {\"key\":\"q10\",\"answer\":[\"0mg\",\"6g\",\"4g\",\"0g\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Sodium 0mg、Total Carbohydrate 6g、Sugars 4g、Protein 0g\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2833,
+      "total_tokens": 3242,
+      "completion_tokens": 409,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 98,
+        "text_tokens": 2735
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

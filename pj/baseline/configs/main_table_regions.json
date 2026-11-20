@@ -1,0 +1,377 @@
+{
+  "012.jpg": {
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "page": 1,
+    "bbox": [119, 395, 952, 542],
+    "column_edges": [119, 185, 210, 290, 366, 453, 530, 611, 690, 787, 871, 952],
+    "require_raster_grid": true,
+    "col_count": 11,
+    "edge_headers": {"right": {"bbox": [872, 396, 949, 411], "text": "Remarks"}},
+    "scope": "TGT 数学表的边缘字段是 Course of Study 和 Remarks。三张 TGT 表均有课程、窄序号、三年各两列、总分、满分、备注。顶部 Co-Scholastic 表的三列独立。"
+  },
+  "027.webp": {
+    "source_sha256": "13733dc9ad4198d3013d4591c3aeee1e39293c66a4dfab3ee4bfff8a9105ca1b",
+    "page": 1,
+    "bbox": [23, 65, 976, 936],
+    "column_edges": [23, 232, 354, 465, 574, 684, 779, 879, 976],
+    "col_count": 8,
+    "edge_headers": {
+      "left": {"bbox": [239, 68, 350, 111], "text": "GLM-OCR"},
+      "right": {"bbox": [884, 73, 975, 142], "text": "GPT-5.2-2025-12-11"}
+    },
+    "scope": "OCR 模型对比。首列为无表头的指标列，右侧七个模型各占一列。第一个可见模型标题是 GLM-OCR，最右完整模型名跨两行。"
+  },
+  "035.png": {
+    "source_sha256": "9b39f21f42aff33eeaaeb1fd73375169c1e8187d2d43cd9676b7c43defff519b",
+    "page": 1,
+    "bbox": [13, 66, 991, 924],
+    "column_edges": [13, 241, 403, 557, 695, 867, 991],
+    "col_count": 6,
+    "edge_headers": {
+      "left": {"bbox": [20, 163, 223, 209], "text": "Concise and readable"},
+      "right": {"bbox": [897, 78, 966, 133], "text": "MDX"}
+    },
+    "scope": "文档格式对比矩阵。一个特性列和五个格式列。左列无独立表头，首个可见字段是 Concise and readable。"
+  },
+  "036.jpg": {
+    "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+    "page": 1,
+    "bbox": [15, 551, 993, 729],
+    "column_edges": [15, 63, 138, 359, 460, 533, 620, 714, 862, 947, 993],
+    "col_count": 10,
+    "edge_headers": {
+      "left": {"bbox": [18, 579, 54, 623], "text": "项号"},
+      "right": {"bbox": [949, 556, 985, 596], "text": "征免"}
+    },
+    "scope": "报关单下部逐项商品明细表，按十个印刷字段分列。上方报关表单及底部签署栏分开。"
+  },
+  "039.png": {
+    "source_sha256": "f374e5b680eaf29f16495b919f5381b6066b6175b6cb013ba8e0a67eb750b976",
+    "page": 1,
+    "bbox": [3, 34, 993, 976],
+    "column_edges": [3, 155, 270, 438, 622, 804, 993],
+    "col_count": 6,
+    "edge_headers": {
+      "left": {"bbox": [3, 38, 72, 79], "text": "Variable"},
+      "right": {"bbox": [839, 81, 952, 123], "text": "Bootstrap SE*"}
+    },
+    "scope": "回归系数主表，Variable、Category 加两组各两列。自评当前健康效用分与中度 AD 效用下降是两个单独的模型。"
+  },
+  "057.jpg": {
+    "source_sha256": "152fcd6e6ba3bae663ea83beb313428287ca05904ec9d3545266ba5137233f27",
+    "page": 1,
+    "bbox": [30, 104, 968, 855],
+    "column_edges": [30, 171, 263, 484, 709, 968],
+    "col_count": 5,
+    "edge_headers": {"right": {"bbox": [764, 110, 917, 148], "text": "人均奖金"}},
+    "scope": "薪酬图按公司、年份和三种指标对齐为五列。左上区域的媒体标识和注解不算指标。"
+  },
+  "017.jpg": {
+    "source_sha256": "aa76f776fb6e15eb1e96fd0cfdbb4a5bc852482ff7cea2afb7b57840246d362a",
+    "page": 1,
+    "bbox": [68, 151, 692, 593],
+    "column_edges": [68, 173, 219, 562, 631, 692],
+    "edge_headers": {
+      "left": {
+        "bbox": [70, 153, 173, 182],
+        "text": "Ranking"
+      }
+    },
+    "scope": "District 1 排名表。表头和数据使用 Ranking、Pts、School、District、CC? 五列。District 2 使用同样的五列。",
+    "col_count": 5
+  },
+  "020.png": {
+    "source_sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+    "page": 1,
+    "bbox": [0, 0, 1000, 836],
+    "column_edges": [0, 384, 514, 637, 758, 879, 1000],
+    "col_count": 6,
+    "edge_headers": {
+      "left": {"bbox": [0, 214, 365, 356], "text": "Program 1.1: Food regulatory activity and services to the Minister and Parliament"},
+      "right": {"bbox": [887, 0, 1000, 149], "text": "2015-16 Forward year 3"}
+    },
+    "scope": "上方计划支出表由一列项目和五列年度组成，左列第一处可见字段是 Program 1.1。下方 staffing 表单独计。"
+  },
+  "021.jpg": {
+    "source_sha256": "45b39e126d43046f4e06a626361dc3f3f8cc8b658591a0926ca7ae87c8f2daae",
+    "page": 1,
+    "bbox": [9, 11, 992, 984],
+    "column_edges": [9, 337, 663, 992],
+    "edge_headers": {
+      "left": {
+        "bbox": [15, 16, 330, 86],
+        "text": "Material"
+      },
+      "right": {
+        "bbox": [669, 16, 988, 86],
+        "text": "Si%"
+      }
+    },
+    "scope": "全图材料数据表。Material、C% 和 Si% 三列贯穿表头和各材料上下限与实测值。",
+    "col_count": 3
+  },
+  "022.png": {
+    "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+    "page": 1,
+    "bbox": [0, 0, 1000, 1000],
+    "column_edges": [0, 384, 514, 637, 758, 879, 1000],
+    "col_count": 6,
+    "edge_headers": {
+      "left": {"bbox": [0, 105, 174, 132], "text": "ASSETS"},
+      "right": {"bbox": [888, 0, 1000, 68], "text": "Forward estimate 2015-16"}
+    },
+    "scope": "财务状况表有项目列及五个年度列，最左首个可见字段 ASSETS，最右三行组成同一年度表头。"
+  },
+  "024.png": {
+    "source_sha256": "5a45bf120fba1442f19433bb504e72b1b90a9fc8987a4d18adf06848cea6f946",
+    "page": 1,
+    "bbox": [0, 1, 999, 996],
+    "column_edges": [0, 303, 419, 535, 652, 769, 885, 999],
+    "edge_headers": {
+      "left": {
+        "bbox": [0, 42, 302, 118],
+        "text": "Services Performed"
+      },
+      "right": {
+        "bbox": [888, 79, 998, 155],
+        "text": "Total"
+      }
+    },
+    "scope": "左列是服务项目。住宅和小型商业客户各细分 Inland、Mild、Total 三列。最右是小型商业客户组下的 Total。",
+    "col_count": 7
+  },
+  "026.png": {
+    "source_sha256": "f006d86e07c6c44e5de8d09d20a87ca5c8493d9036dedfe9b33d491851e56de7",
+    "page": 1,
+    "bbox": [0, 0, 998, 997],
+    "column_edges": [0, 289, 385, 500, 606, 711, 818, 923, 998],
+    "edge_headers": {
+      "left": {
+        "bbox": [0, 124, 279, 182],
+        "text": "Target"
+      },
+      "right": {
+        "bbox": [924, 14, 998, 114],
+        "text": "YTD"
+      }
+    },
+    "scope": "药物给药偏差表。最左列表头格为空，首个可见字段名是 Target。最右汇总列标题为 YTD。",
+    "col_count": 8
+  },
+  "029.png": {
+    "source_sha256": "618ac7a886d7ef4a02097b460b6f3d94114fd90176de7ab9a56101807324a34a",
+    "page": 1,
+    "bbox": [0, 1, 998, 383],
+    "column_edges": [0, 531, 797, 998],
+    "edge_headers": {
+      "left": {
+        "bbox": [0, 32, 518, 73],
+        "text": "Fag"
+      },
+      "right": {
+        "bbox": [809, 10, 992, 73],
+        "text": "Antall grupper"
+      }
+    },
+    "scope": "上方课程选择表。Fag、Antall endelig valg、Antall grupper 三列。下半表延续同列。",
+    "col_count": 3
+  },
+  "032.jpg": {
+    "source_sha256": "41d1f786352ce884a0f2805800f2007274732f59e9986c91b1f354bebef91508",
+    "page": 1,
+    "bbox": [7, 160, 991, 981],
+    "column_edges": [7, 194, 380, 568, 800, 991],
+    "edge_headers": {
+      "left": {
+        "bbox": [16, 160, 186, 242],
+        "text": "编号"
+      },
+      "right": {
+        "bbox": [811, 160, 985, 242],
+        "text": "分数"
+      }
+    },
+    "scope": "Excel测试成绩单的五列字段。合并标题在列名上方，分数保持在最右。",
+    "col_count": 5
+  },
+  "037.jpg": {
+    "source_sha256": "9766760a47e05d05d7dc5816b78379f74be36bc48b863aa3dc0646d2ea5bac13",
+    "page": 1,
+    "bbox": [0, 78, 999, 995],
+    "column_edges": [0, 169, 272, 414, 559, 703, 845, 999],
+    "edge_headers": {
+      "left": {
+        "bbox": [2, 78, 165, 148],
+        "text": "上午"
+      },
+      "right": {
+        "bbox": [850, 78, 995, 151],
+        "text": "星期五"
+      }
+    },
+    "scope": "课程表有时段轴与节次轴，加星期一至星期五共七列。午会和课间操行跨天合并。",
+    "col_count": 7
+  },
+  "040.png": {
+    "source_sha256": "124d566b9d565eb12dee940adeae0001c51864da37f708913352122b488362f8",
+    "page": 1,
+    "bbox": [0, 2, 998, 442],
+    "column_edges": [0, 279, 435, 585, 746, 905, 998],
+    "edge_headers": {
+      "left": {
+        "bbox": [0, 102, 268, 146],
+        "text": "Gender"
+      },
+      "right": {
+        "bbox": [908, 6, 997, 52],
+        "text": "P"
+      }
+    },
+    "scope": "上半人口统计组。左边空白表头下首个字段是 Gender，Control 和 Case 各有数量、比例两列，最右 P 列。",
+    "col_count": 6
+  },
+  "043.jpg": {
+    "source_sha256": "b2a0499fa988c86112e3a1c479f007b433936bed939384ba592d35ea86d50c44",
+    "page": 1,
+    "bbox": [2, 4, 995, 986],
+    "column_edges": [2, 218, 474, 995],
+    "edge_headers": {
+      "left": {
+        "bbox": [7, 18, 213, 88],
+        "text": "分类"
+      },
+      "right": {
+        "bbox": [483, 18, 986, 88],
+        "text": "二级"
+      }
+    },
+    "scope": "分类、一级、二级三栏为整个能力表的同一组表头。",
+    "col_count": 3
+  },
+  "044.jpg": {
+    "source_sha256": "87f3d7bde2919013e9fa2df20a09157faa154fef86d79bc35d98b369437261fb",
+    "page": 1,
+    "bbox": [3, 16, 993, 985],
+    "column_edges": [3, 194, 357, 531, 637, 759, 874, 993],
+    "edge_headers": {
+      "left": {
+        "bbox": [8, 84, 190, 190],
+        "text": "标段（包）编号"
+      },
+      "right": {
+        "bbox": [880, 54, 987, 226],
+        "text": "合同签订时间"
+      }
+    },
+    "scope": "中标结果表包含七列，最右合同签订时间在同一表头格分两行。",
+    "col_count": 7
+  },
+  "045.jpg": {
+    "source_sha256": "2945e4cc694935c8e6c433ba75972c1f63555e1185702fb949f28f3977e902cd",
+    "page": 1,
+    "bbox": [8, 64, 986, 385],
+    "column_edges": [8, 370, 620, 823, 986],
+    "edge_headers": {
+      "left": {
+        "bbox": [8, 80, 365, 137],
+        "text": "Methods"
+      },
+      "right": {
+        "bbox": [830, 79, 981, 133],
+        "text": "TEDS"
+      }
+    },
+    "scope": "上方 FinTabNet 子表。Methods、Training Dataset、S-TEDS、TEDS 四列，下面 PubTabNet 沿用该指标序列。",
+    "col_count": 4
+  },
+  "048.jpg": {
+    "source_sha256": "295a7fa9cf28bb59fc8174c8239fa99a777baa5988848b68c3ef3d4f32cd0164",
+    "page": 1,
+    "bbox": [12, 6, 995, 996],
+    "column_edges": [12, 442, 718, 995],
+    "edge_headers": {
+      "left": {
+        "bbox": [17, 8, 430, 52],
+        "text": "项目"
+      },
+      "right": {
+        "bbox": [726, 15, 991, 57],
+        "text": "年初余额"
+      }
+    },
+    "scope": "左边为资产项目，金额按期末余额和年初余额分列。流动与非流动资产各分区仍使用同一列头。",
+    "col_count": 3
+  },
+  "016.jpg": {
+    "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "page": 1,
+    "bbox": [103, 325, 635, 574],
+    "column_edges": [103, 204, 635],
+    "col_count": 2,
+    "edge_headers": {
+      "left": {"bbox": [103, 325, 635, 352], "text": "Component & Specification"},
+      "right": {"bbox": [103, 325, 635, 352], "text": "Component & Specification"}
+    },
+    "scope": "红字 Photoelectric effect apparatus 下方的规格表，表头 Component & Specification 横跨左右两列。上方 Socket 为另一物品的续表。"
+  },
+  "018.jpg": {
+    "source_sha256": "2bc1ed3bd2ca10b4eb66dc4b032fab40406d74a0a4a00e6394a983d29e81a53a",
+    "page": 1,
+    "bbox": [285, 624, 714, 906],
+    "header_y_at_edges": [[624, 648], [633, 661]],
+    "col_count": 3,
+    "scope": "ART. 03 标题下的年度燃料消费表，与同页 Teatro Principal、Casa Consistorial 和 Nuevas oficinas 的消费量题使用同一表。"
+  },
+  "019.jpg": {
+    "source_sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+    "page": 1,
+    "bbox": [158, 226, 527, 282],
+    "column_edges": [158, 204, 414, 527],
+    "col_count": 3,
+    "scope": "左上水流数据表，按 Nr.、Gaminių pogrupis、Vandens srautas 三列计数。OCR 各列证据来自表头下方的同一组数据行。"
+  },
+  "046.jpg": {
+    "source_sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+    "page": 1,
+    "bbox": [7, 14, 993, 153],
+    "column_edges": [7, 169, 393, 514, 672, 829, 993],
+    "col_count": 6,
+    "scope": "表单首行的用车部门、用车时间、乘车人数各占一对字段与值。后面车牌和审批区的竖线属于各自的区块。"
+  },
+  "047.jpg": {
+    "source_sha256": "02b514f783eff460336d62eeaa19ad1b387a43ff4e4c262a2a68da356d4d8117",
+    "page": 1,
+    "bbox": [14, 10, 844, 143],
+    "column_edges": [14, 118, 230, 328, 433, 568, 642, 748, 844],
+    "col_count": 8,
+    "scope": "上方基本资料区每行有四对字段和值。右侧贯穿基本资料区的无文字空白框未计入数据列。"
+  },
+  "049.jpg": {
+    "source_sha256": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "page": 1,
+    "bbox": [12, 650, 987, 825],
+    "column_edges": [12, 148, 315, 482, 650, 817, 987],
+    "col_count": 6,
+    "edge_headers": {
+      "left": {"bbox": [12, 650, 148, 715], "text": "尺码"},
+      "right": {"bbox": [817, 650, 987, 715], "text": "XL"}
+    },
+    "scope": "下半部商品数据区。一个行名列加 XS、S、M、L、XL 五个尺码列，衣长和胸围都重复这组列。"
+  },
+  "051.jpg": {
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "page": 1,
+    "bbox": [23, 548, 970, 780],
+    "header_y_at_edges": [[549, 581], [575, 608]],
+    "col_count": 9,
+    "scope": "下方按商品逐行列出的明细。同一表头随扫描倾斜，题目所问列数及边缘表头使用这块明细。"
+  },
+  "052.jpg": {
+    "source_sha256": "4dc5ea620d7ee114a8962a2d47d658d8768dad86dacc7efa6a8de5a5e53a7c72",
+    "page": 1,
+    "bbox": [25, 547, 932, 870],
+    "header_y_at_edges": [[550, 589], [549, 590]],
+    "col_count": 9,
+    "scope": "下方逐行排列两种注塑机的商品明细。题目所问列数和边缘表头使用这块明细。"
+  }
+}

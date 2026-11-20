@@ -1,0 +1,165 @@
+{
+  "base_sha256": "738b80e8e7f4d0bab7dc6b7a4893975ca304355d51782bbd296ee4cd83656c69",
+  "sha256": "395607566c8a61fa738ed8344fa5c940b0c59e4b476dd4c0778072a15346035e",
+  "api_requests": 0,
+  "platform_score": null,
+  "checked_ids": [
+    "1",
+    "25",
+    "43",
+    "248",
+    "669",
+    "679",
+    "699",
+    "869"
+  ],
+  "changed_ids": [
+    "248"
+  ],
+  "preserved_questions": 907,
+  "output": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\candidate_81_70_blind_review36\\submission.xlsx",
+  "submission_check": {
+    "rows": 908,
+    "nonempty": 906,
+    "blank": 2,
+    "format_valid": true
+  },
+  "content_evidence_sha256": "39e8fc9f89ff62a64d168403a80075ca12f03e4c5edfe8c6dadc5ad1326c1e75",
+  "comparisons": [
+    {
+      "id": "1",
+      "source": "001.pdf",
+      "source_sha256": "eea4261c420dd6c877587281e992141a5b22438f56daaf959dcbb79aa148bd8d",
+      "source_geometry": [
+        11,
+        4
+      ],
+      "cells_in_scope": 34,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "25",
+      "source": "006.pdf",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "source_geometry": [
+        10,
+        3
+      ],
+      "cells_in_scope": 12,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "43",
+      "source": "006.pdf",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "source_geometry": [
+        7,
+        5
+      ],
+      "cells_in_scope": 11,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "248",
+      "source": "025.png",
+      "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+      "before": "[\"Once every two years\",\"Once every three years\",\"Once every four years or less frequently\",\"Don't know/Refused\"]",
+      "after": "[\"Once every two years\",\"Once every three years\",\"Once every four years or less frequently\"]",
+      "evidence": "025.png Small Commercial Customers → Total 里三个实际频率选项为6、2、5；Don’t know/Refused 为4但不表示频率，安装时间行也不属于此分组。"
+    },
+    {
+      "id": "669",
+      "source": "070.pdf",
+      "source_sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+      "source_geometry": [
+        9,
+        5
+      ],
+      "cells_in_scope": 5,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "679",
+      "source": "071.pdf",
+      "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+      "source_geometry": [
+        39,
+        25
+      ],
+      "cells_in_scope": 29,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "699",
+      "source": "073.pdf",
+      "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+      "source_geometry": [
+        18,
+        20
+      ],
+      "cells_in_scope": 24,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "869",
+      "source": "090.png",
+      "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+      "source_geometry": [
+        8,
+        6
+      ],
+      "cells_in_scope": 24,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    }
+  ],
+  "evidence_sha256": "deffb7f58c301858baaf5cd028802789d65f64b9d648851aa0effe01f97f9d3c"
+}

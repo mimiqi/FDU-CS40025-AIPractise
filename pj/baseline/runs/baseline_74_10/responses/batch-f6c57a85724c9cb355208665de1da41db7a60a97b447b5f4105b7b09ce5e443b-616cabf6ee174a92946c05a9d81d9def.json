@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "209",
+    "q02": "210",
+    "q03": "211",
+    "q04": "212",
+    "q05": "213",
+    "q06": "214",
+    "q07": "215",
+    "q08": "216",
+    "q09": "217",
+    "q10": "218"
+  },
+  "response": {
+    "id": "chatcmpl-643e75f7-6161-98ca-9071-ab7bf61efd94",
+    "object": "chat.completion",
+    "created": 1795087162,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"页面顶部无可见表标题，仅有列头 Estimated actual 2011-12 等\"}},{\"key\":\"q02\",\"answer\":\"英语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"ASSETS/LIABILITIES/EQUITY、Cash and cash equivalents 等均为英文\"}},{\"key\":\"q03\",\"answer\":6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"行标签列+5个年度列(2011-12至2015-16)共6列\"}},{\"key\":\"q04\",\"answer\":\"\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列为行标签列，无表头文字\"}},{\"key\":\"q05\",\"answer\":\"Forward estimate 2015-16\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头 Forward estimate 2015-16\"}},{\"key\":\"q06\",\"answer\":12884,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total assets 行 × 2011-12 列 = 12,884\"}},{\"key\":\"q07\",\"answer\":13178,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total assets 行 × 2012-13 列 = 13,178\"}},{\"key\":\"q08\",\"answer\":7615,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total liabilities 行 × 2013-14 列 = 7,615\"}},{\"key\":\"q09\",\"answer\":5563,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total equity 行 × 2015-16 列 = 5,563\"}},{\"key\":\"q10\",\"answer\":[\"2806\",\"6485\",\"5735\",3],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Cash and cash equivalents 2011-12=2,806；Receivables 2012-13=6,485；Employees 2014-15=5,735；估算年度列=2012-13/2013-14/2014-15/2015-16\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7191,
+      "total_tokens": 7751,
+      "completion_tokens": 560,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 306,
+        "text_tokens": 6885
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

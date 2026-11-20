@@ -1,0 +1,26 @@
+{
+  "submission_check": {
+    "rows": 908,
+    "nonempty": 905,
+    "blank": 3,
+    "format_valid": true
+  },
+  "changed_ids": [
+    "126",
+    "247",
+    "278",
+    "647",
+    "687"
+  ],
+  "changed_count": 5,
+  "unchanged_count": 903,
+  "restored_108_188_to_baseline": true,
+  "all_extract_and_structure_unchanged": true,
+  "id_types_and_order_unchanged": true,
+  "source_answers_copied_exactly": true,
+  "baseline_snapshot_files_unchanged": 315,
+  "new_api_requests": 0,
+  "official_score": null,
+  "sha256": "5e9bacb0d87fb1493c135093b606291581b6e6962024cf0dad583e0d8af688ca",
+  "bytes": 28722
+}

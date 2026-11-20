@@ -1,0 +1,116 @@
+{
+  "799": {
+    "file": "083.png",
+    "question": "请恢复 83.png 中“The Error Rate on Different Forms”的表头行结构。",
+    "source_sha256": "2d3b32ae900621eb61e53d4bf6e8dcd82dd7bf92c621e1d190405ab673e47a06",
+    "kind": "reviewed_grid",
+    "top_rows": 3,
+    "left_cols": 0,
+    "row_count": 11,
+    "col_count": 7,
+    "merges": [
+      [
+        0,
+        0,
+        1,
+        7
+      ],
+      [
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        4,
+        2,
+        1
+      ],
+      [
+        1,
+        5,
+        1,
+        2
+      ],
+      [
+        3,
+        1,
+        1,
+        6
+      ],
+      [
+        7,
+        1,
+        1,
+        6
+      ]
+    ],
+    "labels": [
+      [
+        0,
+        0,
+        "The Error Rate on Different Forms"
+      ],
+      [
+        1,
+        0,
+        "Form name"
+      ],
+      [
+        1,
+        1,
+        "A"
+      ],
+      [
+        1,
+        2,
+        "B"
+      ],
+      [
+        1,
+        3,
+        "Total fields\n(X = A × B)"
+      ],
+      [
+        1,
+        4,
+        "Fields with errors (Y)"
+      ],
+      [
+        1,
+        5,
+        "Error rate* (Y/X) × 100 (%)"
+      ],
+      [
+        2,
+        5,
+        "X/Y"
+      ],
+      [
+        2,
+        6,
+        "%age"
+      ]
+    ],
+    "evidence": "083.png 完整网格共11行7列。前3行为标题和两层表头，另有2个风险分组行、5个明细行和1个合计行。Error rate 后为上标星号。"
+  }
+}

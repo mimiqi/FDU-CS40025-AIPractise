@@ -1,0 +1,1080 @@
+{
+  "72": {
+    "file": "010.png",
+    "question": "Day 1 的主题是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "机会发现",
+    "evidence": "顶部 Day 1 彩色小标题。"
+  },
+  "73": {
+    "file": "010.png",
+    "question": "Day 4 上午 9:30-12:00 的任务是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "产品开发推进",
+    "evidence": "Day 4 与 9:30–12:00 交叉的任务卡标题。"
+  },
+  "75": {
+    "file": "010.png",
+    "question": "Day 6 下午 14:00-17:30 包含哪些事项？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "[\"发布成果与成长\",\"家长结营交接\"]",
+    "evidence": "Day 6 的 14:00–17:30 卡片，两个事项按从上到下读取。"
+  },
+  "76": {
+    "file": "010.png",
+    "question": "Day 3 晚上 19:00-21:00 的产出是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "产品原型v1.0",
+    "evidence": "Day 3 与 19:00–21:00 交叉处 MVP开发推进卡片的绿色产出标签。"
+  },
+  "77": {
+    "file": "010.png",
+    "question": "哪一天有“项目路演”？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "Day 6",
+    "evidence": "9:30–12:00 的项目路演卡片位于 Day 6 列。"
+  },
+  "83": {
+    "file": "010.png",
+    "question": "哪些天包含绿色“成果”标签？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "[\"Day 1\",\"Day 3\",\"Day 4\",\"Day 5\",\"Day 6\"]",
+    "evidence": "按绿色标签文字包含“成果”判断，Day 1 有成果启动，Day 3、4、5、6 各有成果标签。"
+  },
+  "85": {
+    "file": "010.png",
+    "question": "Day 5 的主题是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "迭代与表达",
+    "evidence": "顶部 Day 5 彩色小标题。"
+  },
+  "86": {
+    "file": "010.png",
+    "question": "Day 6 的主题是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "路演与成果",
+    "evidence": "顶部 Day 6 彩色小标题。"
+  },
+  "87": {
+    "file": "010.png",
+    "question": "Day 2 上午 9:30-12:00 的任务是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "AI应用商业探索",
+    "evidence": "Day 2 与 9:30–12:00 交叉的任务卡标题。"
+  },
+  "88": {
+    "file": "010.png",
+    "question": "Day 5 上午 9:30-12:00 的 BP 模块是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "Business",
+    "evidence": "Day 5 上午项目商业闭环构建卡片的 BP 模块标签。"
+  },
+  "89": {
+    "file": "010.png",
+    "question": "Day 4 下午 14:00-17:30 包含哪两个任务？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "[\"用户验证实验\",\"基于数据分析\"]",
+    "evidence": "Day 4 与 14:00–17:30 交叉的卡片，上下两项。"
+  },
+  "90": {
+    "file": "010.png",
+    "question": "Day 6 下午 14:00-17:30 包含哪两个事项？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "[\"发布成果与成长\",\"家长结营交接\"]",
+    "evidence": "Day 6 与 14:00–17:30 交叉的卡片，上下两项。"
+  },
+  "95": {
+    "file": "010.png",
+    "question": "Day 3 下午的开发实战卡片产出标签是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "开发方案+技术路径",
+    "evidence": "Day 3 下午 MVP AI开发实战标题下的紫色标签。"
+  },
+  "96": {
+    "file": "010.png",
+    "question": "Day 4 上午 9:30-12:00 的成果标签是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "成果：产品原型v2.0",
+    "evidence": "Day 4 上午产品开发推进卡片中的绿色标签。"
+  },
+  "110": {
+    "file": "012.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "answer": "English",
+    "evidence": "Co-Scholastic Achievement、Course of Study 等标题与正文使用英语。"
+  },
+  "122": {
+    "file": "013.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "answer": "Item No",
+    "evidence": "设备名标题行最左侧标签，下一个标签为 Item Name。"
+  },
+  "131": {
+    "file": "014.jpg",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+    "answer": "2",
+    "evidence": "上方 Straight sewing machine 规格表有左边参数和右边值两列。"
+  },
+  "132": {
+    "file": "014.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+    "answer": "Stitch type",
+    "evidence": "上方 Straight sewing machine 规格表左上角印出的第一项字段。"
+  },
+  "139": {
+    "file": "015.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "a33cb360c998f2b055bb5e03caa281bec62395c23ecb1019d4f41b8fe2e77717",
+    "answer": "Circular Coil",
+    "evidence": "第一个部件编号 1.1 的 Item Name 值。"
+  },
+  "140": {
+    "file": "015.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "a33cb360c998f2b055bb5e03caa281bec62395c23ecb1019d4f41b8fe2e77717",
+    "answer": "English",
+    "evidence": "Circular Coil 与 Conical Conductor 等标题和参数说明使用英语。"
+  },
+  "141": {
+    "file": "015.jpg",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "a33cb360c998f2b055bb5e03caa281bec62395c23ecb1019d4f41b8fe2e77717",
+    "answer": "2",
+    "evidence": "按第一个 Circular Coil 规格表，参数名在左，规格值在右。"
+  },
+  "142": {
+    "file": "015.jpg",
+    "question": "该表可见主表最左侧的表头或字段名是什么？",
+    "source_sha256": "a33cb360c998f2b055bb5e03caa281bec62395c23ecb1019d4f41b8fe2e77717",
+    "answer": "No. Of Turns",
+    "evidence": "按 Circular Coil 主规格表第一条分列参数左格。"
+  },
+  "144": {
+    "file": "015.jpg",
+    "question": "请提取“第一个物品名称”对应的值。",
+    "source_sha256": "a33cb360c998f2b055bb5e03caa281bec62395c23ecb1019d4f41b8fe2e77717",
+    "answer": "Circular Coil",
+    "evidence": "部件 1.1 的 Item Name。"
+  },
+  "145": {
+    "file": "015.jpg",
+    "question": "请提取“第二个物品名称”对应的值。",
+    "source_sha256": "a33cb360c998f2b055bb5e03caa281bec62395c23ecb1019d4f41b8fe2e77717",
+    "answer": "Conical Conductor",
+    "evidence": "部件 1.2 的 Item Name。"
+  },
+  "150": {
+    "file": "016.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "answer": "English",
+    "evidence": "组件规格表标题与说明使用英语。"
+  },
+  "160": {
+    "file": "017.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "aa76f776fb6e15eb1e96fd0cfdbb4a5bc852482ff7cea2afb7b57840246d362a",
+    "answer": "英语",
+    "evidence": "Overall Rankings by District 与分区表头均为英语。"
+  },
+  "170": {
+    "file": "018.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "2bc1ed3bd2ca10b4eb66dc4b032fab40406d74a0a4a00e6394a983d29e81a53a",
+    "answer": "西班牙语",
+    "evidence": "所问年度消费主表的 Partida、Servicio、Consumo 及上方标题为西班牙语。"
+  },
+  "180": {
+    "file": "019.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+    "answer": "立陶宛语",
+    "evidence": "左上水流表的 Santechnikos įtaisai、Gaminių pogrupis 等为立陶宛语。"
+  },
+  "190": {
+    "file": "020.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+    "answer": "English",
+    "evidence": "预算估算表的标题、指标及说明使用英语。"
+  },
+  "200": {
+    "file": "021.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "45b39e126d43046f4e06a626361dc3f3f8cc8b658591a0926ca7ae87c8f2daae",
+    "answer": "English",
+    "evidence": "元素材料表的文字表头 Material 及标准名使用英语。"
+  },
+  "204": {
+    "file": "021.jpg",
+    "question": "请提取“ASTM A216-16 WCB C%”对应的值。",
+    "source_sha256": "45b39e126d43046f4e06a626361dc3f3f8cc8b658591a0926ca7ae87c8f2daae",
+    "answer": "≤0.3",
+    "evidence": "首个红色限值行 ASTM A216-16 WCB 与 C% 的交叉格，保留小于等于符号。"
+  },
+  "205": {
+    "file": "021.jpg",
+    "question": "请提取“ASTM A216-16 WCB Si%”对应的值。",
+    "source_sha256": "45b39e126d43046f4e06a626361dc3f3f8cc8b658591a0926ca7ae87c8f2daae",
+    "answer": "≤0.6",
+    "evidence": "首个红色限值行 ASTM A216-16 WCB 与 Si% 的交叉格。"
+  },
+  "206": {
+    "file": "021.jpg",
+    "question": "请提取“ASTM A182-16 F316 C%”对应的值。",
+    "source_sha256": "45b39e126d43046f4e06a626361dc3f3f8cc8b658591a0926ca7ae87c8f2daae",
+    "answer": "≤0.08",
+    "evidence": "红色限值行 ASTM A182-16 F316 与 C% 的交叉格。"
+  },
+  "207": {
+    "file": "021.jpg",
+    "question": "请提取“ASTM A193-16 B7M C%”对应的值。",
+    "source_sha256": "45b39e126d43046f4e06a626361dc3f3f8cc8b658591a0926ca7ae87c8f2daae",
+    "answer": "0.38-0.48",
+    "evidence": "红色限值行 ASTM A193-16 B7M 与 C% 的交叉格。"
+  },
+  "210": {
+    "file": "022.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+    "answer": "英语",
+    "evidence": "ASSETS、LIABILITIES、EQUITY 及列头均为英语。"
+  },
+  "220": {
+    "file": "023.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "137b7a2d06df847dfa2e8ed6d6d0ca97b68a255941ced36e170abffa1b280865",
+    "answer": "English",
+    "evidence": "地区编号表的 Children、Visits 等字段是英语。"
+  },
+  "222": {
+    "file": "023.png",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "137b7a2d06df847dfa2e8ed6d6d0ca97b68a255941ced36e170abffa1b280865",
+    "answer": "Areas",
+    "evidence": "统计划分表最左列标题。"
+  },
+  "224": {
+    "file": "023.png",
+    "question": "请提取“Total Children”对应的值。",
+    "source_sha256": "137b7a2d06df847dfa2e8ed6d6d0ca97b68a255941ced36e170abffa1b280865",
+    "answer": "4992",
+    "evidence": "底部 Total 行的 Children 列。"
+  },
+  "225": {
+    "file": "023.png",
+    "question": "请提取“Total Visits”对应的值。",
+    "source_sha256": "137b7a2d06df847dfa2e8ed6d6d0ca97b68a255941ced36e170abffa1b280865",
+    "answer": "20827",
+    "evidence": "底部 Total 行的 Visits 列。"
+  },
+  "230": {
+    "file": "024.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "5a45bf120fba1442f19433bb504e72b1b90a9fc8987a4d18adf06848cea6f946",
+    "answer": "English",
+    "evidence": "Services Performed 表的组名、列头及行名为英语。"
+  },
+  "239": {
+    "file": "025.png",
+    "question": "住宅客户与小型商业客户的总样本量分别是多少？",
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "answer": "[\"297\",\"300\"]",
+    "evidence": "Sample Size 行先读 Residential Customers 的 Total，再读 Small Commercial Customers 的 Total。"
+  },
+  "243": {
+    "file": "025.png",
+    "question": "在住宅客户的 Total 列中，哪些频率对应的比例不低于 15%？",
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "answer": "[\"Once a year or annually\",\"Never\"]",
+    "evidence": "Residential Customers 的 Total 列，从频率类别中选出 15 和 33；Sample Size 和安装近两年设备是另外字段。"
+  },
+  "245": {
+    "file": "025.png",
+    "question": "在住宅客户 Total 列中，哪些频率选项的比例相同且均为10%？",
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "answer": "[\"Once every two years\",\"Once every three years\"]",
+    "evidence": "Residential Customers 的 Total 列，这两项均为 10，按原图顺序。"
+  },
+  "250": {
+    "file": "026.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "f006d86e07c6c44e5de8d09d20a87ca5c8493d9036dedfe9b33d491851e56de7",
+    "answer": "English",
+    "evidence": "给药事件表的 Units、Wrong Dose、Omission 等为英文，季度缩写仍为英语格式。"
+  },
+  "254": {
+    "file": "026.png",
+    "question": "请提取“Total Baseline 4Q2016”对应的值。",
+    "source_sha256": "f006d86e07c6c44e5de8d09d20a87ca5c8493d9036dedfe9b33d491851e56de7",
+    "answer": "11",
+    "evidence": "底部 Total 行与 Baseline 4Q2016 列交叉。"
+  },
+  "255": {
+    "file": "026.png",
+    "question": "请提取“Total 1Q2017”对应的值。",
+    "source_sha256": "f006d86e07c6c44e5de8d09d20a87ca5c8493d9036dedfe9b33d491851e56de7",
+    "answer": "30",
+    "evidence": "底部 Total 行与 1Q2017 列交叉。"
+  },
+  "256": {
+    "file": "026.png",
+    "question": "请提取“Total 2Q2017”对应的值。",
+    "source_sha256": "f006d86e07c6c44e5de8d09d20a87ca5c8493d9036dedfe9b33d491851e56de7",
+    "answer": "12",
+    "evidence": "底部 Total 行与 2Q2017 列交叉。"
+  },
+  "257": {
+    "file": "026.png",
+    "question": "请提取“Total 3Q2017”对应的值。",
+    "source_sha256": "f006d86e07c6c44e5de8d09d20a87ca5c8493d9036dedfe9b33d491851e56de7",
+    "answer": "8",
+    "evidence": "底部 Total 行与 3Q2017 列交叉。"
+  },
+  "280": {
+    "file": "029.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "618ac7a886d7ef4a02097b460b6f3d94114fd90176de7ab9a56101807324a34a",
+    "answer": "挪威语",
+    "evidence": "课程表的 Antall endelig valg、Antall grupper 及课程名为挪威语。"
+  },
+  "290": {
+    "file": "030.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+    "answer": "斯洛伐克语",
+    "evidence": "Povinnosti výrobcu、Príslušajúci právny predpis 与 Komentár 为斯洛伐克语。"
+  },
+  "292": {
+    "file": "030.png",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+    "answer": "Povinnosti výrobcu",
+    "evidence": "原图顶部最左具名表头。"
+  },
+  "293": {
+    "file": "030.png",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+    "answer": "Komentár",
+    "evidence": "原图顶部最右具名表头。"
+  },
+  "309": {
+    "file": "032.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "41d1f786352ce884a0f2805800f2007274732f59e9986c91b1f354bebef91508",
+    "answer": "Excel测试成绩单",
+    "evidence": "顶端跨列合并标题，Excel 后为测试成绩单。"
+  },
+  "310": {
+    "file": "032.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "41d1f786352ce884a0f2805800f2007274732f59e9986c91b1f354bebef91508",
+    "answer": "中文",
+    "evidence": "成绩字段、班级及标题正文均使用中文。"
+  },
+  "319": {
+    "file": "033.jpg",
+    "question": "房产面积是多少？",
+    "source_sha256": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "answer": "116.03",
+    "evidence": "面积行分为共有宗地面积和房屋建筑面积。房产读房屋建筑面积 116.03 平方米。"
+  },
+  "320": {
+    "file": "033.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "answer": "中文",
+    "evidence": "不动产权利登记表字段与值均使用中文。"
+  },
+  "321": {
+    "file": "033.jpg",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "answer": "2",
+    "evidence": "左侧字段含权利人和用途，右侧为相应值，共两列。"
+  },
+  "322": {
+    "file": "033.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "answer": "权利人",
+    "evidence": "图首第一条左边字段。"
+  },
+  "323": {
+    "file": "033.jpg",
+    "question": "该表最下侧的表头或字段名是什么？",
+    "source_sha256": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "answer": "权利其他状况",
+    "evidence": "底部大合并格左侧竖排标签。"
+  },
+  "324": {
+    "file": "033.jpg",
+    "question": "请提取“共有情况”对应的值。",
+    "source_sha256": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "answer": "共同共有",
+    "evidence": "共有情况行右侧值格。"
+  },
+  "325": {
+    "file": "033.jpg",
+    "question": "请提取“权利类型”对应的值。",
+    "source_sha256": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "answer": "国有建设用地使用权/房屋所有权",
+    "evidence": "权利类型行右侧值格。"
+  },
+  "326": {
+    "file": "033.jpg",
+    "question": "请提取“权利性质”对应的值。",
+    "source_sha256": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "answer": "出让/商品房",
+    "evidence": "权利性质行右侧值格。"
+  },
+  "327": {
+    "file": "033.jpg",
+    "question": "请提取“用途”对应的值。",
+    "source_sha256": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "answer": "城镇住宅用地/成套住宅",
+    "evidence": "用途行右侧值格。"
+  },
+  "329": {
+    "file": "034.png",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "answer": "员工信息表",
+    "evidence": "整个表单顶部居中印刷标题。"
+  },
+  "330": {
+    "file": "034.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "answer": "中文",
+    "evidence": "表单主标题和大部分字段使用中文，少量信息值使用英语。"
+  },
+  "334": {
+    "file": "034.png",
+    "question": "请提取“姓名”对应的值。",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "answer": "王嵩",
+    "evidence": "员工信息表左上基本信息区最上方姓名字段的值。"
+  },
+  "335": {
+    "file": "034.png",
+    "question": "请提取“姓名拼音”对应的值。",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "answer": "WS WANG SONG",
+    "evidence": "基本信息区姓名拼音字段的值分两行，按原顺序连读。"
+  },
+  "336": {
+    "file": "034.png",
+    "question": "请提取“性别”对应的值。",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "answer": "男",
+    "evidence": "基本信息区性别字段。"
+  },
+  "337": {
+    "file": "034.png",
+    "question": "请提取“出生日期”对应的值。",
+    "source_sha256": "deac0357f4804fc4bd2f59a727c3c6d201468cfec1767278ab856e3b169a9e53",
+    "answer": "2000-04-03",
+    "evidence": "基本信息区出生日期对应值。"
+  },
+  "340": {
+    "file": "035.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "9b39f21f42aff33eeaaeb1fd73375169c1e8187d2d43cd9676b7c43defff519b",
+    "answer": "English",
+    "evidence": "Quarkdown 功能比较表的列名与行名为英语。"
+  },
+  "346": {
+    "file": "035.png",
+    "question": "请提取“LaTeX Scripting”对应的值。",
+    "source_sha256": "9b39f21f42aff33eeaaeb1fd73375169c1e8187d2d43cd9676b7c43defff519b",
+    "answer": "Partial",
+    "evidence": "LaTeX 列与 Scripting 行交叉。"
+  },
+  "347": {
+    "file": "035.png",
+    "question": "请提取“Typst Static site export”对应的值。",
+    "source_sha256": "9b39f21f42aff33eeaaeb1fd73375169c1e8187d2d43cd9676b7c43defff519b",
+    "answer": "Experimental",
+    "evidence": "Typst 列与 Static site export 行交叉。"
+  },
+  "349": {
+    "file": "036.jpg",
+    "question": "出关的城市是哪个？",
+    "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+    "answer": "NINGBO",
+    "evidence": "报关单上部出境关别与离境口岸两个值格均标为 NINGBO。"
+  },
+  "355": {
+    "file": "036.jpg",
+    "question": "请提取“是否含手写批注”对应的值。",
+    "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+    "answer": "是",
+    "evidence": "逐项商品明细下半区域显示多个手写数值片段。"
+  },
+  "356": {
+    "file": "036.jpg",
+    "question": "请提取“是否含多级表头”对应的值。",
+    "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+    "answer": "否",
+    "evidence": "按所选商品明细主表的横向字段，项号至征免为单层表头。"
+  },
+  "357": {
+    "file": "036.jpg",
+    "question": "商品编号是什么？",
+    "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+    "answer": "8539500000",
+    "evidence": "逐项商品明细只有一条记录，对应商品编号。"
+  },
+  "359": {
+    "file": "037.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "9766760a47e05d05d7dc5816b78379f74be36bc48b863aa3dc0646d2ea5bac13",
+    "answer": "课程表",
+    "evidence": "原图首行居中合并标题。"
+  },
+  "360": {
+    "file": "037.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "9766760a47e05d05d7dc5816b78379f74be36bc48b863aa3dc0646d2ea5bac13",
+    "answer": "中文",
+    "evidence": "星期、课节和课程名称使用中文。"
+  },
+  "364": {
+    "file": "037.jpg",
+    "question": "请提取“周一第一节”对应的值。",
+    "source_sha256": "9766760a47e05d05d7dc5816b78379f74be36bc48b863aa3dc0646d2ea5bac13",
+    "answer": "班会",
+    "evidence": "星期一与第一节交叉格。"
+  },
+  "365": {
+    "file": "037.jpg",
+    "question": "请提取“周二第一节”对应的值。",
+    "source_sha256": "9766760a47e05d05d7dc5816b78379f74be36bc48b863aa3dc0646d2ea5bac13",
+    "answer": "语文",
+    "evidence": "星期二与第一节交叉格。"
+  },
+  "366": {
+    "file": "037.jpg",
+    "question": "请提取“周五第一节”对应的值。",
+    "source_sha256": "9766760a47e05d05d7dc5816b78379f74be36bc48b863aa3dc0646d2ea5bac13",
+    "answer": "数学",
+    "evidence": "星期五与第一节交叉格。"
+  },
+  "367": {
+    "file": "037.jpg",
+    "question": "请提取“周一第三节”对应的值。",
+    "source_sha256": "9766760a47e05d05d7dc5816b78379f74be36bc48b863aa3dc0646d2ea5bac13",
+    "answer": "体育",
+    "evidence": "星期一与第三节交叉格。"
+  },
+  "380": {
+    "file": "039.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "f374e5b680eaf29f16495b919f5381b6066b6175b6cb013ba8e0a67eb750b976",
+    "answer": "English",
+    "evidence": "两个回归模型组标题、变量和类别使用英语。"
+  },
+  "384": {
+    "file": "039.png",
+    "question": "请提取“Age utility coefficient”对应的值。",
+    "source_sha256": "f374e5b680eaf29f16495b919f5381b6066b6175b6cb013ba8e0a67eb750b976",
+    "answer": "-0.0014",
+    "evidence": "Age 行在左侧 EQ-5D health utility score 模型组的 Coefficient 列。右侧组参数另为 -0.0035。"
+  },
+  "390": {
+    "file": "040.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "124d566b9d565eb12dee940adeae0001c51864da37f708913352122b488362f8",
+    "answer": "English",
+    "evidence": "病例对照表同列表头及变量名使用英语。"
+  },
+  "400": {
+    "file": "041.png",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "478e587dda71c323a28478cffc61dae1cd344c0b5fd8a6528b21cc9e4fe27832",
+    "answer": "English",
+    "evidence": "两张试验表的 Subjects、Mask、Contact area 等字段为英语。"
+  },
+  "402": {
+    "file": "041.png",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "478e587dda71c323a28478cffc61dae1cd344c0b5fd8a6528b21cc9e4fe27832",
+    "answer": "Subjects",
+    "evidence": "上下两张表的首列标题相同。"
+  },
+  "409": {
+    "file": "043.jpg",
+    "question": "应用能力包括哪几种？",
+    "source_sha256": "b2a0499fa988c86112e3a1c479f007b433936bed939384ba592d35ea86d50c44",
+    "answer": "[\"应用广度\",\"应用深度\"]",
+    "evidence": "应用能力分类右侧一级列有上下两个字段。"
+  },
+  "410": {
+    "file": "043.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "b2a0499fa988c86112e3a1c479f007b433936bed939384ba592d35ea86d50c44",
+    "answer": "中文",
+    "evidence": "分类、一级、二级及各能力项使用中文。"
+  },
+  "416": {
+    "file": "043.jpg",
+    "question": "请提取“应用能力下一级之一”对应的值。",
+    "source_sha256": "b2a0499fa988c86112e3a1c479f007b433936bed939384ba592d35ea86d50c44",
+    "answer": "应用广度",
+    "evidence": "应用能力分类的第一个一级项。"
+  },
+  "417": {
+    "file": "043.jpg",
+    "question": "请提取“生态能力下一级”对应的值。",
+    "source_sha256": "b2a0499fa988c86112e3a1c479f007b433936bed939384ba592d35ea86d50c44",
+    "answer": "应用生态",
+    "evidence": "生态能力分类右侧一级合并格。"
+  },
+  "420": {
+    "file": "044.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "87f3d7bde2919013e9fa2df20a09157faa154fef86d79bc35d98b369437261fb",
+    "answer": "中文",
+    "evidence": "合同标段信息的字段和正文使用中文。"
+  },
+  "426": {
+    "file": "044.jpg",
+    "question": "请提取“中标单位之一”对应的值。",
+    "source_sha256": "87f3d7bde2919013e9fa2df20a09157faa154fef86d79bc35d98b369437261fb",
+    "answer": "浙江前卫建设有限公司",
+    "evidence": "中标单位列首条。"
+  },
+  "427": {
+    "file": "044.jpg",
+    "question": "请提取“中标单位之二”对应的值。",
+    "source_sha256": "87f3d7bde2919013e9fa2df20a09157faa154fef86d79bc35d98b369437261fb",
+    "answer": "新昌县佳泰市政园林建设有限公司",
+    "evidence": "中标单位列第二条。"
+  },
+  "428": {
+    "file": "044.jpg",
+    "question": "请按表中顺序列出以下字段的答案：中标价、工期、项目经理、合同签订时间。",
+    "source_sha256": "87f3d7bde2919013e9fa2df20a09157faa154fef86d79bc35d98b369437261fb",
+    "answer": "[\"10.41%\",\"合同签订之日起至2024年12月31日，具体项目及工期按每个项目施工合同中确定\",\"王永平、梁卫凤、胡浙明\",\"2023年4月12日\"]",
+    "evidence": "按题干顺序读取中标价，合并工期格，项目经理列上中下三格及最右签订时间。"
+  },
+  "430": {
+    "file": "045.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "2945e4cc694935c8e6c433ba75972c1f63555e1185702fb949f28f3977e902cd",
+    "answer": "English",
+    "evidence": "FinTabNet、PubTabNet 下的 Methods、Training Dataset 及结果列使用英语。"
+  },
+  "439": {
+    "file": "046.jpg",
+    "question": "接送地点是哪里？",
+    "source_sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+    "answer": "上海工业园区88号",
+    "evidence": "靠底部右端 Pick-Up Locations 接送地点格。"
+  },
+  "440": {
+    "file": "046.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+    "answer": "英文和中文",
+    "evidence": "车辆信息资料主要表头并排使用 English 和中文。"
+  },
+  "444": {
+    "file": "046.jpg",
+    "question": "请提取“Vehicle department”对应的值。",
+    "source_sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+    "answer": "合合信息",
+    "evidence": "左上 Vehicle department 对应值格。"
+  },
+  "445": {
+    "file": "046.jpg",
+    "question": "请提取“Transport time”对应的值。",
+    "source_sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+    "answer": "2020年5月20日",
+    "evidence": "第一行 Transport time 对应值格。"
+  },
+  "446": {
+    "file": "046.jpg",
+    "question": "请提取“Number of passengers”对应的值。",
+    "source_sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+    "answer": "14人",
+    "evidence": "第一行最右 Number of passengers 的对应值。"
+  },
+  "447": {
+    "file": "046.jpg",
+    "question": "请提取“Destination”对应的值。",
+    "source_sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+    "answer": "上海静安区市北·云立方A座",
+    "evidence": "第二行 Destination 对应宽格，移除大小写无关的排版空格。"
+  },
+  "460": {
+    "file": "048.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "295a7fa9cf28bb59fc8174c8239fa99a777baa5988848b68c3ef3d4f32cd0164",
+    "answer": "中文",
+    "evidence": "资产字段及三个列头使用中文。"
+  },
+  "474": {
+    "file": "049.jpg",
+    "question": "请提取“商品品牌”对应的值。",
+    "source_sha256": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "answer": "耐克",
+    "evidence": "商品介绍区商品品牌标签对应值。"
+  },
+  "475": {
+    "file": "049.jpg",
+    "question": "请提取“面料”对应的值。",
+    "source_sha256": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "answer": "聚酯纤维",
+    "evidence": "商品介绍区面料标签对应值。"
+  },
+  "480": {
+    "file": "051.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "answer": "中文",
+    "evidence": "主体报关单标签及绝大多数值使用中文。"
+  },
+  "490": {
+    "file": "052.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "4dc5ea620d7ee114a8962a2d47d658d8768dad86dacc7efa6a8de5a5e53a7c72",
+    "answer": "中文",
+    "evidence": "报关单标签使用中文，若干地点用英文填写。"
+  },
+  "500": {
+    "file": "053.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+    "answer": "English",
+    "evidence": "营养成分表的标题与所有字段使用英语。"
+  },
+  "501": {
+    "file": "053.jpg",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+    "answer": "2",
+    "evidence": "主营养记录由左边营养项和右边含量两列组成，顶部为合并标题。"
+  },
+  "520": {
+    "file": "055.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+    "answer": "中文",
+    "evidence": "电脑套装表的标题和配置字段使用中文。"
+  },
+  "531": {
+    "file": "056.png",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "7",
+    "evidence": "六个 Day 列加左边独立时间列。"
+  },
+  "533": {
+    "file": "056.png",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "Day 6",
+    "evidence": "日程最右一列顶部的 Day 标题。"
+  },
+  "534": {
+    "file": "056.png",
+    "question": "请提取“天数”对应的值。",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "6",
+    "evidence": "从 Day 1 至 Day 6，六列每天主题。"
+  },
+  "535": {
+    "file": "056.png",
+    "question": "请提取“是否包含上午/中午/下午/晚上分区”对应的值。",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "是",
+    "evidence": "有 9:30–12:00、12:00–14:00、14:00–17:30、19:00–21:00 等分区。"
+  },
+  "536": {
+    "file": "056.png",
+    "question": "请提取“是否包含项目路演”对应的值。",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "是",
+    "evidence": "Day 6 晨间任务卡印有项目路演。"
+  },
+  "537": {
+    "file": "056.png",
+    "question": "请提取“是否包含 MVP”对应的值。",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "是",
+    "evidence": "Day 3 下午和晚上可见 MVP AI开发实战及 MVP开发推进。"
+  },
+  "538": {
+    "file": "056.png",
+    "question": "请按表中顺序列出以下字段的答案：是否包含自由调整、是否包含评审记录、是否包含复盘、最后时间段。",
+    "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "answer": "[\"是\",\"是\",\"是\",\"22:00\"]",
+    "evidence": "跨列自由调整，Day 2 等晚间评审记录，21:30 阶段复盘，底行 22:00。"
+  },
+  "540": {
+    "file": "057.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "152fcd6e6ba3bae663ea83beb313428287ca05904ec9d3545266ba5137233f27",
+    "answer": "中文",
+    "evidence": "信息图标题、指标、注释以中文为主。"
+  },
+  "680": {
+    "file": "071.pdf",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：右上角标准号。",
+    "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+    "answer": "GB/T 3620.1—2016",
+    "evidence": "071.pdf 版面外侧印刷标准号，转正可读。"
+  },
+  "681": {
+    "file": "071.pdf",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA0 的杂质 Fe、C、N、H、O。",
+    "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+    "answer": "[\"0.15\",\"0.10\",\"0.03\",\"0.015\",\"0.15\"]",
+    "evidence": "表 1 首条 TA0 记录，在右侧杂质分组按 Fe、C、N、H、O 顺序取五格。"
+  },
+  "682": {
+    "file": "071.pdf",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA6 的 Al 范围。",
+    "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+    "answer": "4.0~5.5",
+    "evidence": "表 1 TA6 行主要成分的 Al 区间。"
+  },
+  "684": {
+    "file": "071.pdf",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA14 的 Zr 范围。",
+    "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+    "answer": "4.0~6.0",
+    "evidence": "表 1 TA14 行主要成分的 Zr 区间。"
+  },
+  "686": {
+    "file": "071.pdf",
+    "question": "请计算 TA0 的杂质 Fe 和 O 限值之和。",
+    "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+    "answer": "0.30",
+    "evidence": "表 1 TA0 杂质 Fe 和 O 均为 0.15，合计 0.30。"
+  },
+  "688": {
+    "file": "071.pdf",
+    "question": "请找出该页表头中横跨 Fe、C、N、H、O 的上级栏目名称。",
+    "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+    "answer": "杂质,不大于",
+    "evidence": "表 1 右侧跨 Fe、C、N、H、O 与其他元素的父层表头；兼容逗号。"
+  },
+  "690": {
+    "file": "072.pdf",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：PDF 页数。",
+    "source_sha256": "ada63bf4fe09b5d1c8202d7c935aed0f58d2d0f0f89c34f95041ff3c67524cc2",
+    "answer": "2",
+    "evidence": "072.pdf 原文件共两页。"
+  },
+  "691": {
+    "file": "072.pdf",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页右上角标准号。",
+    "source_sha256": "ada63bf4fe09b5d1c8202d7c935aed0f58d2d0f0f89c34f95041ff3c67524cc2",
+    "answer": "GB/T 3620.1—2016",
+    "evidence": "072.pdf 第 1 页边缘印刷标准号，转正可读。"
+  },
+  "692": {
+    "file": "072.pdf",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页左侧竖排表名。",
+    "source_sha256": "ada63bf4fe09b5d1c8202d7c935aed0f58d2d0f0f89c34f95041ff3c67524cc2",
+    "answer": "表1（续）",
+    "evidence": "第 1 页转正后上方表格标题。"
+  },
+  "693": {
+    "file": "072.pdf",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页右侧竖排表名。",
+    "source_sha256": "ada63bf4fe09b5d1c8202d7c935aed0f58d2d0f0f89c34f95041ff3c67524cc2",
+    "answer": "表2 β型和近β型钛合金牌号及化学成分",
+    "evidence": "第 1 页转正后下方的β合金成分表标题。"
+  },
+  "695": {
+    "file": "072.pdf",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：TB4 的 Al 范围。",
+    "source_sha256": "ada63bf4fe09b5d1c8202d7c935aed0f58d2d0f0f89c34f95041ff3c67524cc2",
+    "answer": "3.0～4.5",
+    "evidence": "第 1 页表 2 TB4 行的 Al 列。"
+  },
+  "696": {
+    "file": "072.pdf",
+    "question": "请判断 72.pdf 中是否同时出现表1续表和表2。",
+    "source_sha256": "ada63bf4fe09b5d1c8202d7c935aed0f58d2d0f0f89c34f95041ff3c67524cc2",
+    "answer": "是",
+    "evidence": "072.pdf 第 1 页同时有表 1 续表及完整标注表 2。"
+  },
+  "698": {
+    "file": "072.pdf",
+    "question": "请从第1页右侧表2中找出 V 范围为 9.0～10.5 的牌号。",
+    "source_sha256": "ada63bf4fe09b5d1c8202d7c935aed0f58d2d0f0f89c34f95041ff3c67524cc2",
+    "answer": "TB4",
+    "evidence": "第 1 页表 2 的 V 列显示 TB2 4.7～5.7、TB3 7.5～8.5、TB4 9.0～10.5。"
+  },
+  "706": {
+    "file": "073.pdf",
+    "question": "请判断 73.pdf 是否跨页展示同一标准中的多个表格。",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "answer": "是",
+    "evidence": "073.pdf 第 1 页有表 2 续和表 3，下一页还有续表及表 4。"
+  },
+  "708": {
+    "file": "073.pdf",
+    "question": "请从 73.pdf 的““表2（续）”中TB14中含量最多的元素？",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "answer": "Ti",
+    "evidence": "TB14 名义成分 Ti-45Nb，Nb 42.0～47.0，Ti 为余量。其余可见成分限值远小于两者。"
+  },
+  "713": {
+    "file": "074.jpg",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：Customer 姓名。",
+    "source_sha256": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "answer": "John Smith",
+    "evidence": "发票上半区 Customer 标题下第一行。"
+  },
+  "720": {
+    "file": "075.jpg",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Stock Options 变量值。",
+    "source_sha256": "17b1fbbe6b59043ab97825e560a689ab3c5419e643c276c2e94bcb04076212f5",
+    "answer": "100000",
+    "evidence": "Variables 框中 Stk Options 右侧红色金额。"
+  },
+  "726": {
+    "file": "075.jpg",
+    "question": "请计算 Round 1 的 Post-money Valuation。",
+    "source_sha256": "17b1fbbe6b59043ab97825e560a689ab3c5419e643c276c2e94bcb04076212f5",
+    "answer": "1000000",
+    "evidence": "Round 1 Premoney Valuation 750000 加 Raise 250000，与底部 Post-money Valuation 一致。"
+  },
+  "728": {
+    "file": "075.jpg",
+    "question": "请计算 Total Common Exit 与 Total Investor Rounds Exit 的合计。",
+    "source_sha256": "17b1fbbe6b59043ab97825e560a689ab3c5419e643c276c2e94bcb04076212f5",
+    "answer": "20000000",
+    "evidence": "Exit 列 Total Common 11250000 与 Total Investor Rounds 8750000 相加。"
+  },
+  "811": {
+    "file": "084.png",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：n-Pentane 的 Density。",
+    "source_sha256": "8bf8dc5e4b87f0a5aea44f4813ec2af5b9fe42bc428ab0971588e281d5eafb98",
+    "answer": "4535.26",
+    "evidence": "n-Pentane 行 Density 列。"
+  },
+  "812": {
+    "file": "084.png",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：Glycol Ether PM 的 Pack size。",
+    "source_sha256": "8bf8dc5e4b87f0a5aea44f4813ec2af5b9fe42bc428ab0971588e281d5eafb98",
+    "answer": "250.0",
+    "evidence": "Glycol Ether PM 行 Pack size 列，原图为 250.00。"
+  },
+  "814": {
+    "file": "084.png",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：Ortho-Dichlorobenzene 的 Viscosity。",
+    "source_sha256": "8bf8dc5e4b87f0a5aea44f4813ec2af5b9fe42bc428ab0971588e281d5eafb98",
+    "answer": "95.91",
+    "evidence": "Ortho-Dichlorobenzene 行 Viscosity 列。"
+  },
+  "815": {
+    "file": "084.png",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：Phosphoric Acid 85% 的 Last update。",
+    "source_sha256": "8bf8dc5e4b87f0a5aea44f4813ec2af5b9fe42bc428ab0971588e281d5eafb98",
+    "answer": "April 25, 2017",
+    "evidence": "Phosphoric Acid 85% 行 Last update 列。"
+  },
+  "830": {
+    "file": "086.png",
+    "question": "请从 86.png 的“entry field value table”中提取：第45行 first_name 的 value。",
+    "source_sha256": "2baba321dab82ab7835f74001381dc1f6b73f1262a15f61cf211c0264c89f44c",
+    "answer": "Sandeep",
+    "evidence": "id 为 45 且 slug 为 first_name 的记录，取 value 列。"
+  },
+  "831": {
+    "file": "086.png",
+    "question": "请从 86.png 的“entry field value table”中提取：第46行 last_name 的 value。",
+    "source_sha256": "2baba321dab82ab7835f74001381dc1f6b73f1262a15f61cf211c0264c89f44c",
+    "answer": "Singh",
+    "evidence": "id 为 46 且 slug 为 last_name 的记录，取 value 列。"
+  },
+  "833": {
+    "file": "086.png",
+    "question": "请从 86.png 的“entry field value table”中提取：entry_id 为 5 的 country。",
+    "source_sha256": "2baba321dab82ab7835f74001381dc1f6b73f1262a15f61cf211c0264c89f44c",
+    "answer": "India",
+    "evidence": "entry_id 为 5、slug 为 country 的 id 50 记录，取 value 列。"
+  },
+  "834": {
+    "file": "086.png",
+    "question": "请从 86.png 的“entry field value table”中提取：entry_id 为 6 的 first_name。",
+    "source_sha256": "2baba321dab82ab7835f74001381dc1f6b73f1262a15f61cf211c0264c89f44c",
+    "answer": "Nitin",
+    "evidence": "entry_id 为 6、slug 为 first_name 的 id 56 记录，取 value 列。"
+  },
+  "835": {
+    "file": "086.png",
+    "question": "请从 86.png 的“entry field value table”中提取：entry_id 为 6 的 phone_number。",
+    "source_sha256": "2baba321dab82ab7835f74001381dc1f6b73f1262a15f61cf211c0264c89f44c",
+    "answer": "343242423432",
+    "evidence": "entry_id 为 6、slug 为 phone_number 的 id 59 记录。放大 value 原格，逐位与定位 OCR 核对。"
+  },
+  "836": {
+    "file": "086.png",
+    "question": "请把 entry_id=5 的 first_name 和 last_name 拼成全名。",
+    "source_sha256": "2baba321dab82ab7835f74001381dc1f6b73f1262a15f61cf211c0264c89f44c",
+    "answer": "Sandeep Singh",
+    "evidence": "entry_id 为 5 的 id 45 与 46 分别取 first_name、last_name，中间加空格。"
+  },
+  "838": {
+    "file": "086.png",
+    "question": "请找出 entry_id=6 可见的 email_id。",
+    "source_sha256": "2baba321dab82ab7835f74001381dc1f6b73f1262a15f61cf211c0264c89f44c",
+    "answer": "example@gmail.com",
+    "evidence": "entry_id 为 6、slug 为 email_id 的 id 58 记录，去除邮件地址中的排版空格。"
+  },
+  "850": {
+    "file": "088.png",
+    "question": "请从 88.png 的“Games by Continent”中提取：展开的大洲。",
+    "source_sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+    "answer": "Oceania",
+    "evidence": "左侧向下箭头标明当前展开大洲为 Oceania。"
+  },
+  "891": {
+    "file": "092.jpg",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：2016-17 行 Annual Target。",
+    "source_sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+    "answer": "16000000",
+    "evidence": "Funnel management plan 的 2016–17 行 Annual Target 列。"
+  },
+  "892": {
+    "file": "092.jpg",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：Rework 行 Avg Contract Value。",
+    "source_sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+    "answer": "500000",
+    "evidence": "Rework 行 Avg Contract Value 列黄色格。"
+  },
+  "894": {
+    "file": "092.jpg",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：2016-17 行 Shortfall/Surplus。",
+    "source_sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+    "answer": "-1108907",
+    "evidence": "2016–17 行末列 Shortfall/Surplus 印有前置负号。"
+  },
+  "900": {
+    "file": "093.jpg",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：左上角标题。",
+    "source_sha256": "db71b158f2d1542bbda1688bdbb6594d26e67974428ad7e5d7a527040093afe3",
+    "answer": "XXX",
+    "evidence": "ASCII 表首行左侧合并格内文本。"
+  },
+  "901": {
+    "file": "093.jpg",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：右上角标题。",
+    "source_sha256": "db71b158f2d1542bbda1688bdbb6594d26e67974428ad7e5d7a527040093afe3",
+    "answer": "Summary",
+    "evidence": "ASCII 表首行右侧横向合并格内文本。"
+  }
+}

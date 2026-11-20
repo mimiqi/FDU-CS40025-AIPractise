@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-3d592c4c-2c18-9540-b70d-bb975fd4ef88",
+  "object": "chat.completion",
+  "created": 1794972578,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":23,\"col_count\":8,\"header_rows\":1,\"row_labels\":[\"表头行：Benchmark (Metric) | Opus-4.6 Max | GPT-5.4 xHigh | Gemini-3.1-Pro High | K2.6 Thinking | GLM-5.1 Thinking | DS-V4-Pro Max\",\"Knowledge & Reasoning 分组标题（跨行合并）\",\"MMLU-Pro (EM)\",\"SimpleQA-Verified (Pass@1)\",\"Chinese-SimpleQA (Pass@1)\",\"GPQA Diamond (Pass@1)\",\"HLE (Pass@1)\",\"LiveCodeBench (Pass@1)\",\"Codeforces (Rating)\",\"HMMT 2026 Feb (Pass@1)\",\"IMOAnswerBench (Pass@1)\",\"Apex (Pass@1)\",\"Apex Shortlist (Pass@1)\",\"Long 分组标题（跨行合并）\",\"MRCR 1M (MMR)\",\"CorpusQA 1M (ACC)\",\"Agentic 分组标题（跨行合并）\",\"Terminal Bench 2.0 (Acc)\",\"SWE Verified (Resolved)\",\"SWE Pro (Resolved)\",\"SWE Multilingual (Resolved)\",\"BrowseComp (Pass@1)\",\"HLE w/ tools (Pass@1)\"],\"column_labels\":[\"类别标签（如 Knowledge & Reasoning, Long, Agentic，跨行合并）\",\"Benchmark (Metric)\",\"Opus-4.6 Max\",\"GPT-5.4 xHigh\",\"Gemini-3.1-Pro High\",\"K2.6 Thinking\",\"GLM-5.1 Thinking\",\"DS-V4-Pro Max\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3870,
+    "total_tokens": 4212,
+    "completion_tokens": 342,
+    "prompt_tokens_details": {
+      "cached_tokens": 3328,
+      "image_tokens": 3104,
+      "text_tokens": 766
+    },
+    "completion_tokens_details": {
+      "text_tokens": 342
+    }
+  },
+  "_pipeline_stage": "plan"
+}

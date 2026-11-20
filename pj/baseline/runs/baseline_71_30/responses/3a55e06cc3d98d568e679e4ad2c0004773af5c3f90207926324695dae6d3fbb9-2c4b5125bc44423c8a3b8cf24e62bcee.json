@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-82616a56-a362-94de-8551-d348e6289d77",
+  "object": "chat.completion",
+  "created": 1794982189,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[{\"text\":\"表1 工业纯钛、α型和近α型钛合金牌号和化学成分\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":24},{\"text\":\"化学成分(质量分数)/%\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":24},{\"text\":\"合金牌号\",\"row\":2,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"名义化学成分\",\"row\":2,\"col\":1,\"rowspan\":2,\"colspan\":1},{\"text\":\"主要成分\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":16},{\"text\":\"杂质,不大于\",\"row\":2,\"col\":18,\"rowspan\":1,\"colspan\":5},{\"text\":\"其他元素\",\"row\":2,\"col\":23,\"rowspan\":1,\"colspan\":1},{\"text\":\"Ti\",\"row\":3,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Al\",\"row\":3,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Si\",\"row\":3,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"V\",\"row\":3,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Mn\",\"row\":3,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fe\",\"row\":3,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Ni\",\"row\":3,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"Cu\",\"row\":3,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"Zr\",\"row\":3,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"Nb\",\"row\":3,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"Mo\",\"row\":3,\"col\":12,\"rowspan\":1,\"colspan\":1},{\"text\":\"Ru\",\"row\":3,\"col\":13,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pd\",\"row\":3,\"col\":14,\"rowspan\":1,\"colspan\":1},{\"text\":\"Sn\",\"row\":3,\"col\":15,\"rowspan\":1,\"colspan\":1},{\"text\":\"Ta\",\"row\":3,\"col\":16,\"rowspan\":1,\"colspan\":1},{\"text\":\"Nd\",\"row\":3,\"col\":17,\"rowspan\":1,\"colspan\":1},{\"text\":\"Fe\",\"row\":3,\"col\":18,\"rowspan\":1,\"colspan\":1},{\"text\":\"C\",\"row\":3,\"col\":19,\"rowspan\":1,\"colspan\":1},{\"text\":\"N\",\"row\":3,\"col\":20,\"rowspan\":1,\"colspan\":1},{\"text\":\"H\",\"row\":3,\"col\":21,\"rowspan\":1,\"colspan\":1},{\"text\":\"O\",\"row\":3,\"col\":22,\"rowspan\":1,\"colspan\":1},{\"text\":\"单一\",\"row\":3,\"col\":23,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4361,
+    "total_tokens": 5054,
+    "completion_tokens": 693,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 1257
+    },
+    "completion_tokens_details": {
+      "text_tokens": 693
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "670",
+    "q02": "671",
+    "q03": "672",
+    "q04": "673",
+    "q05": "674",
+    "q06": "675",
+    "q07": "676",
+    "q08": "677",
+    "q09": "678"
+  },
+  "response": {
+    "id": "chatcmpl-1df6a82e-aadc-9005-a856-c8076c983986",
+    "object": "chat.completion",
+    "created": 1795087407,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"GeForce GTX 680\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table II, Our Method row, GPU column\"}},{\"key\":\"q02\",\"answer\":5.55,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table II, CostFilter [10] row, Error column\"}},{\"key\":\"q03\",\"answer\":46,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table II, RealtimeBFV [8] row, FPS column\"}},{\"key\":\"q04\",\"answer\":194.8,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table II, ESAW [6] row, MDE/s column\"}},{\"key\":\"q05\",\"answer\":\"Quadro FX 5800\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table II, DCBGrid [19] row, GPU column\"}},{\"key\":\"q06\",\"answer\":9.82,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table II, RealTimeGPU [5] row, Error column\"}},{\"key\":\"q07\",\"answer\":157.8,\"calculations\":[{\"index\":null,\"expression\":\"215.7-57.9\",\"decimals\":1,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Table II, Our Method MDE/s=215.7, CostFilter MDE/s=57.9\"}},{\"key\":\"q08\",\"answer\":\"Our Method\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table II, FPS column: Our Method=90 is highest\"}},{\"key\":\"q09\",\"answer\":5.35,\"calculations\":[{\"index\":null,\"expression\":\"10.90-5.55\",\"decimals\":2,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Table II, Error column: max=10.90 (DCBGrid), min=5.55 (CostFilter)\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4900,
+      "total_tokens": 5354,
+      "completion_tokens": 454,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 2978,
+        "text_tokens": 1922
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

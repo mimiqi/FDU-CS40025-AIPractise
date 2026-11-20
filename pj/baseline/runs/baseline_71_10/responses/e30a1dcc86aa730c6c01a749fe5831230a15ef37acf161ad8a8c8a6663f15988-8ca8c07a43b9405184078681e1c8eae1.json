@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-bf56ae44-101a-9f50-96e5-81aed6cad78a",
+  "object": "chat.completion",
+  "created": 1794972919,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":7,\"col_count\":4,\"cells\":[{\"text\":\"XXX\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"Summary\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":2},{\"text\":\"\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"Description\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Variable Names(units)\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Note: The following records relate to first pass\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":4}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 672,
+    "total_tokens": 829,
+    "completion_tokens": 157,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 202,
+      "text_tokens": 470
+    },
+    "completion_tokens_details": {
+      "text_tokens": 157
+    }
+  },
+  "_pipeline_stage": "cells"
+}

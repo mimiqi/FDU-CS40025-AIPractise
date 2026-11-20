@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "610",
+    "q02": "611",
+    "q03": "612",
+    "q04": "613",
+    "q05": "614",
+    "q06": "615",
+    "q07": "616",
+    "q08": "617",
+    "q09": "618"
+  },
+  "response": {
+    "id": "chatcmpl-990d9b1e-cce7-95b5-a519-72dbf0285638",
+    "object": "chat.completion",
+    "created": 1795087373,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"key\":\"q01\",\"answer\":21,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 5, Cathedral Peak 2 row, Year column\"}},\n  {\"key\":\"q02\",\"answer\":78,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 5, Lambrechtsbos B row, Low flow reduction (%) column\"}},\n  {\"key\":\"q03\",\"answer\":100,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 5, Redhill row, Estimated from Fig. 4 - Low flow reduction (%) column\"}},\n  {\"key\":\"q04\",\"answer\":\"1388 (+6)\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 5, Biesievlei row, Rainfall (mm) column\"}},\n  {\"key\":\"q05\",\"answer\":69,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 5, Stewarts Ck 5 row, Total flow reduction (%) column\"}},\n  {\"key\":\"q06\",\"answer\":[\"32\",\"35\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 5, Glendhu Average reduction row, Estimated from Fig. 4 columns\"}},\n  {\"key\":\"q07\",\"answer\":-9,\"calculations\":[{\"index\":null,\"expression\":\"66-75\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Table 5, Redhill row: Published total flow reduction=66, Estimated total flow reduction=75\"}},\n  {\"key\":\"q08\",\"answer\":\"Redhill\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 5, Low flow reduction (%) column: Redhill=100 is the maximum\"}},\n  {\"key\":\"q09\",\"answer\":59.5,\"calculations\":[{\"index\":null,\"expression\":\"(57+62)/2\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Table 5, Estimated total flow reduction (%): Cathedral Peak 2=57, Cathedral Peak 3=62\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5138,
+      "total_tokens": 5620,
+      "completion_tokens": 482,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 2438,
+        "text_tokens": 2700
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

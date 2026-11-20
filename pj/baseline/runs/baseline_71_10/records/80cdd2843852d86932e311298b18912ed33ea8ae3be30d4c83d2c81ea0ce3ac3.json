@@ -1,0 +1,14 @@
+{
+  "id": "829",
+  "question_type": "structure",
+  "fingerprint": "80cdd2843852d86932e311298b18912ed33ea8ae3be30d4c83d2c81ea0ce3ac3",
+  "cached": false,
+  "answer": "{\"row_count\":17,\"col_count\":5,\"cells\":[{\"text\":\"id\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"entry_id\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"field_id\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"slug\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"value\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 9.484,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

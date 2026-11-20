@@ -1,0 +1,1453 @@
+{
+  "kind": "human_review_set",
+  "seed": "fdu-table-review60-v1",
+  "inputs": {
+    "tests_sha256": "d9abd2a8271f5d0655f2ee9a2363e6dee3fd33baa510dc7be67c9494da3f3df7",
+    "fixes_sha256": "0f8b04523549bc3807abcf66ddbdfc7da9e6b65415a16a1e03b1a4f30424e79a",
+    "baseline_sha256": "e844fd364aac8dcc852b39124a3c3860dd8f502c176db387251900ea8a536cad"
+  },
+  "sampling": "Metadata only; document groups with identical pages share a split; no prediction labels.",
+  "documents": {
+    "001.pdf": {
+      "sha256": "eea4261c420dd6c877587281e992141a5b22438f56daaf959dcbb79aa148bd8d",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "0434a0859428f8156e5104e69cb6a70f07fd7ca1c92eeee65b0cc16766927774"
+      ]
+    },
+    "002.pdf": {
+      "sha256": "eb85f9bfa5695951f24e7a7d6505cc00a9f3ece8dfa97c85d08d2e3d17c75165",
+      "tags": [
+        "PDF",
+        "多页"
+      ],
+      "pages": 2,
+      "page_signatures": [
+        "e68d65e612356217d2c1aecff7d3dde8989eeab8bde4df6a229b77325b9c0918",
+        "2197b73d58f42636ce3f878a272477b856f48cbff8bd9fd20bc49432df705afb"
+      ]
+    },
+    "003.pdf": {
+      "sha256": "be5874f100e8690b553159a1eaaf9a60371436d9fe0efaaa64a12f2b8c960d7c",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "00bb04b35c06f5d13f20c701aea4375f5c3ca9eeaf4e04c6ffaf2bc4524f8122"
+      ]
+    },
+    "005.pdf": {
+      "sha256": "0830211f3616de82c9c517a3d47d8c0b3d8027ff4e6910912c781e4a4dff2607",
+      "tags": [
+        "PDF",
+        "多页"
+      ],
+      "pages": 2,
+      "page_signatures": [
+        "88a1642f7b843c75e599a5bcd570de998c4e0fa7470512a33684c9a5125c2be5",
+        "c629e2041b1cef5f2ebe7444d985d1f276e36a7029ce82e03640ef20bcf2f795"
+      ]
+    },
+    "006.pdf": {
+      "sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "tags": [
+        "PDF",
+        "多页"
+      ],
+      "pages": 2,
+      "page_signatures": [
+        "948f6285e031bc2702010abd1962fb90799331f3b89b25bba5d4b56d1ccdd83b",
+        "79a47a314cedb68be3b00ab23d673d4cb7550b1ea4d9fb210e11377092146b8f"
+      ]
+    },
+    "007.pdf": {
+      "sha256": "9b406186166cb81c1b57492688a0aa7ff70ebbf60d1d7fc568f85750fee6d189",
+      "tags": [
+        "PDF",
+        "多页"
+      ],
+      "pages": 2,
+      "page_signatures": [
+        "89db7d61592ddcc9b80fad380a2cb08470ceb9980da12f1add274c1fb3b65f21",
+        "8c6da92ac38eee63da7c35bc2f5bb28802fcee9e80f34b2f57a7aa49cb8b87a2"
+      ]
+    },
+    "008.pdf": {
+      "sha256": "1eeeb909d9c40cd01ecf254a91cca2ac8aece711442b1ba6439888e1b4a56201",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "023a96905f8905e5a24c639239a57939424fbda40dff776f1d484c9537530dd9"
+      ]
+    },
+    "011.jpg": {
+      "sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "1ed6c424183249e416be10aae6479d7dc5949deb50344b179199777edd74b882"
+      ]
+    },
+    "013.jpg": {
+      "sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "12dac80f021de6db2c046c89df976fc43ce5bc0d9aa435d8e38c012cb26fb227"
+      ]
+    },
+    "014.jpg": {
+      "sha256": "f876785272f96671a283444d32e23f26ba0290b08ad3f66eedf7984f663da8ef",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "90f6497b22a610d28aaa57c5edcea9536fed0463cb8216908034cef39a02be2d"
+      ]
+    },
+    "016.jpg": {
+      "sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "aedfd430652f8ca377eca2b1259ec6f7fe8c393c49e89b4029bf88ab6d8c8c8c"
+      ]
+    },
+    "018.jpg": {
+      "sha256": "2bc1ed3bd2ca10b4eb66dc4b032fab40406d74a0a4a00e6394a983d29e81a53a",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "2f46c85b67605b87310d4ec97ef5333607273e59acbf359f2c318cf67ffb7281"
+      ]
+    },
+    "019.jpg": {
+      "sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "46a9a3ba3968bb8894839d44cf9519d7eab5da23ff65c90ec509e39aa1bd1e4f"
+      ]
+    },
+    "020.png": {
+      "sha256": "adf80ce4d1b9dd23c54a5e6d2545cabf4d9babc26e6133bbdcb1e03874329fa6",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "1d2d7d157c4c4783b6dbd3b70b0e3be81d9b18c3d4202525a78456d311c1cafd"
+      ]
+    },
+    "022.png": {
+      "sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "8d8c5753c4f83ba2d0aeaac283b06fa22224af2c79efcba9286d187340b74681"
+      ]
+    },
+    "024.png": {
+      "sha256": "5a45bf120fba1442f19433bb504e72b1b90a9fc8987a4d18adf06848cea6f946",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "3ea58976cb26cb9e7c784d39ef91583482bd41cbe01176991928ed6c439e56f7"
+      ]
+    },
+    "025.png": {
+      "sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "35c84538604b38575d715b3244c5695b08ebd977786330f4d27fc2fa65548ef6"
+      ]
+    },
+    "026.png": {
+      "sha256": "f006d86e07c6c44e5de8d09d20a87ca5c8493d9036dedfe9b33d491851e56de7",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "2e9ce1c3ce027f8f8ba58d8d54da0432fdaaf457455cdf0aeb9ee839d76e2537"
+      ]
+    },
+    "028.jpg": {
+      "sha256": "565ad3cd1c183141d27033296e825d814dfcf76b21f826965e8708ecfb719e68",
+      "tags": [
+        "图片",
+        "大图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "1eb3bffd8a0885d5e8d733e1f4dcf5f54af8d55d611be0deaf17376b4c730685"
+      ]
+    },
+    "029.png": {
+      "sha256": "618ac7a886d7ef4a02097b460b6f3d94114fd90176de7ab9a56101807324a34a",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "7d05b40bb3c0f1d2cfab75f8dd29f5a27fe482a6c0e028a5f33cbff8f2aabf1e"
+      ]
+    },
+    "030.png": {
+      "sha256": "13094df2b44d61a94963dee759816226cf9e39a51269c41c1092a27b7686f8ee",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "586cd80e0f843c3d881b5371e716bda33007b0e3a4b9a859f1845f60065a1977"
+      ]
+    },
+    "032.jpg": {
+      "sha256": "41d1f786352ce884a0f2805800f2007274732f59e9986c91b1f354bebef91508",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "2a910dd724b2bf9803da61f694f5c075c3d53573e6a2d9eca328bd091e75086c"
+      ]
+    },
+    "037.jpg": {
+      "sha256": "9766760a47e05d05d7dc5816b78379f74be36bc48b863aa3dc0646d2ea5bac13",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "47db52e324b63d16bafa99413ce5607d4efefa780ff1087f87a6b4148947b5d9"
+      ]
+    },
+    "038.png": {
+      "sha256": "26c9ea2646186eb13203d9d4cfb6fe1df39280a8bd9fb6b40b54cc9f971b8dce",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "30f6eaf9a51a4121ba66ef8e8bbd4891bc3a220ccd441f141fda1b83892064d8"
+      ]
+    },
+    "039.png": {
+      "sha256": "f374e5b680eaf29f16495b919f5381b6066b6175b6cb013ba8e0a67eb750b976",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "de01b3865eeb5abea9bc7863886a6c1e9716f1784fa2ae4c365aea636b5205e0"
+      ]
+    },
+    "040.png": {
+      "sha256": "124d566b9d565eb12dee940adeae0001c51864da37f708913352122b488362f8",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "180e409b22903a7fa5d48702d3e4a1122db63f14df590103a7f2688415aab86c"
+      ]
+    },
+    "041.png": {
+      "sha256": "478e587dda71c323a28478cffc61dae1cd344c0b5fd8a6528b21cc9e4fe27832",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "a0ae89647a7251720b59660aa4b8d1841070b34db417cdba32c484f6d9ea3fcc"
+      ]
+    },
+    "043.jpg": {
+      "sha256": "b2a0499fa988c86112e3a1c479f007b433936bed939384ba592d35ea86d50c44",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "c3cc884a7216567dcf1cb1b2aa5aaf4a4b5ee997c8c6df29c95ed9513e8a4530"
+      ]
+    },
+    "044.jpg": {
+      "sha256": "87f3d7bde2919013e9fa2df20a09157faa154fef86d79bc35d98b369437261fb",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "6daa29afe49ac62800c6353fdff1f5a46d7647e90f1e51b6ee4c029d0b28e96f"
+      ]
+    },
+    "045.jpg": {
+      "sha256": "2945e4cc694935c8e6c433ba75972c1f63555e1185702fb949f28f3977e902cd",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "660fdec240b1a2b3c8afede04fc8a184b608931139f5d9c106e0bb5b4f6d96f5"
+      ]
+    },
+    "046.jpg": {
+      "sha256": "9f8fe9b5c25c704e9ac1b9ba9edcfe5ae4bfd670833f2d0d824a78b6d1dfb625",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "21d40562ece003c5d999f7eaec297921ab32d048cdccc754785cc41358022677"
+      ]
+    },
+    "048.jpg": {
+      "sha256": "295a7fa9cf28bb59fc8174c8239fa99a777baa5988848b68c3ef3d4f32cd0164",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "69cb203f1917ca0bc65a3a961ff8b2aa975bcdb564c4fa8d897b0514994e9f0b"
+      ]
+    },
+    "053.jpg": {
+      "sha256": "83ad3c29451676b8b82b211e82d66f1b088c0bf7578e5579efd63eb83f4fd089",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "64aaf19c01136e319ed72cb386a5bf864fce30debc296662129665cb847272ac"
+      ]
+    },
+    "054.jpg": {
+      "sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "9ec2cf46e00f6a0351182ae7ac7d434ae4029d143bb2283beffcdc958ebb42cd"
+      ]
+    },
+    "055.jpg": {
+      "sha256": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "8284cab0307eff3ce50d2b41027da56f7f2683f2219d7302e2109ca9b32f0ecb"
+      ]
+    },
+    "057.jpg": {
+      "sha256": "152fcd6e6ba3bae663ea83beb313428287ca05904ec9d3545266ba5137233f27",
+      "tags": [
+        "图片",
+        "大图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "b29349a0546528884b3cfd13e8fbc87af70f11c2150e070bb78b3007e9432c84"
+      ]
+    },
+    "058.pdf": {
+      "sha256": "e912aa0906e21cc5be7f4f752bf605bc0f2a9cad8566fea37a343bd572c06775",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "12a24003aa82a036789fe60f6010080b98ae7c7f5806a85808bba3186798a8ce"
+      ]
+    },
+    "059.pdf": {
+      "sha256": "bddd7af90f61c3025aab95b5e1c842ed31e8dc386412a4def25852019e8299c2",
+      "tags": [
+        "PDF",
+        "旋转文字"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "21d9873d10f0bab89b25c34b320e58e065855b42d2909a712877b2c6a5bbeab2"
+      ]
+    },
+    "060.pdf": {
+      "sha256": "f35a42e1b0773ae4554bad01bfba78efe080f1b9339e33420c17f5f6e8c7e37c",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "db8881319ca8fddcf1df98d51327976913e6fcfd664b87125238f211a6f54520"
+      ]
+    },
+    "061.pdf": {
+      "sha256": "6d49335e03a4fcc5f301e3dd7e9dea0cc540fc7490d99813430eea95f59ed2aa",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "66a06037be694c7500e8a33af78fc35efa6feeeb9c8b5c479668ef1d7997898c"
+      ]
+    },
+    "062.pdf": {
+      "sha256": "c057c53f4b9d73e25132da6704a03e58a1c932d0eb645da6bf3e47c8a631b210",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "982f89e2f6d2e9cc70e5f879c5040eedf766fd6b789d886bbe3356bc3f384352"
+      ]
+    },
+    "063.pdf": {
+      "sha256": "8e6caf836c84a37e7ff64dc584367d2ac9bea51b5b47c29be05dc242a61e4114",
+      "tags": [
+        "PDF",
+        "旋转文字"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "87f274c638a98c5ca4402a72ed0f96da710cf233f1067c9f8141b2a28c6a10e8"
+      ]
+    },
+    "064.pdf": {
+      "sha256": "6f21d3c43694d343cb2d015e1744eb79fe547419cff12c4eb51b5dadc41fd090",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "fa837da86d61efacfa3bd6c84730bc7fc705155aa91de8829217d001936f8606"
+      ]
+    },
+    "065.pdf": {
+      "sha256": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+      "tags": [
+        "PDF",
+        "小字"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "ef3db6a272b787e8594e5e57cc93ca7640b5e1129de71d3e510567aa8775dd4e"
+      ]
+    },
+    "066.pdf": {
+      "sha256": "0be000da7060eec9ec090b9a5a38b83af9ab02e9abb08898a1ae87bf0a3d057d",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "e03def028415f01e992621701deec0a25bb3726f532464d50ef357576ae373e0"
+      ]
+    },
+    "067.pdf": {
+      "sha256": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+      "tags": [
+        "PDF",
+        "小字"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "b223bf139b6a65568b408ce48ad3e3ad89fead7dfb4b46ac618de5c9fdb19c30"
+      ]
+    },
+    "069.pdf": {
+      "sha256": "c768e1c1d84f899604e06b2e441889cae6fd9d161dfdb15258a7fb601327c035",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "7a603af747ba2dc0728d180ab552b492752c8dbb010e4dc77d439856a3620756"
+      ]
+    },
+    "070.pdf": {
+      "sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+      "tags": [
+        "PDF"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "d04eca7842d3f777d4401677fa8008bd061e05a95a6612640c99af596e7ad9ef"
+      ]
+    },
+    "071.pdf": {
+      "sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+      "tags": [
+        "PDF",
+        "小字",
+        "旋转文字"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "686f4d26e0dd32a5f84b1bdbca8917163c2b02227dc87a65eecebcfb34cc9261"
+      ]
+    },
+    "072.pdf": {
+      "sha256": "ada63bf4fe09b5d1c8202d7c935aed0f58d2d0f0f89c34f95041ff3c67524cc2",
+      "tags": [
+        "PDF",
+        "多页",
+        "小字",
+        "旋转文字"
+      ],
+      "pages": 2,
+      "page_signatures": [
+        "9e70851c96639bc9c0f2936d69e9bf2e10d3fb4672984f01c878b2e08861811d",
+        "84e5c31129a8a02b2f42290c775dbd00c41e60747e4b6208a172a04c06c38e1f"
+      ]
+    },
+    "073.pdf": {
+      "sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+      "tags": [
+        "PDF",
+        "多页",
+        "小字",
+        "旋转文字"
+      ],
+      "pages": 2,
+      "page_signatures": [
+        "84e5c31129a8a02b2f42290c775dbd00c41e60747e4b6208a172a04c06c38e1f",
+        "3fd8d4227154e1bc8d9de1720be9e8baa67b67a333687193d04a998be33c9a1f"
+      ]
+    },
+    "077.pdf": {
+      "sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+      "tags": [
+        "PDF",
+        "多页",
+        "小字"
+      ],
+      "pages": 3,
+      "page_signatures": [
+        "22e21f5032166c2f7c35f75829da3479a93676aa7c50fba17a52cd36af2f6a93",
+        "5108289b5e91ac0ce06d26fa0404a47f1eb46fddbf39dd08a795df44fe220f57",
+        "088d394d3094865769718825c5efe57fdc2be83ba9be351f3ceb34d14243f568"
+      ]
+    },
+    "084.png": {
+      "sha256": "8bf8dc5e4b87f0a5aea44f4813ec2af5b9fe42bc428ab0971588e281d5eafb98",
+      "tags": [
+        "图片",
+        "大图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "50467d4c879067070e66a7f7b7eb4a188993ef628927fc450cae17f5c49d2b3c"
+      ]
+    },
+    "085.png": {
+      "sha256": "8b386ae01ab2d6738996aa18372a6e899784606c06f0bfa9cafc54375c747e98",
+      "tags": [
+        "图片",
+        "大图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "153e940f0eaaa0a0e4352c3a702f66631735779f8aef0b7728264cb614dc6197"
+      ]
+    },
+    "086.png": {
+      "sha256": "2baba321dab82ab7835f74001381dc1f6b73f1262a15f61cf211c0264c89f44c",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "fd8392c86c6deec8d8fc81edacc19ab7b0d69deb236be5ff2f74aa41b55558a7"
+      ]
+    },
+    "087.png": {
+      "sha256": "718270d73b75c45710488b347ac0108eff555f2ea92755553d4994da0ea6c7ec",
+      "tags": [
+        "图片",
+        "大图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "fc68d6e407daa62f41fbdda13a9230b0fc5916a5ebd9fd4054d6c2a80d7db098"
+      ]
+    },
+    "088.png": {
+      "sha256": "aa65b4f2e82ae1fe29c0ac77f18ca011e058d270edad0121a7030363996b66de",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "eda6993f82cc8cfe6c6d57178d25d2bf04b3bc6a9df27ba54e9cf4a090c7cbbf"
+      ]
+    },
+    "089.png": {
+      "sha256": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "252ab0e3962c8beb2532d5c4db20a559015ac860023920f60cc60366449351b5"
+      ]
+    },
+    "092.jpg": {
+      "sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "62ee6156e474d11df9c19087f302055c1c15f33201f58152ad780555e2ee9874"
+      ]
+    },
+    "093.jpg": {
+      "sha256": "db71b158f2d1542bbda1688bdbb6594d26e67974428ad7e5d7a527040093afe3",
+      "tags": [
+        "图片",
+        "窄图"
+      ],
+      "pages": 1,
+      "page_signatures": [
+        "3495a6b89c48e2d5d7ed97b7bfdeb500f05061dae11d07b20996fcd1ff02ddbb"
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "2",
+      "file_name": "001.pdf",
+      "question_type": "extract",
+      "question": "扣子的产品功能是什么？",
+      "table_hint": "",
+      "answer_format": "string",
+      "split": "holdout",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "10",
+      "file_name": "002.pdf",
+      "question_type": "thinking",
+      "question": "流动资产有几项",
+      "table_hint": "",
+      "answer_format": "number",
+      "split": "holdout",
+      "tags": [
+        "PDF",
+        "多页"
+      ]
+    },
+    {
+      "id": "17",
+      "file_name": "003.pdf",
+      "question_type": "extract",
+      "question": "本期和上期，信用减值损失分别是多少？",
+      "table_hint": "",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "22",
+      "file_name": "005.pdf",
+      "question_type": "thinking",
+      "question": "那些项，今年有增减变动？",
+      "table_hint": "",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "PDF",
+        "多页"
+      ]
+    },
+    {
+      "id": "47",
+      "file_name": "006.pdf",
+      "question_type": "thinking",
+      "question": "单项计提坏账准备表，坏账准备最高的是哪家公司?",
+      "table_hint": "单项计提坏账准备表",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "PDF",
+        "多页"
+      ]
+    },
+    {
+      "id": "54",
+      "file_name": "007.pdf",
+      "question_type": "thinking",
+      "question": "固定资产期末账面价值最高的资产类别是什么？",
+      "table_hint": "固定资产情况表",
+      "answer_format": "string",
+      "split": "holdout",
+      "tags": [
+        "PDF",
+        "多页"
+      ]
+    },
+    {
+      "id": "61",
+      "file_name": "008.pdf",
+      "question_type": "extract",
+      "question": "关联租赁情况表中租赁资产种类是什么？",
+      "table_hint": "关联租赁情况",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "108",
+      "file_name": "011.jpg",
+      "question_type": "thinking",
+      "question": "请按表中顺序列出以下字段的答案：授课语言/Language of Instruction、开课院系/School、先修课程/Prerequisite、授课教师/Teacher。",
+      "table_hint": "Course Outline",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "126",
+      "file_name": "013.jpg",
+      "question_type": "thinking",
+      "question": "室外机在17度可以制冷么？",
+      "table_hint": "Air conditioner specification",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "131",
+      "file_name": "014.jpg",
+      "question_type": "extract",
+      "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+      "table_hint": "Lot No.1 sewing and ironing machines",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "151",
+      "file_name": "016.jpg",
+      "question_type": "extract",
+      "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+      "table_hint": "Photoelectric and Leads Set",
+      "answer_format": "number",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "172",
+      "file_name": "018.jpg",
+      "question_type": "extract",
+      "question": "该表最左侧的表头或字段名是什么？",
+      "table_hint": "Datos de consumo estimado",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "188",
+      "file_name": "019.jpg",
+      "question_type": "thinking",
+      "question": "请按表中顺序列出以下字段的答案：1.3 表第一个 gaminių pogrupis、1.3 表第一个水流值、主要单位、表格数量。",
+      "table_hint": "Santykinis ir maksimalusis vandens srautas",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "195",
+      "file_name": "020.png",
+      "question_type": "extract",
+      "question": "请提取“2012-13 Total expenses for Outcome 1”对应的值。",
+      "table_hint": "Program 1.1 financial table",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "213",
+      "file_name": "022.png",
+      "question_type": "extract",
+      "question": "该表最右侧的表头或字段名是什么？",
+      "table_hint": "Statement of financial position",
+      "answer_format": "string",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "231",
+      "file_name": "024.png",
+      "question_type": "extract",
+      "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+      "table_hint": "Services performed and frequency",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "247",
+      "file_name": "025.png",
+      "question_type": "thinking",
+      "question": "所有样本量，总计是多少？",
+      "table_hint": "",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "258",
+      "file_name": "026.png",
+      "question_type": "thinking",
+      "question": "请按表中顺序列出以下字段的答案：Total 4Q2017、Total YTD、Wrong Patient YTD、Procedure Not Followed YTD。",
+      "table_hint": "",
+      "answer_format": "json_array",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "278",
+      "file_name": "028.jpg",
+      "question_type": "thinking",
+      "question": "请按表中顺序列出以下字段的答案：星期三第一二节、星期五第九十节、午休行文本、每周列数。",
+      "table_hint": "学期课程表",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "大图"
+      ]
+    },
+    {
+      "id": "284",
+      "file_name": "029.png",
+      "question_type": "extract",
+      "question": "请提取“Matematikk R1 endelig valg”对应的值。",
+      "table_hint": "",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "296",
+      "file_name": "030.png",
+      "question_type": "extract",
+      "question": "请提取“第二条义务关键词”对应的值。",
+      "table_hint": "Povinnosti výrobcu",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "312",
+      "file_name": "032.jpg",
+      "question_type": "extract",
+      "question": "该表最左侧的表头或字段名是什么？",
+      "table_hint": "Excel测试成绩单",
+      "answer_format": "string",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "367",
+      "file_name": "037.jpg",
+      "question_type": "extract",
+      "question": "请提取“周一第三节”对应的值。",
+      "table_hint": "课程表",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "370",
+      "file_name": "038.png",
+      "question_type": "extract",
+      "question": "该表主要使用哪种语言或语言组合？",
+      "table_hint": "",
+      "answer_format": "string",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "384",
+      "file_name": "039.png",
+      "question_type": "extract",
+      "question": "请提取“Age utility coefficient”对应的值。",
+      "table_hint": "",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "393",
+      "file_name": "040.png",
+      "question_type": "extract",
+      "question": "该表最右侧的表头或字段名是什么？",
+      "table_hint": "",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "400",
+      "file_name": "041.png",
+      "question_type": "extract",
+      "question": "该表主要使用哪种语言或语言组合？",
+      "table_hint": "",
+      "answer_format": "string",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "409",
+      "file_name": "043.jpg",
+      "question_type": "extract",
+      "question": "应用能力包括哪几种？",
+      "table_hint": "能力分类表",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "421",
+      "file_name": "044.jpg",
+      "question_type": "extract",
+      "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+      "table_hint": "中标项目表",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "431",
+      "file_name": "045.jpg",
+      "question_type": "extract",
+      "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+      "table_hint": "FinTabNet and PubTabNet results",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "441",
+      "file_name": "046.jpg",
+      "question_type": "extract",
+      "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+      "table_hint": "",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "465",
+      "file_name": "048.jpg",
+      "question_type": "extract",
+      "question": "请提取“货币资金年初余额”对应的值。",
+      "table_hint": "",
+      "answer_format": "number",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "508",
+      "file_name": "053.jpg",
+      "question_type": "thinking",
+      "question": "请按表中顺序列出以下字段的答案：Sodium、Total Carbohydrate、Sugars、Protein。",
+      "table_hint": "Nutrition Facts",
+      "answer_format": "json_array",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "509",
+      "file_name": "054.jpg",
+      "question_type": "extract",
+      "question": "该文件中主表或主区域的标题是什么？",
+      "table_hint": "Voeding / Nutrition",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "527",
+      "file_name": "055.jpg",
+      "question_type": "extract",
+      "question": "请提取“是否含价格列”对应的值。",
+      "table_hint": "套餐表",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "545",
+      "file_name": "057.jpg",
+      "question_type": "extract",
+      "question": "请提取“英伟达人均工资2025”对应的值。",
+      "table_hint": "芯片公司薪酬图表",
+      "answer_format": "number",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "大图"
+      ]
+    },
+    {
+      "id": "554",
+      "file_name": "058.pdf",
+      "question_type": "extract",
+      "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：HumanEval (Pass@1) 的三列分数。",
+      "table_hint": "Table 1 DeepSeek 基座模型对比",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "559",
+      "file_name": "059.pdf",
+      "question_type": "structure",
+      "question": "请恢复 59.pdf 中“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”的表头行结构。",
+      "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+      "answer_format": "json",
+      "split": "holdout",
+      "tags": [
+        "PDF",
+        "旋转文字"
+      ]
+    },
+    {
+      "id": "570",
+      "file_name": "060.pdf",
+      "question_type": "extract",
+      "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 9 Total 行的 #、Agent Win、RAG Win、Tie。",
+      "table_hint": "Table 9-11 Search Q&A 评估",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "580",
+      "file_name": "061.pdf",
+      "question_type": "extract",
+      "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Business Writing 的 Subtotal 行。",
+      "table_hint": "Table 12 中文功能写作评估",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "592",
+      "file_name": "062.pdf",
+      "question_type": "extract",
+      "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Classical Poetry (古诗文) 的指令遵循 DS/Gem/Tie。",
+      "table_hint": "Table 13 中文创意写作评估",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "608",
+      "file_name": "063.pdf",
+      "question_type": "thinking",
+      "question": "请计算 Traralgon Ck 与 Biesievlei 的 Area (ha) 差值。",
+      "table_hint": "Table 1 catchment site characteristics",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "PDF",
+        "旋转文字"
+      ]
+    },
+    {
+      "id": "611",
+      "file_name": "064.pdf",
+      "question_type": "extract",
+      "question": "请从 64.pdf 的“Table 5”中提取：Lambrechtsbos B 的 Published low flow reduction (%)。",
+      "table_hint": "Table 5 paired catchment flow reductions",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "628",
+      "file_name": "065.pdf",
+      "question_type": "thinking",
+      "question": "请根据表格找出 2022-2026E 中 PE 最低的年份。",
+      "table_hint": "盈利预测和财务指标",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "PDF",
+        "小字"
+      ]
+    },
+    {
+      "id": "632",
+      "file_name": "066.pdf",
+      "question_type": "extract",
+      "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后毛利率 2024-2026 年。",
+      "table_hint": "",
+      "answer_format": "json_array",
+      "split": "dev",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "647",
+      "file_name": "067.pdf",
+      "question_type": "thinking",
+      "question": "请计算 2024E 到 2026E 营业收入增量。",
+      "table_hint": "财务预测与估值",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "PDF",
+        "小字"
+      ]
+    },
+    {
+      "id": "665",
+      "file_name": "069.pdf",
+      "question_type": "extract",
+      "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERBASE inter 的 VP。",
+      "table_hint": "Table 1 SQA perturbation results",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "671",
+      "file_name": "070.pdf",
+      "question_type": "extract",
+      "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：CostFilter [10] 的 Error。",
+      "table_hint": "Table II real-time stereo matching methods",
+      "answer_format": "number",
+      "split": "holdout",
+      "tags": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "687",
+      "file_name": "071.pdf",
+      "question_type": "thinking",
+      "question": "请判断 TA14 的主要成分中是否包含 Cu。",
+      "table_hint": "",
+      "answer_format": "string",
+      "split": "dev",
+      "tags": [
+        "PDF",
+        "小字",
+        "旋转文字"
+      ]
+    },
+    {
+      "id": "689",
+      "file_name": "072.pdf",
+      "question_type": "structure",
+      "question": "请恢复 72.pdf 中“表1（续）和表2 β型和近β型钛合金牌号及化学成分”的表头行结构。",
+      "table_hint": "",
+      "answer_format": "json",
+      "split": "dev",
+      "tags": [
+        "PDF",
+        "多页",
+        "小字",
+        "旋转文字"
+      ]
+    },
+    {
+      "id": "699",
+      "file_name": "073.pdf",
+      "question_type": "structure",
+      "question": "请恢复 73.pdf 中“表2（续）”的表头行结构。",
+      "table_hint": "",
+      "answer_format": "json",
+      "split": "dev",
+      "tags": [
+        "PDF",
+        "多页",
+        "小字",
+        "旋转文字"
+      ]
+    },
+    {
+      "id": "748",
+      "file_name": "077.pdf",
+      "question_type": "thinking",
+      "question": "请计算 2021、2020、2019 三年 NET INCOME 合计。",
+      "table_hint": "Monster Beverage consolidated financial statements",
+      "answer_format": "number",
+      "split": "dev",
+      "tags": [
+        "PDF",
+        "多页",
+        "小字"
+      ]
+    },
+    {
+      "id": "816",
+      "file_name": "084.png",
+      "question_type": "thinking",
+      "question": "请计算 Ferric Nitrate 的 Density 与 n-Pentane 的 Density 之和。",
+      "table_hint": "Catalog of chemicals",
+      "answer_format": "number",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "大图"
+      ]
+    },
+    {
+      "id": "819",
+      "file_name": "085.png",
+      "question_type": "structure",
+      "question": "请恢复 85.png 中“Production and distribution”的表头行结构。",
+      "table_hint": "Production and distribution",
+      "answer_format": "json",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "大图"
+      ]
+    },
+    {
+      "id": "829",
+      "file_name": "086.png",
+      "question_type": "structure",
+      "question": "请恢复 86.png 中“entry field value table”的表头行结构。",
+      "table_hint": "entry field value table",
+      "answer_format": "json",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "842",
+      "file_name": "087.png",
+      "question_type": "extract",
+      "question": "请从 87.png 的“Classification Results Heatmap”中提取：Grapes 在 Data2-Exp3-Recall 的值。",
+      "table_hint": "Classification Results Heatmap",
+      "answer_format": "number",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "大图"
+      ]
+    },
+    {
+      "id": "853",
+      "file_name": "088.png",
+      "question_type": "extract",
+      "question": "请从 88.png 的“Games by Continent”中提取：Summer 16 的 From 日期。",
+      "table_hint": "Games by Continent",
+      "answer_format": "string",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "859",
+      "file_name": "089.png",
+      "question_type": "thinking",
+      "question": "请恢复 89.png 中红色的方块一共有多少个？",
+      "table_hint": "colored merged-cell layout",
+      "answer_format": "json",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "889",
+      "file_name": "092.jpg",
+      "question_type": "structure",
+      "question": "请恢复 92.jpg 中“Funnel management plan conversion rates”的表头行结构。",
+      "table_hint": "Funnel management plan conversion rates",
+      "answer_format": "json",
+      "split": "dev",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    },
+    {
+      "id": "905",
+      "file_name": "093.jpg",
+      "question_type": "extract",
+      "question": "请从 93.jpg 的“ASCII Summary records table”中提取：中间列的两个 Description。",
+      "table_hint": "ASCII Summary records table",
+      "answer_format": "json_array",
+      "split": "holdout",
+      "tags": [
+        "图片",
+        "窄图"
+      ]
+    }
+  ],
+  "selection_sha256": "3955dd4a4422b40fd69f669741e060398351acd11b56c38141c4065892bd9de1"
+}

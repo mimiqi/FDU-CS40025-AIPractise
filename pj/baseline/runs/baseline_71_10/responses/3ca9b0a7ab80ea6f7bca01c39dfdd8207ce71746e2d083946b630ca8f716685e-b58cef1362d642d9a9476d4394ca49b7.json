@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-bfd0668c-121d-9d3a-bb75-d43681f604f0",
+  "object": "chat.completion",
+  "created": 1794972883,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\n\"plan\": {\n\"row_count\": 10,\n\"col_count\": 9,\n\"header_rows\": 2,\n\"row_labels\": [\n\"Games by Continent\",\n\"[空], Place, Dates, [空]\",\n\"^ Asia\",\n\"^ Europe\",\n\"^ North America\",\n\"v Oceania\",\n\"Season, Number, Flag, City, Country, Year, From, To, Status\",\n\"Summer, 16, [Flag], Melbourne, Australia, 1956, 22 November, 8 December, [空]\",\n\"Summer, 27, [Flag], Sydney, Australia, 2000, 15 September, 1 October, [空]\",\n\"^ South America\"\n],\n\"column_labels\": [\n\"Season / Continent Indicator\",\n\"Number / Place (merged)\",\n\"Flag / Place (merged)\",\n\"City / Dates (merged)\",\n\"Country / Dates (merged)\",\n\"Year / Dates (merged)\",\n\"From / Dates (merged)\",\n\"To / Dates (merged)\",\n\"Status / [Empty]\"\n]\n}\n}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 667,
+    "total_tokens": 915,
+    "completion_tokens": 248,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 327,
+      "text_tokens": 340
+    },
+    "completion_tokens_details": {
+      "text_tokens": 248
+    }
+  },
+  "_pipeline_stage": "plan"
+}

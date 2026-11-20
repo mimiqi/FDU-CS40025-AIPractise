@@ -1,0 +1,174 @@
+{
+  "base_sha256": "f106fb37c21bde4362b3ecc48659f0a86c8a1e731abf41a89ca914caf88f72a1",
+  "sha256": "6cc23d36af240115cbd0671868d51481c19c660f584120b6d8dff907e8d666c5",
+  "api_requests": 0,
+  "platform_score": null,
+  "checked_ids": [
+    "1",
+    "25",
+    "43",
+    "111",
+    "112",
+    "669",
+    "679",
+    "699",
+    "869"
+  ],
+  "changed_ids": [
+    "111"
+  ],
+  "preserved_questions": 907,
+  "output": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\candidate_74_10_scoped_fields\\submission.xlsx",
+  "submission_check": {
+    "rows": 908,
+    "nonempty": 906,
+    "blank": 2,
+    "format_valid": true
+  },
+  "content_evidence_sha256": "de325ffb142f3fa8efefc2eb022e1b8b2266eb6582e3ecd3e9be138ba4fb874b",
+  "comparisons": [
+    {
+      "id": "1",
+      "source": "001.pdf",
+      "source_sha256": "eea4261c420dd6c877587281e992141a5b22438f56daaf959dcbb79aa148bd8d",
+      "source_geometry": [
+        11,
+        4
+      ],
+      "cells_in_scope": 34,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "25",
+      "source": "006.pdf",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "source_geometry": [
+        10,
+        3
+      ],
+      "cells_in_scope": 12,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "43",
+      "source": "006.pdf",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "source_geometry": [
+        7,
+        5
+      ],
+      "cells_in_scope": 11,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "111",
+      "source": "012.jpg",
+      "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+      "before": "10",
+      "after": "11",
+      "evidence": "同组第 112、113 题用 Course of Study 和 Remarks 标识 TGT 表。数学表位于原图归一化框 [119,395,952,542]，与稳定网格的 12 道纵向边界吻合。课程列、空表头序号列、三个年度各两列、总分、满分、备注共 11 列。科学与社会科学表同样为 11 列。顶部 Co-Scholastic 三列表属于另一张表。"
+    },
+    {
+      "id": "112",
+      "source": "012.jpg",
+      "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+      "before": "Course of Study",
+      "after": "Course of Study",
+      "evidence": "TGT 数学、科学和社会科学表的最左表头逐行印有 Course、of、Study。中间的窄序号列位于该字段右侧。"
+    },
+    {
+      "id": "669",
+      "source": "070.pdf",
+      "source_sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+      "source_geometry": [
+        9,
+        5
+      ],
+      "cells_in_scope": 5,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "679",
+      "source": "071.pdf",
+      "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+      "source_geometry": [
+        39,
+        25
+      ],
+      "cells_in_scope": 29,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "699",
+      "source": "073.pdf",
+      "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+      "source_geometry": [
+        18,
+        20
+      ],
+      "cells_in_scope": 24,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "869",
+      "source": "090.png",
+      "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+      "source_geometry": [
+        8,
+        6
+      ],
+      "cells_in_scope": 24,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    }
+  ],
+  "evidence_sha256": "deffb7f58c301858baaf5cd028802789d65f64b9d648851aa0effe01f97f9d3c"
+}

@@ -1,0 +1,31 @@
+{
+  "739": {
+    "file": "077.pdf",
+    "question": "请恢复 77.pdf 中“Monster Beverage consolidated financial statements”的表头行结构。",
+    "source_sha256": "127e37ec147d3336437bc379d1a3be412e122a2edbe9b38d425363f6b7e6e613",
+    "kind": "reviewed_grid",
+    "row_count": 37,
+    "col_count": 3,
+    "merges": [],
+    "top_rows": 1,
+    "left_cols": 0,
+    "labels": [
+      [
+        0,
+        0,
+        ""
+      ],
+      [
+        0,
+        1,
+        "December 31, 2021"
+      ],
+      [
+        0,
+        2,
+        "December 31, 2020"
+      ]
+    ],
+    "evidence": "沿用原候选选择的第1页 Consolidated Balance Sheets。标题和表后附注在主表之外。两列日期各分两行印刷，合为一层逻辑表头，项目列的表头格为空。ASSETS 至 Total Liabilities and Stockholders’ Equity 有38条可见文字基线。股本及库存股各有一次格内换行，合并后36个逻辑正文行，加表头共37行。"
+  }
+}

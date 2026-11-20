@@ -1,0 +1,16 @@
+{
+  "file": "073.pdf",
+  "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+  "table": "表2（续）",
+  "page": 1,
+  "bbox": [159, 107, 488, 902],
+  "row_count": 18,
+  "col_count": 20,
+  "data_rows": [4, 17],
+  "first_grade": 5,
+  "columns": {
+    "grade": 0, "Al": 3, "main_Fe": 7, "Zr": 8, "Mo": 10,
+    "impurity_Fe": 13, "impurity_C": 14, "impurity_N": 15,
+    "impurity_H": 16, "impurity_O": 17, "other_impurities_total": 19
+  }
+}

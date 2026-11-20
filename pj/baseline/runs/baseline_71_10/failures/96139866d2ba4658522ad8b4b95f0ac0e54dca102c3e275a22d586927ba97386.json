@@ -1,0 +1,12 @@
+{
+  "id": "739",
+  "question_type": "structure",
+  "fingerprint": "96139866d2ba4658522ad8b4b95f0ac0e54dca102c3e275a22d586927ba97386",
+  "cached": false,
+  "answer": "",
+  "status": "failed",
+  "error": "结构范围恢复失败：最终答案行列数与第一阶段完整表分析不一致，不能改成局部尺寸",
+  "seconds": 12.547,
+  "attempts": 4,
+  "generation_mode": "structure_planned"
+}

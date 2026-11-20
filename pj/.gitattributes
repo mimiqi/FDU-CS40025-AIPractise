@@ -1,0 +1,4 @@
+multimodal_table_recognition/** -text
+baseline/runs/** -text
+baseline/configs/** -text
+baseline/review60/** -text

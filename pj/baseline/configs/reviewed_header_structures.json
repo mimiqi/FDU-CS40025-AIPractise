@@ -1,0 +1,126 @@
+{
+  "629": {
+    "file": "066.pdf",
+    "question": "请恢复 66.pdf 中“图7 盈利预测假设拆分表”的表头行结构。",
+    "source_sha256": "0be000da7060eec9ec090b9a5a38b83af9ab02e9abb08898a1ae87bf0a3d057d",
+    "kind": "reviewed_grid",
+    "row_count": 31,
+    "col_count": 10,
+    "merges": [],
+    "top_rows": 1,
+    "left_cols": 0,
+    "labels": [
+      [0, 0, ""], [0, 1, "2022A"], [0, 2, "2023A"], [0, 3, "2024E"], [0, 4, "2025E"],
+      [0, 5, "2026E"], [0, 6, "2023H1"], [0, 7, "2023H2"], [0, 8, "2024H1"], [0, 9, "2024H2"]
+    ],
+    "evidence": "图7边框内收入金额、收入YoY、毛利率各有6行，费用率段有5行，其后从其他经营收益占比到净利率有7行。30条数据加1行表头，共31行。"
+  },
+  "649": {
+    "file": "068.pdf",
+    "question": "请恢复 68.pdf 中“第一张表”的表头行结构。",
+    "source_sha256": "0a12df1990402a3f95884b2fa59362e0f30a95fc31a0c18e2f27e7726692a613",
+    "kind": "reviewed_grid",
+    "row_count": 12,
+    "col_count": 10,
+    "merges": [[0, 1, 1, 5], [0, 6, 1, 4]],
+    "top_rows": 2,
+    "left_cols": 0,
+    "labels": [
+      [0, 0, ""], [0, 1, "Before Perturb"], [0, 6, "After Perturb"],
+      [1, 0, ""], [1, 1, "dev"], [1, 2, "test"], [1, 3, "testsimple"], [1, 4, "testcomplex"], [1, 5, "testsmall"],
+      [1, 6, "test"], [1, 7, "testsimple"], [1, 8, "testcomplex"], [1, 9, "testsmall"]
+    ],
+    "evidence": "页顶 TABFACT 表的两层表头之间有横线贯穿左侧模型列。两层模型列均留空。Model 是页下方另一张 WTQ 表的表头。"
+  },
+  "659": {
+    "file": "069.pdf",
+    "question": "请恢复 69.pdf 中“Table 1 SQA perturbation results”的表头行结构。",
+    "source_sha256": "c768e1c1d84f899604e06b2e441889cae6fd9d161dfdb15258a7fb601327c035",
+    "kind": "reviewed_grid",
+    "row_count": 14,
+    "col_count": 6,
+    "merges": [[0, 1, 1, 3], [0, 4, 1, 2]],
+    "top_rows": 2,
+    "left_cols": 0,
+    "labels": [
+      [0, 0, ""], [0, 1, "Before Perturb"], [0, 4, "After Perturb"],
+      [1, 0, ""], [1, 1, "ALL"], [1, 2, "SEQ"], [1, 3, "ALLd"], [1, 4, "ALL"], [1, 5, "VP"]
+    ],
+    "evidence": "右上 Table 1 有2层表头、Herzig 等4条引文基准和8条模型结果，共14行。两层表头之间的横线贯穿模型列。"
+  },
+  "709": {
+    "file": "074.jpg",
+    "question": "请恢复 74.jpg 中“A complex table invoice”的表头行结构。",
+    "source_sha256": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "kind": "reviewed_grid",
+    "row_count": 8,
+    "col_count": 4,
+    "merges": [[0, 0, 1, 3], [1, 0, 1, 2], [1, 2, 1, 2], [5, 0, 1, 3], [6, 0, 1, 2], [7, 0, 1, 3]],
+    "top_rows": 3,
+    "left_cols": 0,
+    "labels": [
+      [0, 0, "Invoice #123456789"], [0, 3, "14 January 2025"],
+      [1, 0, "Pay to:\nAcme Billing Co.\n123 Main St.\nCityville, NA 12345"],
+      [1, 2, "Customer:\nJohn Smith\n321 Willow Way\nSoutheast Northwestershire, MA 54321"],
+      [2, 0, "Name / Description"], [2, 1, "Qty."], [2, 2, "@"], [2, 3, "Cost"]
+    ],
+    "evidence": "发票编号和日期的分隔线对齐第4列 Cost 的左边界，编号因此跨前三列。第二行收付款双方各跨两列。放大原图的客户地址行确认拼作 Northwestershire，OCR 同样读到 Northwestershire。"
+  },
+  "729": {
+    "file": "076.jpg",
+    "question": "请恢复 76.jpg 中“Simple Income Statement”的表头行结构。",
+    "source_sha256": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "kind": "reviewed_grid",
+    "row_count": 27,
+    "col_count": 2,
+    "merges": [[0, 0, 1, 2]],
+    "top_rows": 2,
+    "left_cols": 0,
+    "labels": [[0, 0, "Income Statement:"], [1, 0, "Revenue:"], [1, 1, "Year 1"]],
+    "evidence": "从蓝色 Income Statement 横条到最后一行 Net Income Margin，共27条非空逻辑行。Revenue: 与 Year 1 在同一行的左右两个格。"
+  },
+  "779": {
+    "file": "081.png",
+    "question": "请恢复 81.png 中“School board classes table”的表头行结构。",
+    "source_sha256": "6de723d848b6b839ac5bcf523eba7db6b733baf815414749ba1e5d3ecca18b3f",
+    "kind": "reviewed_grid",
+    "row_count": 3,
+    "col_count": 3,
+    "merges": [],
+    "top_rows": 1,
+    "left_cols": 0,
+    "labels": [[0, 0, "SCHOOL"], [0, 1, "BOARD"], [0, 2, "CLASSES"]],
+    "evidence": "最外层边框有 SCHOOL、BOARD、CLASSES 三列及两所学校的数据行。CLASS、STRENGTH、SPORTS 每组都在 CLASSES 的单个外层格内，左右与上下均有留白隔开。"
+  },
+  "789": {
+    "file": "082.png",
+    "question": "请恢复 82.png 中“表1-2 分部分项工程量清单及计价表（号清单）”的表头行结构。",
+    "source_sha256": "ef5c65fc77a02daead8fbf856d5f5664535a55d4dbb64515dbd89e538ad71bee",
+    "kind": "reviewed_grid",
+    "row_count": 8,
+    "col_count": 12,
+    "merges": [[0, 0, 2, 1], [0, 1, 2, 1], [0, 2, 2, 1], [0, 3, 2, 1], [0, 4, 2, 1], [0, 5, 2, 1],
+               [0, 6, 2, 1], [0, 7, 2, 1], [0, 8, 1, 3], [0, 11, 2, 1]],
+    "top_rows": 2,
+    "left_cols": 0,
+    "labels": [
+      [0, 0, "序号"], [0, 1, "项目编码"], [0, 2, "项目名称"], [0, 3, "项目特征描述"], [0, 4, "计量单位"],
+      [0, 5, "工程量"], [0, 6, "综合单价(元)"], [0, 7, "合价(元)"], [0, 8, "其中"], [0, 11, "备注"],
+      [1, 8, "人工费"], [1, 9, "机械费"], [1, 10, "管理费"]
+    ],
+    "evidence": "以第7页完整黑框为界，表头占工作表52、53行，后面6行分别是24、25、26、27、污水小计、28。标题、工程名和页码在黑框外。"
+  },
+  "899": {
+    "file": "093.jpg",
+    "question": "请恢复 93.jpg 中“ASCII Summary records table”的表头行结构。",
+    "source_sha256": "db71b158f2d1542bbda1688bdbb6594d26e67974428ad7e5d7a527040093afe3",
+    "kind": "reviewed_grid",
+    "row_count": 5,
+    "col_count": 3,
+    "merges": [[0, 0, 2, 1], [0, 1, 1, 2], [2, 0, 1, 3], [3, 0, 2, 1]],
+    "top_rows": 2,
+    "left_cols": 0,
+    "labels": [[0, 0, "XXX"], [0, 1, "Summary"], [1, 1, "Description"], [1, 2, "Variable Names(units)"]],
+    "evidence": "ASCII 的竖向分隔符对应三列。逻辑行由两行表头、跨全宽的 Note、两条记录组成。记录里的文字换行沿用同一个单元格，Note 是独立说明行。"
+  }
+}

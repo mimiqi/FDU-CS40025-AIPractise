@@ -1,0 +1,18 @@
+{
+  "kind": "baseline_snapshot",
+  "score": 81.7,
+  "score_source": "user reported 81.7; associated with the last recommended 157-change submission",
+  "origin": "runs\\candidate_74_10_continued_table_header",
+  "parent_baseline_sha256": "b1de85b8decfec05729847c38a1cf1753f5b719f27884a6567bd5a0e3c2e4a67",
+  "changes_from_parent": 157,
+  "files_sha256": {
+    "submission.xlsx": "738b80e8e7f4d0bab7dc6b7a4893975ca304355d51782bbd296ee4cd83656c69",
+    "run_report.json": "45c5a3e0ca0a820abbcb54aef9535f1e108e293111033806913bc1ffec79e729"
+  },
+  "submission_check": {
+    "rows": 908,
+    "nonempty": 906,
+    "blank": 2,
+    "format_valid": true
+  }
+}

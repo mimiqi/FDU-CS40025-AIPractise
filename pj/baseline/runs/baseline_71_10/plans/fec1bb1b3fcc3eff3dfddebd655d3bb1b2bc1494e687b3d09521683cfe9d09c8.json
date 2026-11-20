@@ -1,0 +1,27 @@
+{
+  "row_count": 12,
+  "col_count": 6,
+  "header_rows": 2,
+  "row_labels": [
+    "第0行: 表头第一层，包含合并单元格 'Before Perturb' 和 'After Perturb'",
+    "第1行: 表头第二层，包含子列标题 'ALL', 'SEQ', 'ALLd', 'ALL', 'VP'",
+    "第2行: 数据行，模型为 Herzig et al. (2020)",
+    "第3行: 数据行，模型为 Eischschlos et al. (2020)",
+    "第4行: 数据行，模型为 Eischschlos et al. (2021)",
+    "第5行: 数据行，模型为 Liu et al. (2021)",
+    "第6行: 数据行，模型为 TAPASBASE / TABLEFORMERBASE",
+    "第7行: 数据行，模型为 TAPASLARGE / TABLEFORMERLARGE",
+    "第8行: 数据行，模型为 TAPASBASE inter / TABLEFORMERBASE inter",
+    "第9行: 数据行，模型为 TAPASLARGE inter / TABLEFORMERLARGE inter",
+    "第10行: 表格底部横线（视觉分隔）",
+    "第11行: 表格标题说明文字 Table 1..."
+  ],
+  "column_labels": [
+    "第0列: 模型名称/来源",
+    "第1列: Before Perturb - ALL (Cell selection accuracy for all questions)",
+    "第2列: Before Perturb - SEQ (Cell selection accuracy for all sequences)",
+    "第3列: Before Perturb - ALLd (Denotation accuracy for all questions)",
+    "第4列: After Perturb - ALL (Cell selection accuracy after perturbation)",
+    "第5列: After Perturb - VP (Model prediction variation percentage)"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "680",
+    "q02": "681",
+    "q03": "682",
+    "q04": "683",
+    "q05": "684",
+    "q06": "685",
+    "q07": "686",
+    "q08": "687",
+    "q09": "688"
+  },
+  "response": {
+    "id": "chatcmpl-88db6788-f618-9957-9dd7-a287a086d1cc",
+    "object": "chat.completion",
+    "created": 1795087410,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"GB/T 3620.1—2016\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"右上角标准号\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": [\n      \"0.15\",\n      \"0.10\",\n      \"0.03\",\n      \"0.015\",\n      \"0.15\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"TA0行，杂质Fe、C、N、H、O列\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": \"4.0~5.5\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"TA6行，Al列\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"Ti-8Al-1Mo-1V\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"TA11行，名义化学成分列\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"4.0~6.0\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"TA14行，Zr列\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"合金牌号\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"表格左侧竖排标题\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"0.30\",\n    \"calculations\": [\n      {\n        \"index\": null,\n        \"expression\": \"0.15+0.15\",\n        \"decimals\": 2,\n        \"suffix\": \"\"\n      }\n    ],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"TA0行，杂质Fe=0.15，O=0.15\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"否\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"TA14行，Cu列为空\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": \"杂质，不大于\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"表头中横跨Fe、C、N、H、O的上级栏目名称\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5011,
+      "total_tokens": 5736,
+      "completion_tokens": 725,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 3104,
+        "text_tokens": 1907
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

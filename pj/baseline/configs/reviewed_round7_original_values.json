@@ -1,0 +1,198 @@
+{
+  "101": {
+    "file": "011.jpg",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "answer": "6",
+    "evidence": "课程基本信息首个字段行分成课程代码、代码值、学时、学时值、学分、学分值六个格。后续行有跨列合并。"
+  },
+  "106": {
+    "file": "011.jpg",
+    "question": "请提取“课程名称/Course Name”对应的值。",
+    "source_sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "answer": "中文:生物信息学算法原理 英文:Algorithms in computational biology",
+    "evidence": "课程名称右侧上下两格分别写中文与英文课程名称，保留两个语言标签。"
+  },
+  "117": {
+    "file": "012.jpg",
+    "question": "请提取“包含的文化活动”对应的值。",
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "answer": "Art/Music/Literature",
+    "evidence": "第一页上方成就表的第 7、8 项均把文化活动写成 Art/Music/Literature。"
+  },
+  "154": {
+    "file": "016.jpg",
+    "question": "请提取“可见物品之一”对应的值。",
+    "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "answer": "Photoelectric effect apparatus with solar cell",
+    "evidence": "第 1.21 项的 Item Name 红字跨两行。"
+  },
+  "158": {
+    "file": "016.jpg",
+    "question": "请按表中顺序列出以下字段的答案：Leads Set 数量单位、第一页脚注格式、Photoelectric 是否带红字标题、Leads Set 是否含图片/示意表。",
+    "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "answer": "[\"pieces\",\"11EU/2016 R1 Page 45 of 81\",\"Yes\",\"No\"]",
+    "evidence": "第 1.22 项写 set of (9) pieces，页脚标文档号和页号。第 1.21 项有红字标题，第 1.22 项只有文字表格。"
+  },
+  "178": {
+    "file": "018.jpg",
+    "question": "请按表中顺序列出以下字段的答案：标黄服务、标蓝分组、表格页码、文件主题。",
+    "source_sha256": "2bc1ed3bd2ca10b4eb66dc4b032fab40406d74a0a4a00e6394a983d29e81a53a",
+    "answer": "[\"Teatro Principal\",\"Servicios generales\",\"Página 5 de 14\",\"PCT gasóleo C\"]",
+    "evidence": "下方消费量表黄色行标 Teatro Principal，蓝色分组为 Servicios generales，页脚两端显示主题和页码。"
+  },
+  "179": {
+    "file": "019.jpg",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "source_sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+    "answer": "2.1. Santechnikos įtaisai",
+    "evidence": "表格上边线内的粗体合并标题。"
+  },
+  "182": {
+    "file": "019.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+    "answer": "Nr.",
+    "evidence": "三块流量数值表最左列均标 Nr.。"
+  },
+  "186": {
+    "file": "019.jpg",
+    "question": "请提取“1.2 表第一个 gaminių pogrupis”对应的值。",
+    "source_sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+    "answer": "Virtuvės kriauklės čiaupai Be srauto ribojimo įtaiso",
+    "evidence": "右侧流量表首项由跨行的水龙头类别和首行的无限流装置条件组成。"
+  },
+  "187": {
+    "file": "019.jpg",
+    "question": "请提取“1.2 表第一个水流值”对应的值。",
+    "source_sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+    "answer": "6.0",
+    "evidence": "右侧流量表第一项的水流格印为 6,0，换成数字小数点。"
+  },
+  "188": {
+    "file": "019.jpg",
+    "question": "请按表中顺序列出以下字段的答案：1.3 表第一个 gaminių pogrupis、1.3 表第一个水流值、主要单位、表格数量。",
+    "source_sha256": "c513c5611c142bbee05dfe6a2307221d3fef218c9d307a8a6d22d2a3fa6aebcc",
+    "answer": "[\"Virtuvės kriauklės čiaupai\",2.0,\"l/min.\",3]",
+    "evidence": "左下流量表首项和数值位于同一行，单位在右栏标题。全页有左上、右上、左下三个流量表。"
+  },
+  "218": {
+    "file": "022.png",
+    "question": "请按表中顺序列出以下字段的答案：2011-12 Cash and cash equivalents、2012-13 Receivables、2014-15 Employee provisions、估算年度列数。",
+    "source_sha256": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+    "answer": "[\"2806\",\"6485\",\"5735\",3]",
+    "evidence": "按年度表头读取 Cash and cash equivalents、Receivables 和 Provisions 下的 Employees。Forward estimate 下为 2013-14、2014-15、2015-16 三列。"
+  },
+  "228": {
+    "file": "023.png",
+    "question": "请按表中顺序列出以下字段的答案：Total Malaria visit non-user、Total Non-malaria visit non-user、Total Malaria prevalence、Area 数量。",
+    "source_sha256": "137b7a2d06df847dfa2e8ed6d6d0ca97b68a255941ced36e170abffa1b280865",
+    "answer": "[\"2175\",\"3418\",\"34.7\",\"21\"]",
+    "evidence": "Total 行的两个 non-user 列先列人数 2175 和 3418，括号内另列占比。按同表人数题口径取人数，患病率格为 34.7，Areas 按 1 至 21 编号。"
+  },
+  "246": {
+    "file": "025.png",
+    "question": "对于“Don’t know/Refused”，住宅客户和小型商业客户的 Total，哪类客户更高？",
+    "source_sha256": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "answer": "小型商业客户",
+    "evidence": "Don’t know/Refused 行中，住宅和小型商业客户各自的 Total 为 2、4，后者较高。"
+  },
+  "260": {
+    "file": "027.webp",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "13733dc9ad4198d3013d4591c3aeee1e39293c66a4dfab3ee4bfff8a9105ca1b",
+    "answer": "中文和英文",
+    "evidence": "指标类型和模型用途用中文书写。基准名称和表头使用英文，如 Handwritten-Forms 和 OCRBench (Text)。"
+  },
+  "288": {
+    "file": "029.png",
+    "question": "请按表中顺序列出以下字段的答案：Fransk nivå 3 endelig valg、Spansk 1+2 endelig valg、Tysk 1+2* endelig valg、最高 endelig valg 科目。",
+    "source_sha256": "618ac7a886d7ef4a02097b460b6f3d94114fd90176de7ab9a56101807324a34a",
+    "answer": "[\"0\",\"11\",\"21\",\"Sosiologi og sosialentr.\"]",
+    "evidence": "底部三门语言课的蓝色列依次为 0、11、21。比较上下两块蓝色人数列，最高是 Sosiologi og sosialentr. 的 61。"
+  },
+  "368": {
+    "file": "037.jpg",
+    "question": "请按表中顺序列出以下字段的答案：周三第三节、周四第六节、上午节数、下午节数。",
+    "source_sha256": "9766760a47e05d05d7dc5816b78379f74be36bc48b863aa3dc0646d2ea5bac13",
+    "answer": "[\"数学\",\"音乐\",\"5\",\"2\"]",
+    "evidence": "周三第三节为数学，周四第六节为音乐。上午标第一至第五节，下午标第六和第七节，眼保健操没有节次。"
+  },
+  "403": {
+    "file": "041.png",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "478e587dda71c323a28478cffc61dae1cd344c0b5fd8a6528b21cc9e4fe27832",
+    "answer": "C",
+    "evidence": "上方 Maximum force 与下方 Maximum mean pressure 分组的最右列均标 C。"
+  },
+  "418": {
+    "file": "043.jpg",
+    "question": "请按表中顺序列出以下字段的答案：工具平台能力二级之一、开发性二级说明之二、应用广度二级说明。",
+    "source_sha256": "b2a0499fa988c86112e3a1c479f007b433936bed939384ba592d35ea86d50c44",
+    "answer": "[\"功能丰富度\",\"对用户数据隐私保护、数据安全措施\",\"已覆盖的行业数\"]",
+    "evidence": "二级列按中列的工具平台能力、开放性、应用广度三个分组读取。题干的开发性对应原表的开放性，其第二行是数据隐私与安全措施。"
+  },
+  "510": {
+    "file": "054.jpg",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "source_sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+    "answer": "荷兰语/法语",
+    "evidence": "表题为 Voeding / Nutrition，表头和营养项也以荷兰语和法语并列。"
+  },
+  "513": {
+    "file": "054.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "a0c4a0f944d327b51566dc9cf464053a1d38b225ec31e181a7700b241f87e033",
+    "answer": "% RI* % AR*",
+    "evidence": "营养表最右栏双行表头，上方为 % RI*，下方为 % AR*。"
+  },
+  "557": {
+    "file": "058.pdf",
+    "question": "请判断 AGIEval (EM) 三个模型中分数最高的模型名称。",
+    "source_sha256": "e912aa0906e21cc5be7f4f752bf605bc0f2a9cad8566fea37a343bd572c06775",
+    "answer": "DeepSeek-V4-Pro Base",
+    "evidence": "第 1 页 AGIEval (EM) 行从左到右三个分数为 80.1、82.6、83.1，最高分位于 DeepSeek-V4-Pro 下的 Base 列。"
+  },
+  "710": {
+    "file": "074.jpg",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：Invoice 编号。",
+    "source_sha256": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "answer": "#123456789",
+    "evidence": "发票表首行 Invoice 字样后紧接带 # 的印刷编号。"
+  },
+  "788": {
+    "file": "081.png",
+    "question": "请找出 Strength 最大的学校和班级。",
+    "source_sha256": "6de723d848b6b839ac5bcf523eba7db6b733baf815414749ba1e5d3ecca18b3f",
+    "answer": "XYZ Public School XII",
+    "evidence": "比较两所学校的 Strength 列，最大值 82 位于 XYZ Public School 的 XII 班。"
+  },
+  "791": {
+    "file": "082.png",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：页码标识。",
+    "source_sha256": "ef5c65fc77a02daead8fbf856d5f5664535a55d4dbb64515dbd89e538ad71bee",
+    "answer": "第7页共10页",
+    "evidence": "截图上部完整的表 1-2 的页码在表头上方右端。下部另有第 8 页表的开头。"
+  },
+  "898": {
+    "file": "092.jpg",
+    "question": "请判断 Rework 行是否达到正向 surplus。",
+    "source_sha256": "9634be0b55887756ad64c17e5a275133ea6a69572ee5986cd05362ea3d634f2d",
+    "answer": "是",
+    "evidence": "Rework 行最右 SHORTFALL / SURPLUS 格为正数 2041667。"
+  },
+  "902": {
+    "file": "093.jpg",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：说明文字。",
+    "source_sha256": "db71b158f2d1542bbda1688bdbb6594d26e67974428ad7e5d7a527040093afe3",
+    "answer": "Note: The following records relate to first pass",
+    "evidence": "Summary 表头下面的合并说明行由 Note: 开始并以 first pass 结束。"
+  },
+  "904": {
+    "file": "093.jpg",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：RECORDS 下 local structure perturbations 的变量名。",
+    "source_sha256": "db71b158f2d1542bbda1688bdbb6594d26e67974428ad7e5d7a527040093afe3",
+    "answer": "REDS, XXX, NNN, LLL, LLLL",
+    "evidence": "RECORDS 下第二组 local structure perturbations 对应右格的五个变量名，保留原顺序。"
+  }
+}

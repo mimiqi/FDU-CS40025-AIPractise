@@ -1,0 +1,12 @@
+{
+  "id": "759",
+  "question_type": "structure",
+  "fingerprint": "ed9a561e2b9170ecd2c231882b283b0ebb1dd27db3f351e8e287c70d52fd546f",
+  "cached": false,
+  "answer": "",
+  "status": "failed",
+  "error": "结构范围恢复失败：grid 第0行长度为3，必须等于 col_count=4，不能补删数据来凑数",
+  "seconds": 14.719,
+  "attempts": 4,
+  "generation_mode": "structure_planned"
+}

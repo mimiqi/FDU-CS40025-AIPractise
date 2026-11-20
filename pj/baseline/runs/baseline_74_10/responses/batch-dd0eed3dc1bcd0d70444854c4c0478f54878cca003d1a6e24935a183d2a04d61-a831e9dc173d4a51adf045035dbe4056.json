@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "800",
+    "q02": "801",
+    "q03": "802",
+    "q04": "803",
+    "q05": "804",
+    "q06": "805",
+    "q07": "806",
+    "q08": "807",
+    "q09": "808"
+  },
+  "response": {
+    "id": "chatcmpl-19ad453f-cfd5-92ab-981a-01b8da70e63a",
+    "object": "chat.completion",
+    "created": 1795087475,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":35184,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Breast pathology 行 Total fields 列：35,184\"}},\n{\"key\":\"q02\",\"answer\":2,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Clinical follow-up 行 Fields with errors (Y) 列：2\"}},\n{\"key\":\"q03\",\"answer\":0.26,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Patient consent 行 %age 列：0.26\"}},\n{\"key\":\"q04\",\"answer\":20,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Demographics 行 A 列：20\"}},\n{\"key\":\"q05\",\"answer\":63,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Specimen accession 行 Fields with errors (Y) 列：63\"}},\n{\"key\":\"q06\",\"answer\":81714,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total 行 Total fields 列：81,714\"}},\n{\"key\":\"q07\",\"answer\":201,\"calculations\":[{\"index\":null,\"expression\":\"188+2+11\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"High Risk Errors 三子项 Fields with errors：Breast pathology=188，Clinical follow-up=2，Patient consent=11\"}},\n{\"key\":\"q08\",\"answer\":25636,\"calculations\":[{\"index\":null,\"expression\":\"6960+18676\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Low Risk Errors 两子项 Total fields：Demographics=6,960，Specimen accession=18,676\"}},\n{\"key\":\"q09\",\"answer\":\"Breast pathology\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"%age 列各行：Breast pathology=0.53（最高），Clinical follow-up=0.01，Patient consent=0.26，Demographics=0.13，Specimen accession=0.34\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3880,
+      "total_tokens": 4388,
+      "completion_tokens": 508,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 272,
+        "text_tokens": 3608
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

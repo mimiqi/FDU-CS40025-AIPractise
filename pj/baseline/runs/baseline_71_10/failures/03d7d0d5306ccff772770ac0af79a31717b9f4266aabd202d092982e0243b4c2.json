@@ -1,0 +1,12 @@
+{
+  "id": "649",
+  "question_type": "structure",
+  "fingerprint": "03d7d0d5306ccff772770ac0af79a31717b9f4266aabd202d092982e0243b4c2",
+  "cached": false,
+  "answer": "",
+  "status": "failed",
+  "error": "整表分析失败：第一阶段必须返回包含 plan 的 JSON 对象",
+  "seconds": 18.703,
+  "attempts": 2,
+  "generation_mode": "structure_planned"
+}

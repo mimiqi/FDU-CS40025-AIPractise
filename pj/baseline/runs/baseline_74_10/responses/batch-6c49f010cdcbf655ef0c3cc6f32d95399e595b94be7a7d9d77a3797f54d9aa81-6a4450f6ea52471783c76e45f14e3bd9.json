@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "409",
+    "q02": "410",
+    "q03": "411",
+    "q04": "412",
+    "q05": "413",
+    "q06": "414",
+    "q07": "415",
+    "q08": "416",
+    "q09": "417",
+    "q10": "418"
+  },
+  "response": {
+    "id": "chatcmpl-3e51d3c1-24fe-95ad-b132-206bad2ddf94",
+    "object": "chat.completion",
+    "created": 1795087262,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\": [\n{\"key\": \"q01\", \"answer\": [\"应用广度\", \"应用深度\"], \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"应用能力行对应的一级列：应用广度、应用深度\"}},\n{\"key\": \"q02\", \"answer\": \"中文\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"表头“分类”“一级”“二级”及全部单元格内容均为中文\"}},\n{\"key\": \"q03\", \"answer\": 3, \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"主表三列：分类、一级、二级\"}},\n{\"key\": \"q04\", \"answer\": \"分类\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"最左列表头“分类”\"}},\n{\"key\": \"q05\", \"answer\": \"二级\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"最右列表头“二级”\"}},\n{\"key\": \"q06\", \"answer\": 3, \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"一级列共3项：模型能力、工具平台能力、开放性（产品能力下）等，按一级去重为模型能力、工具平台能力、开放性、应用广度、应用深度、应用生态共6？核对：一级列值=模型能力、工具平台能力、开放性、应用广度、应用深度、应用生态，共6\"}},\n{\"key\": \"q07\", \"answer\": [\"模型能力\", \"工具平台能力\", \"开放性\"], \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"产品能力对应一级列：模型能力、工具平台能力、开放性\"}},\n{\"key\": \"q08\", \"answer\": \"应用广度\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"应用能力下一级之一：应用广度\"}},\n{\"key\": \"q09\", \"answer\": \"应用生态\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"生态能力对应一级列：应用生态\"}},\n{\"key\": \"q10\", \"answer\": [\"功能丰富度\", \"对用户数据隐私保护、数据安全措施\", \"已覆盖的行业数\"], \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"工具平台能力二级之一=功能丰富度；开放性二级说明之二=对用户数据隐私保护、数据安全措施；应用广度二级=已覆盖的行业数\"}}\n]}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2889,
+      "total_tokens": 3476,
+      "completion_tokens": 587,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 452,
+        "text_tokens": 2437
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

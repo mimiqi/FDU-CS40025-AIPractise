@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "159",
+    "q02": "160",
+    "q03": "161",
+    "q04": "162",
+    "q05": "163",
+    "q06": "164",
+    "q07": "165",
+    "q08": "166",
+    "q09": "167",
+    "q10": "168"
+  },
+  "response": {
+    "id": "chatcmpl-8b1a7835-6c72-991d-9dcb-d990a8f12760",
+    "object": "chat.completion",
+    "created": 1795087126,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"Overall Rankings by District\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"页面顶部蓝色横幅标题 Overall Rankings by District\"}},{\"key\":\"q02\",\"answer\":\"英语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头 Ranking/Pts/School/District/CC? 及校名均为英文\"}},{\"key\":\"q03\",\"answer\":5,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"District 1 表列：Ranking、Pts、School、District、CC?\"}},{\"key\":\"q04\",\"answer\":\"Ranking\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头 Ranking（x≈98-168）\"}},{\"key\":\"q05\",\"answer\":\"CC?\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头 CC?（False/True/trial 列）\"}},{\"key\":\"q06\",\"answer\":\"Cal State Fullerton\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"District 1 第1行 School=Cal State Fullerton, Pts 313\"}},{\"key\":\"q07\",\"answer\":\"University of Nevada Las Vegas\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"District 1 第2行 School=University of Nevada Las Vegas, Pts 222\"}},{\"key\":\"q08\",\"answer\":\"CSU Chico\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"District 1 第3行 School=CSU Chico, Pts 167\"}},{\"key\":\"q09\",\"answer\":\"Weber State University\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"District 2 第1行 School=Weber State University, Pts 250\"}},{\"key\":\"q10\",\"answer\":[\"Idaho State University\",\"313\",\"250\",\"Fall 2012 NDT Ranking Report Page 13\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"District 2 第2行 Idaho State University；D1第1行Pts 313；D2第1行Pts 250；页脚 Fall 2012 NDT Ranking Report / Page 13\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6160,
+      "total_tokens": 6662,
+      "completion_tokens": 502,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 477,
+        "text_tokens": 5683
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

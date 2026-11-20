@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-adb00121-d9eb-96e1-a6ad-5ba4a145a3bf",
+  "object": "chat.completion",
+  "created": 1794972655,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":12,\"col_count\":6,\"header_rows\":1,\"row_labels\":[\"盈利预测和财务指标 | 2022 | 2023 | 2024E | 2025E | 2026E\",\"营业收入(百万元) | 18,562 | 21,528 | 21,021 | 22,776 | 24,601\",\"(+/-) | -8.1% | 16.0% | -2.4% | 8.3% | 8.0%\",\"净利润(百万元) | 2155 | 2952 | 2397 | 2764 | 3002\",\"(+/-) | -13.5% | 37.0% | -18.8% | 15.3% | 8.6%\",\"每股收益(元) | 0.50 | 0.67 | 0.50 | 0.58 | 0.63\",\"EBIT Margin | 19.3% | 19.2% | 15.5% | 16.8% | 16.8%\",\"净资产收益率(ROE) | 14.8% | 18.4% | 14.7% | 16.7% | 17.8%\",\"市盈率(PE) | 11.3 | 8.4 | 11.3 | 9.8 | 9.0\",\"EV/EBITDA | 9.1 | 7.9 | 12.7 | 11.3 | 10.8\",\"市净率(PB) | 1.7 | 1.5 | 1.7 | 1.6 | 1.6\",\"注: 摊薄每股收益按最新总股本计算\"],\"column_labels\":[\"项目\",\"2022\",\"2023\",\"2024E\",\"2025E\",\"2026E\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3448,
+    "total_tokens": 3924,
+    "completion_tokens": 476,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 344
+    },
+    "completion_tokens_details": {
+      "text_tokens": 476
+    }
+  },
+  "_pipeline_stage": "plan"
+}

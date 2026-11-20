@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-4f55b71b-7ef9-929b-aa79-8b9383ba27a2",
+  "object": "chat.completion",
+  "created": 1794982171,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[{\"text\":\"Model\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"Before Perturb\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":5},{\"text\":\"After Perturb\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":4},{\"text\":\"dev\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"test\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"testsimple\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"testcomplex\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"testsmall\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"test\",\"row\":1,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"testsimple\",\"row\":1,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"testcomplex\",\"row\":1,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"testsmall\",\"row\":1,\"col\":9,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3625,
+    "total_tokens": 3906,
+    "completion_tokens": 281,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 3104,
+      "text_tokens": 521
+    },
+    "completion_tokens_details": {
+      "text_tokens": 281
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

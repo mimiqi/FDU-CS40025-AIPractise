@@ -1,0 +1,215 @@
+{
+  "base_sha256": "d0225abc02df8d6b796326f8d04fb53b3a9f4ebac1424f2a20c0986f1e4221b6",
+  "sha256": "7b84b0d8f9d0c496179642daa6a8ea1be8a26cf950c213a77ec9cdebb9b39ed9",
+  "api_requests": 0,
+  "platform_score": null,
+  "checked_ids": [
+    "1",
+    "25",
+    "43",
+    "143",
+    "148",
+    "153",
+    "358",
+    "529",
+    "669",
+    "679",
+    "685",
+    "699",
+    "869"
+  ],
+  "changed_ids": [
+    "143",
+    "148",
+    "153",
+    "358",
+    "529",
+    "685"
+  ],
+  "preserved_questions": 902,
+  "output": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\candidate_74_10_disagreement_reviewed\\submission.xlsx",
+  "submission_check": {
+    "rows": 908,
+    "nonempty": 906,
+    "blank": 2,
+    "format_valid": true
+  },
+  "content_evidence_sha256": "5db5c10e446623b742ca5ec0acec58469fa8c019cb262c86651054b9fbbe8c3c",
+  "comparisons": [
+    {
+      "id": "1",
+      "source": "001.pdf",
+      "source_sha256": "eea4261c420dd6c877587281e992141a5b22438f56daaf959dcbb79aa148bd8d",
+      "source_geometry": [
+        11,
+        4
+      ],
+      "cells_in_scope": 34,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "25",
+      "source": "006.pdf",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "source_geometry": [
+        10,
+        3
+      ],
+      "cells_in_scope": 12,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "43",
+      "source": "006.pdf",
+      "source_sha256": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+      "source_geometry": [
+        7,
+        5
+      ],
+      "cells_in_scope": 11,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "143",
+      "source": "015.jpg",
+      "source_sha256": "a33cb360c998f2b055bb5e03caa281bec62395c23ecb1019d4f41b8fe2e77717",
+      "before": "Input",
+      "after": "Component & Specification",
+      "evidence": "015.jpg 的 Circular Coil、Conical Conductor、Electric Fan 三个规格表均在上方使用跨列的 Component & Specification。旧值 Input 是圆形线圈的数据行名称，位于左边。"
+    },
+    {
+      "id": "148",
+      "source": "015.jpg",
+      "source_sha256": "a33cb360c998f2b055bb5e03caa281bec62395c23ecb1019d4f41b8fe2e77717",
+      "before": "[\"\",\"\",\"是\",\"否\"]",
+      "after": "[\"\",37,\"是\",\"是\"]",
+      "evidence": "015.jpg 页脚印有 Page 37 of 81。Circular Coil 和 Electric Fan 的表内都有 Component & Specification；原图没有给出电风扇的颜色。"
+    },
+    {
+      "id": "153",
+      "source": "016.jpg",
+      "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+      "before": "(4) mm socket with working values.",
+      "after": "Component & Specification",
+      "evidence": "016.jpg 中 Photoelectric effect apparatus 和 Leads Set 两个完整表的上方均有跨列的 Component & Specification。顶部 (4) mm socket with working values. 是上一物品 Socket 行的内容。"
+    },
+    {
+      "id": "358",
+      "source": "036.jpg",
+      "source_sha256": "c7faf0a4c1ba55541cf5b5fe6a3ae67623491fad436280758519231423128d2a",
+      "before": "[\"否\",\"是\",\"否\",\"是\"]",
+      "after": "[\"是\",\"是\",\"否\",\"是\"]",
+      "evidence": "036.jpg 转正后宽1957高1035像素，横向展示。可见单价、总价/币制和 LED LAMP 明细；沿用订单号字段的原判断。"
+    },
+    {
+      "id": "529",
+      "source": "056.png",
+      "source_sha256": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+      "before": "5",
+      "after": "6",
+      "evidence": "056.png 的活动区有六个蓝色标签：Day 2 上午 Problem、Day 3 上午 Product、Day 5 上午 Business、Day 2 下午 Problem 和 Solution、Day 5 下午 Story | Pitch Deck。浅蓝底色连通区域复得六个。"
+    },
+    {
+      "id": "669",
+      "source": "070.pdf",
+      "source_sha256": "600e87d91e13fc64cb5eecf445ca94e6cdf5c0ad0f5807db7719076e4f17af5e",
+      "source_geometry": [
+        9,
+        5
+      ],
+      "cells_in_scope": 5,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "679",
+      "source": "071.pdf",
+      "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+      "source_geometry": [
+        39,
+        25
+      ],
+      "cells_in_scope": 29,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "685",
+      "source": "071.pdf",
+      "source_sha256": "b7fafa37beeca026ce387870280681d838d89f706dbb01d8a362b07742764e48",
+      "before": "合金牌号",
+      "after": "表1 工业纯钛、α型和近α型钛及钛合金牌号和化学成分",
+      "evidence": "071.pdf 第1页原方向下，左侧表框外竖排标题为“表1 工业纯钛、α型和近α型钛及钛合金牌号和化学成分”。合金牌号是表框内的第一列字段。"
+    },
+    {
+      "id": "699",
+      "source": "073.pdf",
+      "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+      "source_geometry": [
+        18,
+        20
+      ],
+      "cells_in_scope": 24,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    },
+    {
+      "id": "869",
+      "source": "090.png",
+      "source_sha256": "63ca1148e481f1e66c1a4ef66decea5d91d064b7d9974a1d1625c43689b87dde",
+      "source_geometry": [
+        8,
+        6
+      ],
+      "cells_in_scope": 24,
+      "comparison": {
+        "verdict": "matches_reviewed_source",
+        "passed": true,
+        "issues": [],
+        "span_differences": [],
+        "text_differences": [],
+        "official_scoring_equivalence": false
+      }
+    }
+  ],
+  "evidence_sha256": "deffb7f58c301858baaf5cd028802789d65f64b9d648851aa0effe01f97f9d3c"
+}

@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "850",
+    "q02": "851",
+    "q03": "852",
+    "q04": "853",
+    "q05": "854",
+    "q06": "855",
+    "q07": "856",
+    "q08": "857",
+    "q09": "858"
+  },
+  "response": {
+    "id": "chatcmpl-77da3522-6a59-9c3e-8f8f-929b167c46a5",
+    "object": "chat.completion",
+    "created": 1795087497,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"Oceania\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Games by Continent 表中 Oceania 行左侧为向下展开箭头，其下显示明细表头与两行数据\"}},\n{\"key\":\"q02\",\"answer\":\"Melbourne\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Summer 16 行 City 列：Melbourne\"}},\n{\"key\":\"q03\",\"answer\":\"Australia\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Summer 16 行 Country 列：Australia\"}},\n{\"key\":\"q04\",\"answer\":\"22 November\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Summer 16 行 From 列：22 November\"}},\n{\"key\":\"q05\",\"answer\":\"Sydney\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Summer 27 行 City 列：Sydney\"}},\n{\"key\":\"q06\",\"answer\":\"1 October\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Summer 27 行 To 列：1 October（OCR 误识为 10ctober）\"}},\n{\"key\":\"q07\",\"answer\":2,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Oceania 展开区可见 Summer 16 与 Summer 27 两条记录\"}},\n{\"key\":\"q08\",\"answer\":44,\"calculations\":[{\"index\":null,\"expression\":\"2000-1956\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Sydney 行 Year=2000，Melbourne 行 Year=1956\"}},\n{\"key\":\"q09\",\"answer\":27,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Year 较晚为 2000（Sydney），对应 Number=27\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2886,
+      "total_tokens": 3322,
+      "completion_tokens": 436,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 327,
+        "text_tokens": 2559
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

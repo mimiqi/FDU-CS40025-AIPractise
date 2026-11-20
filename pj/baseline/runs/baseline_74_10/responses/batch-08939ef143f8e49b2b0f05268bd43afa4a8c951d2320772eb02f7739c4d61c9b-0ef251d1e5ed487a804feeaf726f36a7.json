@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "269",
+    "q02": "270",
+    "q03": "271",
+    "q04": "272",
+    "q05": "273",
+    "q06": "274",
+    "q07": "275",
+    "q08": "276",
+    "q09": "277",
+    "q10": "278"
+  },
+  "response": {
+    "id": "chatcmpl-8ff2a72e-c9f1-9836-bd95-f37e9b94afc7",
+    "object": "chat.completion",
+    "created": 1795087191,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"answer\":\"20 -20 学期第 学期课程表\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"顶部标题行\"}},\n  {\"answer\":\"中文\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"全表文字内容\"}},\n  {\"answer\":6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"时间、星期一、星期二、星期三、星期四、星期五共6列\"}},\n  {\"answer\":\"时间\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头最左列\"}},\n  {\"answer\":\"星期五\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头最右列\"}},\n  {\"answer\":\"计算机网络工程\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"院系：计算机网络工程\"}},\n  {\"answer\":\"计算机网络技术\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"专业：计算机网络技术\"}},\n  {\"answer\":\"XX网络1班\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"班级：XX网络1班\"}},\n  {\"answer\":\"windows网络服务搭建配置与管理(1-15周)\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"星期一第一二节单元格\"}},\n  {\"answer\":[\"大学生心理健康教育(1-4周)\",\"网络设备及应用(1-16周)\",\"\",\"5\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"星期三第一二节、星期五第九十节；无午休行；星期一至星期五共5列\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 8307,
+      "total_tokens": 8646,
+      "completion_tokens": 339,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 3977,
+        "text_tokens": 4330
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

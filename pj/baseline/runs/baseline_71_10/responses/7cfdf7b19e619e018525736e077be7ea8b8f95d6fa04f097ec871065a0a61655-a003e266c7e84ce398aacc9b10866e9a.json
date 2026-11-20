@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-6794b58f-226e-9766-8486-9ce66fc01a1e",
+  "object": "chat.completion",
+  "created": 1794972852,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":17,\"col_count\":12,\"header_rows\":3,\"row_labels\":[\"表头行：Chemical name, International number, Vendor, Resistance index, Density, Viscosity, Freezing point, Packaging, Pack size, Unit, Price, Last update\",\"单位行：g/m³, m²/s, °C, $\",\"筛选控件行：文本框, 下拉菜单(All), 下拉菜单(< 1), 下拉菜单(All)等\",\"数据行：Ammonium Persulfate, 72767-13557, DowDuPont...\",\"数据行：Caustic Potash, 30021-15236, Formosa...\",\"数据行：Dimethylaminopropylamino, 34781-55954, Formosa...\",\"数据行：Mono Ammonium Phosphate, 98798-43037, Formosa...\",\"数据行：Ferric Nitrate, 95863-88212, Formosa...\",\"数据行：n-Pentane, 50666-16628, Formosa...\",\"数据行：Glycol Ether PM, 58809-84513, Formosa...\",\"数据行：Stealkonium Chloride, 75340-49550, Formosa...\",\"数据行：Zinc Oxide USP, 29008-24845, LG Chem...\",\"数据行：Ortho-Dichlorobenzene, data, LG Chem...\",\"数据行：Ethoxylated Fatty Acid, 24889-74634, LG Chem...\",\"数据行：Thidiazuron, 58946-81741, LG Chem...\",\"数据行：Guar Gum, data, LG Chem...\",\"数据行：Phosphoric Acid 85%, 38521-71797, LG Chem...\",\"数据行：Propylene Carbonate, 78248-71618, LG Chem...\"],\"column_labels\":[\"勾选框/序号列\",\"Chemical name (化学品名称)\",\"International number (国际编号)\",\"Vendor (供应商)\",\"Resistance index (阻力指数)\",\"Density (密度)\",\"Viscosity (粘度)\",\"Freezing point (凝固点)\",\"Packaging (包装类型)\",\"Pack size (包装规格)\",\"Unit (单位)\",\"Price (价格)\",\"Last update (最后更新)\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3192,
+    "total_tokens": 3749,
+    "completion_tokens": 557,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 2852,
+      "text_tokens": 340
+    },
+    "completion_tokens_details": {
+      "text_tokens": 557
+    }
+  },
+  "_pipeline_stage": "plan"
+}

@@ -1,0 +1,415 @@
+{
+  "submission_sha256": "64269f19c469d1cfd6df29c128ba2a03b01eb82703490733a26f7f46d3d4ee3c",
+  "rules_sha256": "a698fd86ac68a689caacab8afca6cda80fc662898e5baad58dc68e6a1f926bca",
+  "checks": 27,
+  "counts": {
+    "consistent": 27
+  },
+  "conflicts": [],
+  "official_scoring_equivalence": false,
+  "api_requests": 0,
+  "report": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\offline\\answer_consistency_audit_64269f19c469_a698fd86ac68.json",
+  "results": [
+    {
+      "ids": [
+        "39",
+        "40"
+      ],
+      "evidence": "题干、题型、答案格式、表格提示和原文件一致。",
+      "kind": "duplicate",
+      "status": "consistent",
+      "observed": {
+        "39": "2704881.02",
+        "40": "2704881.02"
+      }
+    },
+    {
+      "ids": [
+        "75",
+        "90"
+      ],
+      "evidence": "Day 6 下午安排按顺序列出两个活动。",
+      "kind": "equivalent",
+      "status": "consistent",
+      "observed": {
+        "75": "[\"发布成果与成长\",\"家长结营交接\"]",
+        "90": "[\"发布成果与成长\",\"家长结营交接\"]"
+      }
+    },
+    {
+      "ids": [
+        "78",
+        "91"
+      ],
+      "evidence": "两题都问同一午餐段 12:00–14:00 的分钟数。",
+      "kind": "equivalent",
+      "status": "consistent",
+      "observed": {
+        "78": "120",
+        "91": "120"
+      }
+    },
+    {
+      "ids": [
+        "81",
+        "97"
+      ],
+      "evidence": "两题都数 Day 2 正式任务，在相同计数口径下应取同值。",
+      "kind": "equivalent",
+      "status": "consistent",
+      "observed": {
+        "81": "4",
+        "97": "4"
+      }
+    },
+    {
+      "ids": [
+        "82",
+        "93"
+      ],
+      "evidence": "三个评审记录标签均位于 19:00–21:00，整图与限定时段得到相同日期。",
+      "kind": "equivalent",
+      "status": "consistent",
+      "observed": {
+        "82": "[\"Day 2\",\"Day 4\",\"Day 5\"]",
+        "93": "[\"Day 2\",\"Day 4\",\"Day 5\"]"
+      }
+    },
+    {
+      "ids": [
+        "84",
+        "534"
+      ],
+      "evidence": "010.png 与 056.png 是同一份 Day 1–Day 6 日程图。",
+      "kind": "equivalent",
+      "status": "consistent",
+      "observed": {
+        "84": "6",
+        "534": "6"
+      }
+    },
+    {
+      "ids": [
+        "229",
+        "232"
+      ],
+      "evidence": "Services Performed 同时是可见主区域名称和左上角字段。",
+      "kind": "equivalent",
+      "status": "consistent",
+      "observed": {
+        "229": "Services Performed",
+        "232": "Services Performed"
+      }
+    },
+    {
+      "ids": [
+        "620",
+        "641"
+      ],
+      "evidence": "两张同报告的预测表均给出 2024E 营业收入 21021 百万元。",
+      "kind": "equivalent",
+      "status": "consistent",
+      "observed": {
+        "620": "21021",
+        "641": "21021"
+      }
+    },
+    {
+      "ids": [
+        "626",
+        "647"
+      ],
+      "evidence": "两张同报告的预测表在 2024E 和 2026E 对应相同收入值和单位。",
+      "kind": "equivalent",
+      "status": "consistent",
+      "observed": {
+        "626": "3580",
+        "647": "3580"
+      }
+    },
+    {
+      "ids": [
+        "716",
+        "717"
+      ],
+      "evidence": "发票列出的两个项目 Cost 之和就是 8% 税额对应的 Subtotal。",
+      "kind": "equivalent",
+      "status": "consistent",
+      "observed": {
+        "716": "110.00",
+        "717": "110.00"
+      }
+    },
+    {
+      "ids": [
+        "735",
+        "738"
+      ],
+      "evidence": "损益表 Net Income Margin 与题目要求复算的净利率是同一指标，格式均为百分数文本。",
+      "kind": "equivalent",
+      "status": "consistent",
+      "observed": {
+        "735": "15.0%",
+        "738": "15.0%"
+      }
+    },
+    {
+      "target": "28",
+      "terms": {
+        "26[0]": 1,
+        "26[1]": -1
+      },
+      "evidence": "一年以内账款期末减期初。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "-19920438.75",
+      "expected": "-19920438.75",
+      "operands": {
+        "26[0]": "160112139.83",
+        "26[1]": "180032578.58"
+      }
+    },
+    {
+      "target": "29",
+      "terms": {
+        "27[0]": 1,
+        "27[1]": -1
+      },
+      "evidence": "五年以上账款期末减期初。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "-3713312.66",
+      "expected": "-3713312.66",
+      "operands": {
+        "27[0]": "13470966.56",
+        "27[1]": "17184279.22"
+      }
+    },
+    {
+      "target": "34",
+      "terms": {
+        "35[0]": 1,
+        "35[1]": 1
+      },
+      "evidence": "两项期末坏账准备之和。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "32239502.3",
+      "expected": "32239502.30",
+      "operands": {
+        "35[0]": "7586126.44",
+        "35[1]": "24653375.86"
+      }
+    },
+    {
+      "target": "37",
+      "terms": {
+        "38[0]": 1,
+        "38[1]": 1
+      },
+      "evidence": "两项期初坏账准备之和。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "30650191.7",
+      "expected": "30650191.70",
+      "operands": {
+        "38[0]": "4881245.42",
+        "38[1]": "25768946.28"
+      }
+    },
+    {
+      "target": "39",
+      "terms": {
+        "35[0]": 1,
+        "38[0]": -1
+      },
+      "evidence": "单项计提坏账准备期末减期初。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "2704881.02",
+      "expected": "2704881.02",
+      "operands": {
+        "35[0]": "7586126.44",
+        "38[0]": "4881245.42"
+      }
+    },
+    {
+      "target": "46",
+      "terms": {
+        "35[0]": 1
+      },
+      "evidence": "单项计提明细表合计对应分类汇总里的单项计提金额。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "7586126.44",
+      "expected": "7586126.44",
+      "operands": {
+        "35[0]": "7586126.44"
+      }
+    },
+    {
+      "target": "64",
+      "terms": {
+        "63[1]": 1,
+        "63[0]": -1
+      },
+      "evidence": "关键管理人员薪酬减少额为上期减本期。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "956363.02",
+      "expected": "956363.02",
+      "operands": {
+        "63[1]": "6087088.05",
+        "63[0]": "5130725.03"
+      }
+    },
+    {
+      "target": "74",
+      "terms": {
+        "79": 60
+      },
+      "evidence": "同一复盘区间，小时数乘 60 得分钟数。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "30",
+      "expected": "30.0",
+      "operands": {
+        "79": "0.5"
+      }
+    },
+    {
+      "target": "247",
+      "terms": {
+        "239[0]": 1,
+        "239[1]": 1
+      },
+      "evidence": "住宅与小型商业客户 Total 样本量之和。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "597",
+      "expected": "597",
+      "operands": {
+        "239[0]": "297",
+        "239[1]": "300"
+      }
+    },
+    {
+      "target": "570[0]",
+      "terms": {
+        "570[1]": 1,
+        "570[2]": 1,
+        "570[3]": 1
+      },
+      "evidence": "Table 9 的样本总数等于 Agent Win、RAG Win、Tie 三项之和。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "869",
+      "expected": "869",
+      "operands": {
+        "570[1]": "536",
+        "570[2]": "159",
+        "570[3]": "174"
+      }
+    },
+    {
+      "target": "576",
+      "terms": {
+        "570[1]": 1,
+        "570[2]": -1
+      },
+      "evidence": "Table 9 整表 Agent Win 减 RAG Win。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "377",
+      "expected": "377",
+      "operands": {
+        "570[1]": "536",
+        "570[2]": "159"
+      }
+    },
+    {
+      "target": "646",
+      "terms": {
+        "640": 1,
+        "644": -1
+      },
+      "evidence": "同一 2026E 年度的资产总计减负债合计。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "16882",
+      "expected": "16882",
+      "operands": {
+        "640": "39270",
+        "644": "22388"
+      }
+    },
+    {
+      "target": "732",
+      "terms": {
+        "730": 1,
+        "731": 1
+      },
+      "evidence": "营业收入的两个分项加总。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "1000",
+      "expected": "1000",
+      "operands": {
+        "730": "900",
+        "731": "100"
+      }
+    },
+    {
+      "target": "736",
+      "terms": {
+        "732": 1,
+        "733": 1
+      },
+      "evidence": "原表成本用括号表示负数，毛利等于营业收入加带符号的成本。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "900",
+      "expected": "900",
+      "operands": {
+        "732": "1000",
+        "733": "-100"
+      }
+    },
+    {
+      "target": "886",
+      "terms": {
+        "880": 1,
+        "881": 1,
+        "882": 1,
+        "883": 1
+      },
+      "evidence": "混淆矩阵的四项 Count 加总。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "84",
+      "expected": "84",
+      "operands": {
+        "880": "34",
+        "881": "9",
+        "882": "6",
+        "883": "35"
+      }
+    },
+    {
+      "target": "887",
+      "terms": {
+        "880": 1,
+        "883": 1
+      },
+      "evidence": "预测正确的 Count 为混淆矩阵两项对角值之和。",
+      "kind": "arithmetic",
+      "status": "consistent",
+      "observed": "69",
+      "expected": "69",
+      "operands": {
+        "880": "34",
+        "883": "35"
+      }
+    }
+  ]
+}

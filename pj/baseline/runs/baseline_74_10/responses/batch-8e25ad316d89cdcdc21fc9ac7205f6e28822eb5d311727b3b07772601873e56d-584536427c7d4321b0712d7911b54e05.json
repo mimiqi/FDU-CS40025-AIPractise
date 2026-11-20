@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "539",
+    "q02": "540",
+    "q03": "541",
+    "q04": "542",
+    "q05": "543",
+    "q06": "544",
+    "q07": "545",
+    "q08": "546",
+    "q09": "547",
+    "q10": "548"
+  },
+  "response": {
+    "id": "chatcmpl-8f5a89bf-9ae6-9acb-a4ec-13660191d67a",
+    "object": "chat.completion",
+    "created": 1795087329,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"芯片公司这么挣钱，员工能拿到多少？\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"页面顶部大标题\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"中文\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"表头及主要内容均为中文\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": 5,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"列分别为：公司名称、年份、CEO总薪酬、人均工资、人均奖金\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最左侧为公司名称列（英伟达、阿斯麦等），该列无显式表头文字\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"人均奖金\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最右侧绿色表头“人均奖金”\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"万美元\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"英伟达行右侧标注“单位：万美元”\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": 30.1,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"英伟达-2025-人均工资列数值30.1\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": 4986.6,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"英伟达-2025-CEO总薪酬列数值4986.6\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": 1.8,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"阿斯麦-2025-人均奖金列数值1.8（OCR识别为1.8l，实为1.8）\"\n    }\n  },\n  {\n    \"key\": \"q10\",\n    \"answer\": [\n      3.6,\n      47.7,\n      39.3,\n      5\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"台积电2025人均奖金3.6；SK海力士2026E人均奖金47.7；三星电子2026E人均奖金39.3；公司共5家（英伟达、阿斯麦、台积电、SK海力士、三星电子）\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 8475,
+      "total_tokens": 9281,
+      "completion_tokens": 806,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 4202,
+        "text_tokens": 4273
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

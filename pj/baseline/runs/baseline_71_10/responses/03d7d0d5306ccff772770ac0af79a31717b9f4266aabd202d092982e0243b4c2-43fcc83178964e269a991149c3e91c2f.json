@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-bdc86e10-9563-9dcd-ba3f-68feadf46347",
+  "object": "chat.completion",
+  "created": 1794972683,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":10,\"col_count\":10,\"header_rows\":2,\"row_labels\":[\"Before Perturb | After Perturb\",\"dev test testsimple testcomplex testsmall | test testsimple testcomplex testsmall\",\"Eisenschlos et al. (2020) 81.0 81.0 92.3 75.6 83.9 - - - -\",\"Eisenschlos et al. (2021) - 81.4 - - - - - - -\",\"TAPASBASE 72.8 72.3 84.8 66.2 74.4 71.2 83.4 65.2 72.5\",\"TABLEFORMERBASE 75.1 75.0 88.2 68.5 77.1 75.0 88.2 68.5 77.1\",\"TAPASLARGE 74.7 74.5 86.6 68.6 76.8 73.7 86.0 67.7 76.1\",\"TABLEFORMERLARGE 77.2 77.0 90.2 70.5 80.3 77.0 90.2 70.5 80.3\",\"TAPASBASE inter 78.4 77.9 90.1 71.9 80.5 76.8 89.5 70.5 79.7\",\"TABLEFORMERBASE inter 79.7 79.2 91.6 73.1 81.7 79.2 91.6 73.1 81.7\",\"TAPASLARGE inter 80.6 80.6 92.0 74.9 83.1 79.2 91.7 73.0 83.0\",\"TABLEFORMERLARGE inter 82.0 81.6 93.3 75.9 84.6 81.6 93.3 75.9 84.6\"],\"column_labels\":[\"模型名称\",\"Before Perturb dev\",\"Before Perturb test\",\"Before Perturb testsimple\",\"Before Perturb testcomplex\",\"Before Perturb testsmall\",\"After Perturb test\",\"After Perturb testsimple\",\"After Perturb testcomplex\",\"After Perturb testsmall\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3440,
+    "total_tokens": 4025,
+    "completion_tokens": 585,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 336
+    },
+    "completion_tokens_details": {
+      "text_tokens": 585
+    }
+  },
+  "_pipeline_stage": "plan"
+}

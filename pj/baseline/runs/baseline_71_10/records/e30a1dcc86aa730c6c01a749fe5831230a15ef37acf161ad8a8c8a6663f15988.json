@@ -1,0 +1,14 @@
+{
+  "id": "899",
+  "question_type": "structure",
+  "fingerprint": "e30a1dcc86aa730c6c01a749fe5831230a15ef37acf161ad8a8c8a6663f15988",
+  "cached": false,
+  "answer": "{\"row_count\":7,\"col_count\":4,\"cells\":[{\"text\":\"XXX\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"Summary\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":2},{\"text\":\"\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":2},{\"text\":\"Description\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Variable Names(units)\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Note: The following records relate to first pass\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":4}]}",
+  "status": "ok",
+  "seconds": 6.328,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

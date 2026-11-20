@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-1651bbd5-e7e5-94ec-98ca-d67e7ffc52cc",
+  "object": "chat.completion",
+  "created": 1794972877,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":17,\"col_count\":5,\"cells\":[{\"text\":\"id\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"entry_id\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"field_id\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"slug\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"value\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1032,
+    "total_tokens": 1162,
+    "completion_tokens": 130,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 242,
+      "text_tokens": 790
+    },
+    "completion_tokens_details": {
+      "text_tokens": 130
+    }
+  },
+  "_pipeline_stage": "cells"
+}

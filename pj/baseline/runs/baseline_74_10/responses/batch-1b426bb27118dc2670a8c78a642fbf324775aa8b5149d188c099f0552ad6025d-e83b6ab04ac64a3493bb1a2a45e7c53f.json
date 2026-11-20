@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "399",
+    "q02": "400",
+    "q03": "401",
+    "q04": "402",
+    "q05": "403",
+    "q06": "404",
+    "q07": "405",
+    "q08": "406",
+    "q09": "407",
+    "q10": "408"
+  },
+  "response": {
+    "id": "chatcmpl-9dc6777e-cc06-9326-a628-57bd17c50425",
+    "object": "chat.completion",
+    "created": 1795087262,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"A\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Young Total Contact area: A=142.877, B=131.852, C=142.342\"}},\n{\"key\":\"q02\",\"answer\":\"英语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头 Subjects, Mask, Contact area (cm²), Maximum force (N) 等均为英文\"}},\n{\"key\":\"q03\",\"answer\":8,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"列：Subjects, Mask, A, B, C, A, B, C\"}},\n{\"key\":\"q04\",\"answer\":\"Subjects\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头 Subjects\"}},\n{\"key\":\"q05\",\"answer\":\"C\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列为 Maximum force/Maximum mean pressure 下的 C\"}},\n{\"key\":\"q06\",\"answer\":\"142.877±6.584\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Young Total Contact area A\"}},\n{\"key\":\"q07\",\"answer\":\"131.852±10.934\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Young Total Contact area B\"}},\n{\"key\":\"q08\",\"answer\":\"592.178±95.362\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Elderly Total Maximum force A\"}},\n{\"key\":\"q09\",\"answer\":\"270.869±70.830\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Young Total Peak pressure A\"}},\n{\"key\":\"q10\",\"answer\":[\"213.564±45.475\",2,3,4],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Elderly Total Peak pressure C=213.564±45.475；分组 Young/Elderly=2；面罩 Total/M1/M2/M3 中类别 M1-M3=3；指标区块 Contact area/Maximum force/Peak pressure/Maximum mean pressure=4\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6774,
+      "total_tokens": 7293,
+      "completion_tokens": 519,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 122,
+        "text_tokens": 6652
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

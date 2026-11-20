@@ -1,0 +1,48 @@
+{
+  "questions_sha256": "d9abd2a8271f5d0655f2ee9a2363e6dee3fd33baa510dc7be67c9494da3f3df7",
+  "dataset_fixes_sha256": "0f8b04523549bc3807abcf66ddbdfc7da9e6b65415a16a1e03b1a4f30424e79a",
+  "sources": {
+    "006.pdf": "6082b1d03404774017a70d60e2ea9cfb4929a15445e9c285332e07df2719b3b8",
+    "008.pdf": "1eeeb909d9c40cd01ecf254a91cca2ac8aece711442b1ba6439888e1b4a56201",
+    "010.png": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "024.png": "5a45bf120fba1442f19433bb504e72b1b90a9fc8987a4d18adf06848cea6f946",
+    "025.png": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "056.png": "6a6db2f06047c72a2c5e8862c4afe4b976f1af737b1991bb0df7c7b0fe77bea0",
+    "060.pdf": "f35a42e1b0773ae4554bad01bfba78efe080f1b9339e33420c17f5f6e8c7e37c",
+    "065.pdf": "1be50d73426cd942d323fd8ca11b5d05404ffce914e1a514f57584d628c59894",
+    "067.pdf": "412d718308bae5da67fcda8eb6289365d90956bcf83fce0978838e1ee8a8e04d",
+    "074.jpg": "e46aa848eac50987f012ff56ab4c284a8a3a7ab3be876be53b1ad8f3cbc8d2e1",
+    "076.jpg": "23d121bb2428e06a5bafaf81425b474d4ddd021d2da95dbd334760b85bcf0689",
+    "091.png": "ae4e289b65f0969ae5c4cbce53a5360efe815855946186dbc107d573867e5be0"
+  },
+  "equivalent": [
+    {"ids": ["75", "90"], "evidence": "Day 6 下午安排按顺序列出两个活动。"},
+    {"ids": ["78", "91"], "evidence": "两题都问同一午餐段 12:00–14:00 的分钟数。"},
+    {"ids": ["81", "97"], "evidence": "两题都数 Day 2 正式任务，在相同计数口径下应取同值。"},
+    {"ids": ["82", "93"], "evidence": "三个评审记录标签均位于 19:00–21:00，整图与限定时段得到相同日期。"},
+    {"ids": ["84", "534"], "evidence": "010.png 与 056.png 是同一份 Day 1–Day 6 日程图。"},
+    {"ids": ["229", "232"], "evidence": "Services Performed 同时是可见主区域名称和左上角字段。"},
+    {"ids": ["620", "641"], "evidence": "两张同报告的预测表均给出 2024E 营业收入 21021 百万元。"},
+    {"ids": ["626", "647"], "evidence": "两张同报告的预测表在 2024E 和 2026E 对应相同收入值和单位。"},
+    {"ids": ["716", "717"], "evidence": "发票列出的两个项目 Cost 之和就是 8% 税额对应的 Subtotal。"},
+    {"ids": ["735", "738"], "evidence": "损益表 Net Income Margin 与题目要求复算的净利率是同一指标，格式均为百分数文本。"}
+  ],
+  "arithmetic": [
+    {"target": "28", "terms": {"26[0]": 1, "26[1]": -1}, "evidence": "一年以内账款期末减期初。"},
+    {"target": "29", "terms": {"27[0]": 1, "27[1]": -1}, "evidence": "五年以上账款期末减期初。"},
+    {"target": "34", "terms": {"35[0]": 1, "35[1]": 1}, "evidence": "两项期末坏账准备之和。"},
+    {"target": "37", "terms": {"38[0]": 1, "38[1]": 1}, "evidence": "两项期初坏账准备之和。"},
+    {"target": "39", "terms": {"35[0]": 1, "38[0]": -1}, "evidence": "单项计提坏账准备期末减期初。"},
+    {"target": "46", "terms": {"35[0]": 1}, "evidence": "单项计提明细表合计对应分类汇总里的单项计提金额。"},
+    {"target": "64", "terms": {"63[1]": 1, "63[0]": -1}, "evidence": "关键管理人员薪酬减少额为上期减本期。"},
+    {"target": "74", "terms": {"79": 60}, "evidence": "同一复盘区间，小时数乘 60 得分钟数。"},
+    {"target": "247", "terms": {"239[0]": 1, "239[1]": 1}, "evidence": "住宅与小型商业客户 Total 样本量之和。"},
+    {"target": "570[0]", "terms": {"570[1]": 1, "570[2]": 1, "570[3]": 1}, "evidence": "Table 9 的样本总数等于 Agent Win、RAG Win、Tie 三项之和。"},
+    {"target": "576", "terms": {"570[1]": 1, "570[2]": -1}, "evidence": "Table 9 整表 Agent Win 减 RAG Win。"},
+    {"target": "646", "terms": {"640": 1, "644": -1}, "evidence": "同一 2026E 年度的资产总计减负债合计。"},
+    {"target": "732", "terms": {"730": 1, "731": 1}, "evidence": "营业收入的两个分项加总。"},
+    {"target": "736", "terms": {"732": 1, "733": 1}, "evidence": "原表成本用括号表示负数，毛利等于营业收入加带符号的成本。"},
+    {"target": "886", "terms": {"880": 1, "881": 1, "882": 1, "883": 1}, "evidence": "混淆矩阵的四项 Count 加总。"},
+    {"target": "887", "terms": {"880": 1, "883": 1}, "evidence": "预测正确的 Count 为混淆矩阵两项对角值之和。"}
+  ]
+}

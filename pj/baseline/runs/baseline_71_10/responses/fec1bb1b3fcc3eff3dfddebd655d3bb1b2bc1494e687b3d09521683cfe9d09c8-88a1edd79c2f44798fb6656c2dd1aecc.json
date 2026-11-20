@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-800b9a4d-0687-9948-9735-34887e612d9a",
+  "object": "chat.completion",
+  "created": 1794972697,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":12,\"col_count\":6,\"cells\":[{\"text\":\"\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"Before Perturb\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":3},{\"text\":\"After Perturb\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":2},{\"text\":\"ALL\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"SEQ\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"ALLd\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"ALL\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"VP\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3833,
+    "total_tokens": 4030,
+    "completion_tokens": 197,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 729
+    },
+    "completion_tokens_details": {
+      "text_tokens": 197
+    }
+  },
+  "_pipeline_stage": "cells"
+}

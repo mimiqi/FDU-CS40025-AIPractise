@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "859",
+    "q02": "860",
+    "q03": "861",
+    "q04": "862",
+    "q05": "863",
+    "q06": "864",
+    "q07": "865",
+    "q08": "866",
+    "q09": "867",
+    "q10": "868"
+  },
+  "response": {
+    "id": "chatcmpl-8009e587-d00a-9292-8fbe-77ddb2d699c6",
+    "object": "chat.completion",
+    "created": 1795087503,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\": [{\"key\": \"q01\", \"answer\": 6, \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"红色块编号：1, 8, 15及顶部三个无编号红块\"}}, {\"key\": \"q02\", \"answer\": 1, \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"左上角红色合并块编号1\"}}, {\"key\": \"q03\", \"answer\": 9, \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"紫色区域内上方黄色小块编号9\"}}, {\"key\": \"q04\", \"answer\": [9, 10], \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"紫色大块7内包含的黄色小块9和10\"}}, {\"key\": \"q05\", \"answer\": 18, \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"最底部绿色横条编号18\"}}, {\"key\": \"q06\", \"answer\": 8, \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"中部红色大块编号8\"}}, {\"key\": \"q07\", \"answer\": 13, \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"左下侧蓝色大块编号13\"}}, {\"key\": \"q08\", \"answer\": 19, \"calculations\": [{\"index\": null, \"expression\": \"9+10\", \"decimals\": null, \"suffix\": \"\"}], \"evidence\": {\"page\": 1, \"anchor\": \"紫色区域内黄色编号9和10\"}}, {\"key\": \"q09\", \"answer\": 33, \"calculations\": [{\"index\": null, \"expression\": \"4+11+18\", \"decimals\": null, \"suffix\": \"\"}], \"evidence\": {\"page\": 1, \"anchor\": \"绿色块编号4、11、18\"}}, {\"key\": \"q10\", \"answer\": [1, 4, 5, 6, 7, 11, 12, 13, 17, 18], \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"最左列从上到下可见编号\"}}]}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2129,
+      "total_tokens": 2669,
+      "completion_tokens": 540,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 198,
+        "text_tokens": 1931
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

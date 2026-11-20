@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "769",
+    "q02": "770",
+    "q03": "771",
+    "q04": "772",
+    "q05": "773",
+    "q06": "774",
+    "q07": "775",
+    "q08": "776",
+    "q09": "777",
+    "q10": "778"
+  },
+  "response": {
+    "id": "chatcmpl-5a265a97-3702-9478-a9cb-11df93f6f8bc",
+    "object": "chat.completion",
+    "created": 1795087459,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"key\":\"q01\",\"answer\":27,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Balance Sheet Cash row (y≈364) links via orange line to Cash Flow Statement Closing Cash Balance row (y≈967); both show identical values across all years\"}},\n  {\"key\":\"q02\",\"answer\":181210,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Cash Flow Statement → Closing Cash Balance × 2013 = 181,210\"}},\n  {\"key\":\"q03\",\"answer\":158311,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Income Statement → Revenue × 2017 = 158,311\"}},\n  {\"key\":\"q04\",\"answer\":2474,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Income Statement → Net Earnings × 2012 = 2,474\"}},\n  {\"key\":\"q05\",\"answer\":295951,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Balance Sheet → Total Assets × 2016 = 295,951\"}},\n  {\"key\":\"q06\",\"answer\":37505,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Cash Flow Statement → Cash from Operations × 2014 = 37,505\"}},\n  {\"key\":\"q07\",\"answer\":293627,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Balance Sheet → Shareholder's Equity (total row, y≈593) × 2017 = 293,627\"}},\n  {\"key\":\"q08\",\"answer\":99736,\"calculations\":[{\"index\":null,\"expression\":\"158311-58575\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Income Statement 2017: Revenue=158,311; COGS=58,575\"}},\n  {\"key\":\"q09\",\"answer\":13239,\"calculations\":[{\"index\":null,\"expression\":\"181210-167971\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Closing Cash Balance: 2013=181,210; 2012=167,971\"}},\n  {\"key\":\"q10\",\"answer\":\"2017\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Net Earnings by year: 2012=2,474; 2013=11,791; 2014=21,075; 2015=26,713; 2016=28,227; 2017=33,346 — max is 2017\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9648,
+      "total_tokens": 10343,
+      "completion_tokens": 695,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 477,
+        "text_tokens": 9171
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

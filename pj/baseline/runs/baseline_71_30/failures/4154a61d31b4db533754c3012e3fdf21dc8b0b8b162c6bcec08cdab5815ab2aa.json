@@ -1,0 +1,12 @@
+{
+  "id": "869",
+  "question_type": "structure",
+  "fingerprint": "4154a61d31b4db533754c3012e3fdf21dc8b0b8b162c6bcec08cdab5815ab2aa",
+  "cached": false,
+  "answer": "",
+  "status": "failed",
+  "error": "grid_v2 失败：grid 第0行长度为7，必须等于 col_count=6；核对无文字的首尾列，不能删去真实空白格",
+  "seconds": 36.312,
+  "attempts": 6,
+  "generation_mode": "structure_planned_v2"
+}

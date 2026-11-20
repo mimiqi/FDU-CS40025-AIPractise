@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-b730e87a-66ed-9d0b-baa2-b91b76fb50a7",
+  "object": "chat.completion",
+  "created": 1794972892,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":9,\"col_count\":6,\"cells\":[{\"text\":\"\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"A\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"B\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"C\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"D\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"E\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Row 1\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"ColumnSpan=\\\"2\\\"\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":2},{\"text\":\"ColumnSpan=\\\"2\\\"\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":2},{\"text\":\"Row 2\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":1,\"rowspan\":2,\"colspan\":1},{\"text\":\"RowSpan=\\\"3\\\"\\nColumnSpan=\\\"2\\\"\",\"row\":2,\"col\":2,\"rowspan\":3,\"colspan\":2},{\"text\":\"RowSpan=\\\"5\\\" ColumnSpan=\\\"2\\\"\",\"row\":2,\"col\":4,\"rowspan\":5,\"colspan\":2},{\"text\":\"Row 3\",\"row\":3,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":3,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"Row 4\",\"row\":4,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"RowSpan=\\\"5\\\"\",\"row\":4,\"col\":1,\"rowspan\":5,\"colspan\":1},{\"text\":\"ColumnSpan=\\\"2\\\"\",\"row\":4,\"col\":2,\"rowspan\":1,\"colspan\":2},{\"text\":\"Row 5\",\"row\":5,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":5,\"col\":2,\"rowspan\":2,\"colspan\":2},{\"text\":\"Row 6\",\"row\":6,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Row 7\",\"row\":7,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":7,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"ColumnSpan=\\\"2\\\"\",\"row\":7,\"col\":3,\"rowspan\":1,\"colspan\":2},{\"text\":\"\",\"row\":7,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Row 8\",\"row\":8,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":8,\"col\":2,\"rowspan\":1,\"colspan\":3},{\"text\":\"\",\"row\":8,\"col\":5,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 608,
+    "total_tokens": 1300,
+    "completion_tokens": 692,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 211,
+      "text_tokens": 397
+    },
+    "completion_tokens_details": {
+      "text_tokens": 692
+    }
+  },
+  "_pipeline_stage": "cells"
+}

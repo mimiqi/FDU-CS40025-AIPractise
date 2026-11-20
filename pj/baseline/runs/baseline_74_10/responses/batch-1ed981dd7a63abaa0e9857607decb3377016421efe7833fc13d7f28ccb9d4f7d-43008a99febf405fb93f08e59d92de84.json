@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "550",
+    "q02": "551",
+    "q03": "552",
+    "q04": "553",
+    "q05": "554",
+    "q06": "555",
+    "q07": "556",
+    "q08": "557",
+    "q09": "558"
+  },
+  "response": {
+    "id": "chatcmpl-e74ab81e-1c03-9057-8eda-e028236307d5",
+    "object": "chat.completion",
+    "created": 1795087339,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": [\n      \"MoE\",\n      \"MoE\",\n      \"MoE\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1 Architecture row: MoE, MoE, MoE\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"1.6T\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1 # Total Params row, DeepSeek-V4-Pro Base column: 1.6T\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": [\n      \"80.1\",\n      \"82.6\",\n      \"83.1\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1 AGIEval (EM) row: 80.1, 82.6, 83.1\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": 73.5,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1 MMLU-Pro (EM) row, DeepSeek-V4-Pro Base column: 73.5\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": [\n      \"62.8\",\n      \"69.5\",\n      \"76.8\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1 HumanEval (Pass@1) row: 62.8, 69.5, 76.8\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": 44.7,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1 LongBench-V2 (EM) row, DeepSeek-V4-Flash Base column: 44.7\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": 8,\n    \"calculations\": [\n      {\n        \"index\": null,\n        \"expression\": \"73.5 - 65.5\",\n        \"decimals\": null,\n        \"suffix\": \"\"\n      }\n    ],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1 MMLU-Pro (EM): DeepSeek-V4-Pro Base 73.5, DeepSeek-V3.2 Base 65.5\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"DeepSeek-V4-Pro Base\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1 AGIEval (EM): 80.1, 82.6, 83.1; highest is 83.1 (DeepSeek-V4-Pro Base)\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": 183.9,\n    \"calculations\": [\n      {\n        \"index\": null,\n        \"expression\": \"93.1 + 90.8\",\n        \"decimals\": null,\n        \"suffix\": \"\"\n      }\n    ],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"Table 1 World Knowl.: C-Eval (EM) DeepSeek-V4-Pro Base 93.1, CMMLU (EM) DeepSeek-V4-Pro Base 90.8\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6946,
+      "total_tokens": 7896,
+      "completion_tokens": 950,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 3104,
+        "text_tokens": 3842
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

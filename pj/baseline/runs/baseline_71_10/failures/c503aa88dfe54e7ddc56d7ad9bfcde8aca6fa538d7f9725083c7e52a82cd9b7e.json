@@ -1,0 +1,12 @@
+{
+  "id": "869",
+  "question_type": "structure",
+  "fingerprint": "c503aa88dfe54e7ddc56d7ad9bfcde8aca6fa538d7f9725083c7e52a82cd9b7e",
+  "cached": false,
+  "answer": "",
+  "status": "failed",
+  "error": "结构范围恢复失败：单元格ID=f的占用位置不是实心矩形，请重新核对合并格；非矩形占用诊断（行列从0开始）=[{\"id\": \"f\", \"occupied\": [[2, 1], [2, 2], [2, 3], [3, 1], [3, 2], [3, 3], [4, 1], [4, 2], [4, 3], [6, 2], [6, 3]], \"bounding_rectangle\": [2, 1, 6, 3], \"missing_positions\": [[5, 1], [5, 2], [5, 3], [6, 1]]}]。请依据原图核对单元格归属，不能为了通过校验机械填满矩形；重新输出完整JSON。",
+  "seconds": 26.75,
+  "attempts": 5,
+  "generation_mode": "structure_planned"
+}

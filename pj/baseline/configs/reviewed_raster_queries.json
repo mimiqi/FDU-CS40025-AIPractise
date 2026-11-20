@@ -1,0 +1,613 @@
+{
+  "081.png": {
+    "source_sha256": "6de723d848b6b839ac5bcf523eba7db6b733baf815414749ba1e5d3ecca18b3f",
+    "questions": {
+      "780": {
+        "question": "请从 81.png 的“School board classes table”中提取：ABC Public School 的 Board。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          115,
+          21,
+          883,
+          983
+        ],
+        "header_rows": 1,
+        "columns": [
+          [
+            "BOARD"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "SCHOOL"
+            ],
+            "value": "ABC Public School"
+          }
+        ]
+      },
+      "781": {
+        "question": "请从 81.png 的“School board classes table”中提取：ABC Public School XI 的 Strength。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          383,
+          107,
+          830,
+          473
+        ],
+        "header_rows": 1,
+        "columns": [
+          [
+            "STRENGTH"
+          ]
+        ],
+        "operation": "read",
+        "data_rows": [
+          1,
+          2
+        ],
+        "where": [
+          {
+            "column": [
+              "CLASS"
+            ],
+            "value": "XI"
+          }
+        ]
+      },
+      "782": {
+        "question": "请从 81.png 的“School board classes table”中提取：ABC Public School XII 的 Sports。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          383,
+          107,
+          830,
+          473
+        ],
+        "header_rows": 1,
+        "columns": [
+          [
+            "SPORTS"
+          ]
+        ],
+        "operation": "read",
+        "data_rows": [
+          2,
+          3
+        ]
+      },
+      "783": {
+        "question": "请从 81.png 的“School board classes table”中提取：XYZ Public School X 的 Strength。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          383,
+          541,
+          830,
+          948
+        ],
+        "header_rows": 1,
+        "columns": [
+          [
+            "STRENGTH"
+          ]
+        ],
+        "operation": "read",
+        "data_rows": [
+          1,
+          2
+        ]
+      },
+      "784": {
+        "question": "请从 81.png 的“School board classes table”中提取：XYZ Public School XII 的 Strength。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          383,
+          541,
+          830,
+          948
+        ],
+        "header_rows": 1,
+        "columns": [
+          [
+            "STRENGTH"
+          ]
+        ],
+        "operation": "read",
+        "data_rows": [
+          3,
+          4
+        ],
+        "where": [
+          {
+            "column": [
+              "CLASS"
+            ],
+            "value": "XII"
+          }
+        ]
+      },
+      "785": {
+        "question": "请从 81.png 的“School board classes table”中提取：XYZ Public School XI 的 Sports。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          383,
+          541,
+          830,
+          948
+        ],
+        "header_rows": 1,
+        "columns": [
+          [
+            "SPORTS"
+          ]
+        ],
+        "operation": "read",
+        "data_rows": [
+          2,
+          3
+        ]
+      },
+      "786": {
+        "question": "请计算 ABC Public School 两个班级的 Strength 合计。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          383,
+          107,
+          830,
+          473
+        ],
+        "header_rows": 1,
+        "columns": [
+          [
+            "STRENGTH"
+          ]
+        ],
+        "operation": "sum"
+      },
+      "787": {
+        "question": "请计算 XYZ Public School 三个班级的 Strength 合计。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          383,
+          541,
+          830,
+          948
+        ],
+        "header_rows": 1,
+        "columns": [
+          [
+            "STRENGTH"
+          ]
+        ],
+        "operation": "sum"
+      }
+    }
+  },
+  "083.png": {
+    "source_sha256": "2d3b32ae900621eb61e53d4bf6e8dcd82dd7bf92c621e1d190405ab673e47a06",
+    "questions": {
+      "800": {
+        "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Breast pathology 的 Total fields。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          11,
+          30,
+          992,
+          961
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "TheErrorRateonDifferentForms",
+            "Totalfields(X=A×B)"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "TheErrorRateonDifferentForms",
+              "Formname"
+            ],
+            "value": "Breast pathology"
+          }
+        ]
+      },
+      "801": {
+        "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Clinical follow-up 的 Fields with errors。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          11,
+          30,
+          992,
+          961
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "TheErrorRateonDifferentForms",
+            "Fieldswitherrors(Y)"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "TheErrorRateonDifferentForms",
+              "Formname"
+            ],
+            "value": "Clinical follow-up"
+          }
+        ]
+      },
+      "802": {
+        "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Patient consent 的 %age。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          11,
+          30,
+          992,
+          961
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "TheErrorRateonDifferentForms",
+            "Errorrate*(Y/X)×100(%)",
+            "%age"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "TheErrorRateonDifferentForms",
+              "Formname"
+            ],
+            "value": "Patient consent"
+          }
+        ]
+      },
+      "803": {
+        "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Demographics 的 A。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          11,
+          30,
+          992,
+          961
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "TheErrorRateonDifferentForms",
+            "A"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "TheErrorRateonDifferentForms",
+              "Formname"
+            ],
+            "value": "Demographics"
+          }
+        ]
+      },
+      "804": {
+        "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Specimen accession 的 Fields with errors。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          11,
+          30,
+          992,
+          961
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "TheErrorRateonDifferentForms",
+            "Fieldswitherrors(Y)"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "TheErrorRateonDifferentForms",
+              "Formname"
+            ],
+            "value": "Specimen accession"
+          }
+        ]
+      },
+      "805": {
+        "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Total 行的 Total fields。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          11,
+          30,
+          992,
+          961
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "TheErrorRateonDifferentForms",
+            "Totalfields(X=A×B)"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "TheErrorRateonDifferentForms",
+              "Formname"
+            ],
+            "value": "Total"
+          }
+        ]
+      },
+      "806": {
+        "question": "请计算 High Risk Errors 三个子项的 Fields with errors 合计。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          11,
+          30,
+          992,
+          961
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "TheErrorRateonDifferentForms",
+            "Fieldswitherrors(Y)"
+          ]
+        ],
+        "operation": "sum",
+        "data_rows": [
+          4,
+          7
+        ]
+      },
+      "807": {
+        "question": "请计算 Low Risk Errors 两个子项的 Total fields 合计。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          11,
+          30,
+          992,
+          961
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "TheErrorRateonDifferentForms",
+            "Totalfields(X=A×B)"
+          ]
+        ],
+        "operation": "sum",
+        "data_rows": [
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "091.png": {
+    "source_sha256": "ae4e289b65f0969ae5c4cbce53a5360efe815855946186dbc107d573867e5be0",
+    "questions": {
+      "880": {
+        "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 且 Predicted Fail 的 Count。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          9,
+          11,
+          992,
+          972
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "Predicted",
+            "Count",
+            "Fail"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "Actual"
+            ],
+            "value": "Fail"
+          }
+        ]
+      },
+      "881": {
+        "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 且 Predicted Pass 的 Count。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          9,
+          11,
+          992,
+          972
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "Predicted",
+            "Count",
+            "Pass"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "Actual"
+            ],
+            "value": "Fail"
+          }
+        ]
+      },
+      "882": {
+        "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 且 Predicted Fail 的 Count。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          9,
+          11,
+          992,
+          972
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "Predicted",
+            "Count",
+            "Fail"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "Actual"
+            ],
+            "value": "Pass"
+          }
+        ]
+      },
+      "883": {
+        "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 且 Predicted Pass 的 Count。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          9,
+          11,
+          992,
+          972
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "Predicted",
+            "Count",
+            "Pass"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "Actual"
+            ],
+            "value": "Pass"
+          }
+        ]
+      },
+      "884": {
+        "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 行的 Row Pass。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          9,
+          11,
+          992,
+          972
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "Predicted",
+            "RowPercent",
+            "Pass"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "Actual"
+            ],
+            "value": "Pass"
+          }
+        ]
+      },
+      "885": {
+        "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 行的 Column Fail。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          9,
+          11,
+          992,
+          972
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "Predicted",
+            "ColumnPercent",
+            "Fail"
+          ]
+        ],
+        "operation": "read",
+        "where": [
+          {
+            "column": [
+              "Actual"
+            ],
+            "value": "Fail"
+          }
+        ]
+      },
+      "886": {
+        "question": "请计算 Count 四个单元格总和。",
+        "kind": "raster_grid_query",
+        "page": 1,
+        "bbox": [
+          9,
+          11,
+          992,
+          972
+        ],
+        "header_rows": 3,
+        "columns": [
+          [
+            "Predicted",
+            "Count",
+            "Fail"
+          ],
+          [
+            "Predicted",
+            "Count",
+            "Pass"
+          ]
+        ],
+        "operation": "sum"
+      }
+    }
+  }
+}

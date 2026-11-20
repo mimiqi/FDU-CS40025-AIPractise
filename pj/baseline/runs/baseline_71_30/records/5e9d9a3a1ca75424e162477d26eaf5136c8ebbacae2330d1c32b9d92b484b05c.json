@@ -1,0 +1,14 @@
+{
+  "id": "599",
+  "question_type": "structure",
+  "fingerprint": "5e9d9a3a1ca75424e162477d26eaf5136c8ebbacae2330d1c32b9d92b484b05c",
+  "cached": false,
+  "answer": "{\"row_count\":11,\"col_count\":11,\"cells\":[{\"text\":\"Catchment site\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Area (ha)\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"Species\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"% Area planted\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Mean annual rainfall (mm)\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"*Rain distrib.\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Pre-treatment (years)\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Forest age (years)\",\"row\":0,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Mean soil depth (m)\",\"row\":0,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"BFI\",\"row\":0,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"Key references\",\"row\":0,\"col\":10,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 7.718,
+  "attempts": 2,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned_v2",
+  "structure_prompt_sha256": "88cd93c7ecbc566f5d82aecf3835b9283122c02019cf53942099e0763e122d0a",
+  "scope_validation": "passed"
+}

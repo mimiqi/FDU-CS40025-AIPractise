@@ -1,0 +1,44 @@
+{
+  "requested_keys": {
+    "q01": "60",
+    "q02": "61",
+    "q03": "62",
+    "q04": "63",
+    "q05": "64",
+    "q06": "65",
+    "q07": "66",
+    "q08": "67",
+    "q09": "68",
+    "q10": "69",
+    "q11": "70"
+  },
+  "response": {
+    "id": "chatcmpl-0159237d-f000-9667-96fb-27a13000b4b4",
+    "object": "chat.completion",
+    "created": 1795087056,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": [\n      \"新疆东方环宇投资（集团）有限公司\",\n      \"昌吉环宅世纪城房地产开发有限公司\",\n      \"昌吉市德声房地产经纪有限公司\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"关联租赁情况表出租方名称列\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": [\n      \"房屋\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"关联租赁情况表租赁资产种类列\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": 92197.53,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"关联租赁情况表合计行承担的租赁负债利息支出本期发生额\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": [\n      5130725.03,\n      6087088.05\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"关键管理人员薪酬表本期发生额和上期发生额\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": 956363.02,\n    \"calculations\": [\n      {\n        \"index\": null,\n        \"expression\": \"6087088.05-5130725.03\",\n        \"decimals\": 2,\n        \"suffix\": \"\"\n      }\n    ],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"关键管理人员薪酬表本期发生额5,130,725.03，上期发生额6,087,088.05\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": 3,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"关联租赁情况表出租方名称列行数\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"昌吉市德声房地产经纪有限公司\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"关联租赁情况表支付的租金本期发生额最高值864,930.64对应出租方\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": 140330.21,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"本公司应收关联方款项表应收账款昌吉高新明德燃气有限责任公司期末账面余额\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": 28066.04,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"本公司应收关联方款项表应收账款昌吉高新明德燃气有限责任公司期末坏账准备\"\n    }\n  },\n  {\n    \"key\": \"q10\",\n    \"answer\": 2,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"本公司应收关联方款项表项目名称列：应收账款、其他应收款\"\n    }\n  },\n  {\n    \"key\": \"q11\",\n    \"answer\": 105000.00,\n    \"calculations\": [\n      {\n        \"index\": null,\n        \"expression\": \"100000.00+5000.00\",\n        \"decimals\": 2,\n        \"suffix\": \"\"\n      }\n    ],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"本公司应收关联方款项表其他应收款伊宁市联创城市建设集团公司期末账面余额100,000.00与昌吉市德声房地产经纪有限公司期末账面余额5,000.00\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5769,
+      "total_tokens": 6809,
+      "completion_tokens": 1040,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 3104,
+        "text_tokens": 2665
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

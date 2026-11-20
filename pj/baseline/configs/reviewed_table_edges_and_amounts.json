@@ -1,0 +1,58 @@
+{
+  "152": {
+    "file": "016.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "answer": "Component & Specification",
+    "evidence": "红色 Photoelectric 标题下的规格表有两列，Component & Specification 横跨两列。Socket 属于原图顶部另一件物品的续表。"
+  },
+  "156": {
+    "file": "016.jpg",
+    "question": "请提取“Leads Set 组成”对应的值。",
+    "source_sha256": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "answer": "Banana plugs, Flexible leads, Double (PVC) covered.",
+    "evidence": "下方物品的规格表中，左侧 Leads Set 合并单元格横向对应 Banana plugs.、Flexible leads.、Double (PVC) covered. 三项。长度与颜色另列在下方 set of (9) pieces consist of 区。"
+  },
+  "472": {
+    "file": "049.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "answer": "尺码",
+    "evidence": "沿用第471题核对过的六列商品数据区作为主表，独立表头最左为尺码。第469题明确问整个页面第一行，使用页首范围。"
+  },
+  "473": {
+    "file": "049.jpg",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "source_sha256": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "answer": "XL",
+    "evidence": "沿用第471题核对过的六列商品数据区作为主表，尺码从 XS 到 XL，最右的字段为 XL。"
+  },
+  "721": {
+    "file": "075.jpg",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 1 Premoney Valuation。",
+    "source_sha256": "17b1fbbe6b59043ab97825e560a689ab3c5419e643c276c2e94bcb04076212f5",
+    "answer": "$750000",
+    "evidence": "Variables 表中 Round 1 Premoney Valuation 显示 $750,000。数值去掉千分位，保留美元符号。"
+  },
+  "722": {
+    "file": "075.jpg",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 1 Raise。",
+    "source_sha256": "17b1fbbe6b59043ab97825e560a689ab3c5419e643c276c2e94bcb04076212f5",
+    "answer": "$250000",
+    "evidence": "Variables 表中 Round 1 Raise 显示 $250,000。数值去掉千分位，保留美元符号。"
+  },
+  "723": {
+    "file": "075.jpg",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 2 Premoney value。",
+    "source_sha256": "17b1fbbe6b59043ab97825e560a689ab3c5419e643c276c2e94bcb04076212f5",
+    "answer": "$3000000",
+    "evidence": "Variables 表中 Round 2 Premoney value 显示 $3,000,000。数值去掉千分位，保留美元符号。"
+  },
+  "724": {
+    "file": "075.jpg",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 2 Raise。",
+    "source_sha256": "17b1fbbe6b59043ab97825e560a689ab3c5419e643c276c2e94bcb04076212f5",
+    "answer": "$1000000",
+    "evidence": "Variables 表中 Round 2 Raise 显示 $1,000,000。数值去掉千分位，保留美元符号。"
+  }
+}

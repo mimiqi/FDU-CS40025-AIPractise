@@ -1,0 +1,6954 @@
+[
+  {
+    "id": "2",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "全场景低代码开发平台，支持拖拽式工作流设计。",
+    "after": "全场景低代码开发平台，支持拖拽式工作流设计。"
+  },
+  {
+    "id": "3",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "4",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "5",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"188661393.95\",\"\",\"\",\"46023324.74\"]",
+    "after": "[\"188661393.95\",\"\",\"\",\"46023324.74\"]"
+  },
+  {
+    "id": "6",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "18945194.71",
+    "after": "18945194.71"
+  },
+  {
+    "id": "7",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "[\"95250987.68\",\"881323.23\",\"15401527.35\",\"10540766.93\"]",
+    "after": "[\"95250987.68\",\"\",\"\",\"\",\"881323.23\",\"\",\"\",\"\",\"\",\"15401527.35\",\"10540766.93\",\"\"]"
+  },
+  {
+    "id": "8",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "[\"17663778.06\",\"24132677.69\",\"908086512.30\",\"26653628.18\",\"3907669.91\",\"105814633.66\",\"135604327.01\",\"3531360.81\",\"25088416.69\",\"161613200.00\"]",
+    "after": "[\"\",\"\",\"\",\"17663778.06\",\"\",\"\",\"24132677.69\",\"908086512.30\",\"26653628.18\",\"\",\"\",\"3907669.91\",\"105814633.66\",\"\",\"135604327.01\",\"3531360.81\",\"25088416.69\",\"161613200.00\"]"
+  },
+  {
+    "id": "9",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"2794275324.10\",\"2918275906.82\"]",
+    "after": "[\"2794275324.10\",\"2918275906.82\"]"
+  },
+  {
+    "id": "10",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "13",
+    "after": "13"
+  },
+  {
+    "id": "11",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "20",
+    "after": "18"
+  },
+  {
+    "id": "12",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "14",
+    "after": "13"
+  },
+  {
+    "id": "13",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "198043797.52",
+    "after": "200037797.59"
+  },
+  {
+    "id": "14",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"优先股\",\"永续债\"]",
+    "after": "[\"优先股\",\"永续债\"]"
+  },
+  {
+    "id": "15",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "[135088205.15]",
+    "after": "[\"135088205.15\"]"
+  },
+  {
+    "id": "16",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "942209081.95",
+    "after": "942209081.95"
+  },
+  {
+    "id": "17",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"-5323072.70\",\"-9220946.25\"]",
+    "after": "[\"-5323072.70\",\"-9220946.25\"]"
+  },
+  {
+    "id": "18",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"40964602.20\",\"44567841.56\"]",
+    "after": "[\"40964602.20\",\"44567841.56\"]"
+  },
+  {
+    "id": "19",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"主营业务收入\",\"其他业务收入\"]",
+    "after": "[\"主营业务收入\",\"其他业务收入\"]"
+  },
+  {
+    "id": "20",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "223689870.83",
+    "after": "223689870.83"
+  },
+  {
+    "id": "21",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"380142023.80\",\"407166999.88\",\"452817690.44\"]",
+    "after": "[\"380142023.80\",\"407166999.88\",\"452817690.44\"]"
+  },
+  {
+    "id": "22",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"专项储备\",\"未分配利润\",\"少数股东权益\"]",
+    "after": "[\"专项储备\",\"未分配利润\",\"少数股东权益\"]"
+  },
+  {
+    "id": "23",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"本期提取\",\"本期使用\"]",
+    "after": "[\"本期提取\",\"本期使用\"]"
+  },
+  {
+    "id": "24",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"股本\",\"其他权益工具\",\"资本公积\",\"减：库存股\",\"其他综合收益\",\"专项储备\",\"盈余公积\",\"未分配利润\"]",
+    "after": "[\"股本\",\"其他权益工具\",\"资本公积\",\"减：库存股\",\"其他综合收益\",\"专项储备\",\"盈余公积\",\"未分配利润\"]"
+  },
+  {
+    "id": "26",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"160112139.83\",\"180032578.58\"]",
+    "after": "[\"160112139.83\",\"180032578.58\"]"
+  },
+  {
+    "id": "27",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"13470966.56\",\"17184279.22\"]",
+    "after": "[\"13470966.56\",\"17184279.22\"]"
+  },
+  {
+    "id": "28",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "-19920438.75",
+    "after": "-19920438.75"
+  },
+  {
+    "id": "29",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "-3713312.66",
+    "after": "-3713312.66"
+  },
+  {
+    "id": "30",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "1882715.86",
+    "after": "-18037722.89"
+  },
+  {
+    "id": "31",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "-18099563.84",
+    "after": "-18099563.84"
+  },
+  {
+    "id": "33",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"7586126.44\",\"59.03\"]",
+    "after": "[\"7586126.44\",\"59.03\"]"
+  },
+  {
+    "id": "34",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "32239502.3",
+    "after": "32239502.3"
+  },
+  {
+    "id": "35",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "[\"7586126.44\",\"24653375.86\"]",
+    "after": "[\"7586126.44\",\"24653375.86\",\"24653375.86\"]"
+  },
+  {
+    "id": "36",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"4881245.42\",\"100.00\"]",
+    "after": "[\"4881245.42\",\"100.00\"]"
+  },
+  {
+    "id": "37",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "30650191.7",
+    "after": "30650191.7"
+  },
+  {
+    "id": "38",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "[\"4881245.42\",\"25768946.28\",\"30650191.70\"]",
+    "after": "[\"4881245.42\",\"25768946.28\",\"25768946.28\"]"
+  },
+  {
+    "id": "39",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "2704881.02",
+    "after": "2704881.02"
+  },
+  {
+    "id": "40",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "2704881.02",
+    "after": "2704881.02"
+  },
+  {
+    "id": "41",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "200928677.44",
+    "after": "-27003325.59"
+  },
+  {
+    "id": "42",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"单项计提坏账准备的应收账款\",\"按组合计提坏账准备的应收账款\"]",
+    "after": "[\"单项计提坏账准备的应收账款\",\"按组合计提坏账准备的应收账款\"]"
+  },
+  {
+    "id": "44",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"新疆蓝海新能源有限公司\",\"新疆海联三邦投资有限公司\",\"昌吉市御足堂康体有限公司\",\"昌吉市金海快捷宾馆\"]",
+    "after": "[\"新疆蓝海新能源有限公司\",\"新疆海联三邦投资有限公司\",\"昌吉市御足堂康体有限公司\",\"昌吉市金海快捷宾馆\"]"
+  },
+  {
+    "id": "45",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "1987509.8",
+    "after": "1987509.8"
+  },
+  {
+    "id": "46",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "7586126.44",
+    "after": "7586126.44"
+  },
+  {
+    "id": "47",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "新疆蓝海新能源有限公司",
+    "after": "新疆蓝海新能源有限公司"
+  },
+  {
+    "id": "48",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "57.94",
+    "after": "57.94"
+  },
+  {
+    "id": "49",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "2321245.42",
+    "after": "2321245.42"
+  },
+  {
+    "id": "50",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"新疆海联三邦投资有限公司\",\"昌吉市御足堂康体有限公司\",\"昌吉市金海快捷宾馆\"]",
+    "after": "[\"新疆海联三邦投资有限公司\",\"昌吉市御足堂康体有限公司\",\"昌吉市金海快捷宾馆\"]"
+  },
+  {
+    "id": "52",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "79954740.25",
+    "after": "79954740.25"
+  },
+  {
+    "id": "53",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "386382973.78",
+    "after": "386382973.78"
+  },
+  {
+    "id": "54",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "管网设备",
+    "after": "管网设备"
+  },
+  {
+    "id": "55",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "120704863.24",
+    "after": "120704863.24"
+  },
+  {
+    "id": "56",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "5",
+    "after": "5"
+  },
+  {
+    "id": "57",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"311640136.81\",\"1502429632.12\",\"802815549.18\",\"33551089.51\",\"24711347.91\",\"2675147755.53\"]",
+    "after": "[\"311640136.81\",\"1502429632.12\",\"802815549.18\",\"33551089.51\",\"24711347.91\",\"2675147755.53\"]"
+  },
+  {
+    "id": "58",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"\",\"\",\"81371.67\",\"1876349.13\",\"1767848.19\",\"3725568.99\"]",
+    "after": "[\"\",\"\",\"81371.67\",\"1876349.13\",\"1767848.19\",\"3725568.99\"]"
+  },
+  {
+    "id": "59",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"\",\"81371.67\",\"1876349.13\"]",
+    "after": "[\"\",\"81371.67\",\"1876349.13\"]"
+  },
+  {
+    "id": "60",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"新疆东方环宇投资（集团）物业服务有限公司\",\"昌吉环宅世纪城房地产开发有限公司\",\"昌吉市德声房地产经纪有限公司\"]",
+    "after": "[\"新疆东方环宇投资（集团）物业服务有限公司\",\"昌吉环宅世纪城房地产开发有限公司\",\"昌吉市德声房地产经纪有限公司\"]"
+  },
+  {
+    "id": "61",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"房屋\",\"房屋\",\"房屋\"]",
+    "after": "[\"房屋\",\"房屋\",\"房屋\"]"
+  },
+  {
+    "id": "62",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "92197.53",
+    "after": "92197.53"
+  },
+  {
+    "id": "63",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"5130725.03\",\"6087088.05\"]",
+    "after": "[\"5130725.03\",\"6087088.05\"]"
+  },
+  {
+    "id": "64",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "956363.02",
+    "after": "956363.02"
+  },
+  {
+    "id": "65",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "66",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "昌吉市德声房地产经纪有限公司",
+    "after": "昌吉市德声房地产经纪有限公司"
+  },
+  {
+    "id": "67",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "140330.21",
+    "after": "140330.21"
+  },
+  {
+    "id": "68",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "28066.04",
+    "after": "28066.04"
+  },
+  {
+    "id": "69",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2",
+    "after": "2"
+  },
+  {
+    "id": "70",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "105000.00",
+    "after": "105000.00"
+  },
+  {
+    "id": "71",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "家长结营交接",
+    "after": "晚间休息"
+  },
+  {
+    "id": "72",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "机会发现",
+    "after": "机会发现"
+  },
+  {
+    "id": "73",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "产品开发推进",
+    "after": "产品开发推进"
+  },
+  {
+    "id": "74",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "30",
+    "after": "30"
+  },
+  {
+    "id": "75",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"发布成果与成长\",\"家长结营交接\"]",
+    "after": "[\"发布成果与成长\",\"家长结营交接\"]"
+  },
+  {
+    "id": "76",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "产品原型v1.0",
+    "after": "产品原型v1.0"
+  },
+  {
+    "id": "77",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Day 6",
+    "after": "Day 6"
+  },
+  {
+    "id": "78",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "120",
+    "after": "120"
+  },
+  {
+    "id": "79",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.5",
+    "after": "0.5"
+  },
+  {
+    "id": "80",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "晚间休息",
+    "after": "晚间休息"
+  },
+  {
+    "id": "81",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "4",
+    "after": "4"
+  },
+  {
+    "id": "82",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"Day 2\",\"Day 4\",\"Day 5\"]",
+    "after": "[\"Day 2\",\"Day 4\",\"Day 5\"]"
+  },
+  {
+    "id": "83",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"Day 1\",\"Day 3\",\"Day 4\",\"Day 5\",\"Day 6\"]",
+    "after": "[\"Day 1\",\"Day 3\",\"Day 4\",\"Day 5\",\"Day 6\"]"
+  },
+  {
+    "id": "84",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "85",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "迭代与表达",
+    "after": "迭代与表达"
+  },
+  {
+    "id": "86",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "路演与成果",
+    "after": "路演与成果"
+  },
+  {
+    "id": "87",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "AI应用商业探索",
+    "after": "AI应用商业探索"
+  },
+  {
+    "id": "88",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Business",
+    "after": "Business"
+  },
+  {
+    "id": "89",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"用户验证实验\",\"基于数据分析\"]",
+    "after": "[\"用户验证实验\",\"基于数据分析\"]"
+  },
+  {
+    "id": "90",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"发布成果与成长\",\"家长结营交接\"]",
+    "after": "[\"发布成果与成长\",\"家长结营交接\"]"
+  },
+  {
+    "id": "91",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "120",
+    "after": "120"
+  },
+  {
+    "id": "92",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "90",
+    "after": "90"
+  },
+  {
+    "id": "93",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"Day 2\",\"Day 4\",\"Day 5\"]",
+    "after": "[\"Day 2\",\"Day 4\",\"Day 5\"]"
+  },
+  {
+    "id": "94",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"Day 1\",\"Day 3\",\"Day 4\",\"Day 5\",\"Day 6\"]",
+    "after": "[\"Day 1\",\"Day 3\",\"Day 4\",\"Day 5\",\"Day 6\"]"
+  },
+  {
+    "id": "95",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "开发方案+技术路径",
+    "after": "开发方案+技术路径"
+  },
+  {
+    "id": "96",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "成果：产品原型v2.0",
+    "after": "成果：产品原型v2.0"
+  },
+  {
+    "id": "97",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "3",
+    "after": "5"
+  },
+  {
+    "id": "98",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"Day 2\",\"Day 3\",\"Day 5\"]",
+    "after": "[\"Day 2\",\"Day 3\",\"Day 5\"]"
+  },
+  {
+    "id": "99",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Course Outline",
+    "after": "Course Outline"
+  },
+  {
+    "id": "100",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "双语/全英文Chinese or English",
+    "after": "双语/全英文Chinese or English"
+  },
+  {
+    "id": "101",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4",
+    "after": "4"
+  },
+  {
+    "id": "102",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "课程基本信息Course Information",
+    "after": "课程基本信息Course Information"
+  },
+  {
+    "id": "103",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "学分",
+    "after": "学分"
+  },
+  {
+    "id": "104",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "trial",
+    "after": "trial"
+  },
+  {
+    "id": "105",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "106",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "生物信息学算法原理 Algorithms in computational biology",
+    "after": "生物信息学算法原理 Algorithms in computational biology"
+  },
+  {
+    "id": "107",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "培养计划课程",
+    "after": "培养计划课程"
+  },
+  {
+    "id": "108",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"双语/全英文Chinese or English\",\"生命科学技术学院School of Life Sciences and Biotechnology\",\"概率统计Probability and Statistics\",\"韦朝春\"]",
+    "after": "[\"双语/全英文Chinese or English\",\"生命科学技术学院School of Life Sciences and Biotechnology\",\"概率统计Probability and Statistics\",\"韦朝春\"]"
+  },
+  {
+    "id": "109",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Co-Scholastic Achievement",
+    "after": "Co-Scholastic Achievement"
+  },
+  {
+    "id": "110",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "111",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "10",
+    "after": "10"
+  },
+  {
+    "id": "112",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Course of Study",
+    "after": "Course of Study"
+  },
+  {
+    "id": "113",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Remarks",
+    "after": "Remarks"
+  },
+  {
+    "id": "114",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Representing National/SGFI in Sports and Games",
+    "after": "Representing National/SGFI in Sports and Games"
+  },
+  {
+    "id": "115",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Attach copy of certificate",
+    "after": "Attach copy of certificate"
+  },
+  {
+    "id": "116",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "NCC 'C' / 'B' / 'A' Certificate",
+    "after": "NCC 'C' / 'B' / 'A' Certificate"
+  },
+  {
+    "id": "117",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Representing National/SGFI in Sports and Games Representing State/University/Region in Sports and Games Representing Distt. in Sports and Games NCC 'C' / 'B' / 'A' Certificate NSS Scout & Guide President award/Government Award/ Tritiya Sopan Certificate of performance awarded by Govt. Institution in Art/Music/Literature at \"National level\" Certificate of performance awarded by Govt. institution in Art/Music/Literature at State Level Teaching experience in day school/Residential",
+    "after": "Representing National/SGFI in Sports and Games Representing State/University/Region in Sports and Games Representing Distt. in Sports and Games NCC 'C' / 'B' / 'A' Certificate NSS Scout & Guide President award/Government Award/ Tritiya Sopan Certificate of performance awarded by Govt. Institution in Art/Music/Literature at \"National level\" Certificate of performance awarded by Govt. institution in Art/Music/Literature at State Level Teaching experience in day school/Residential"
+  },
+  {
+    "id": "118",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"3\",\"Chemistry, Biology, Zoology\",\"History, Geography\",\"是\"]",
+    "after": "[\"3\",\"Chemistry, Biology, Zoology\",\"History, Geography\",\"是\"]"
+  },
+  {
+    "id": "119",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Air condition 2 ton",
+    "after": "Air condition 2 ton"
+  },
+  {
+    "id": "120",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Arabic",
+    "after": "Arabic"
+  },
+  {
+    "id": "121",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "5",
+    "after": "5"
+  },
+  {
+    "id": "122",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Item No",
+    "after": "Item No"
+  },
+  {
+    "id": "123",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Each",
+    "after": "Each"
+  },
+  {
+    "id": "124",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Air conditioner 2 ton",
+    "after": "Air conditioner 2 ton"
+  },
+  {
+    "id": "125",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Each",
+    "after": "Each"
+  },
+  {
+    "id": "126",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "不可以",
+    "after": "不可以"
+  },
+  {
+    "id": "127",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Rotary",
+    "after": "Rotary"
+  },
+  {
+    "id": "128",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"AC≥ (220)V/(50)Hz\",\"Available\",\"\",\"Compressor (5) Year. Other parts: ≥ (2) Year\"]",
+    "after": "[\"AC≥ (220)V/(50)Hz\",\"Available\",\"\",\"Compressor (5) Year. Other parts: ≥ (2) Year\"]"
+  },
+  {
+    "id": "129",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "Lot No.1 sewing and ironing machines",
+    "after": "Lot No.1"
+  },
+  {
+    "id": "130",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "Arabic and English",
+    "after": "English"
+  },
+  {
+    "id": "131",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "2",
+    "after": "2"
+  },
+  {
+    "id": "132",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Stitch type",
+    "after": "Stitch type"
+  },
+  {
+    "id": "133",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "Each",
+    "after": "Lock stitch"
+  },
+  {
+    "id": "134",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "200",
+    "after": "200"
+  },
+  {
+    "id": "135",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "150",
+    "after": "150"
+  },
+  {
+    "id": "136",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "50",
+    "after": "50"
+  },
+  {
+    "id": "137",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "100",
+    "after": "100"
+  },
+  {
+    "id": "138",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"Drop feed\",\"≥ 5 mm\",\"2 year\",\"≥ 1800 spm\"]",
+    "after": "[\"Drop feed\",\"≥ 5 mm\",\"2 year\",\"≥ 1800 spm\"]"
+  },
+  {
+    "id": "139",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Circular Coil",
+    "after": "Circular Coil"
+  },
+  {
+    "id": "140",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "141",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2",
+    "after": "2"
+  },
+  {
+    "id": "142",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "No. Of Turns",
+    "after": "No. Of Turns"
+  },
+  {
+    "id": "143",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Component & Specification",
+    "after": "Component & Specification"
+  },
+  {
+    "id": "144",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Circular Coil",
+    "after": "Circular Coil"
+  },
+  {
+    "id": "145",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Conical Conductor",
+    "after": "Conical Conductor"
+  },
+  {
+    "id": "146",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "12",
+    "after": "12"
+  },
+  {
+    "id": "147",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "不对",
+    "after": "不对"
+  },
+  {
+    "id": "148",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"\",\"37\",\"true\",\"false\"]",
+    "after": "[\"\",\"37\",\"true\",\"false\"]"
+  },
+  {
+    "id": "149",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Photoelectric effect apparatus with solar cell",
+    "after": "Photoelectric effect apparatus with solar cell"
+  },
+  {
+    "id": "150",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "151",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2",
+    "after": "2"
+  },
+  {
+    "id": "152",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Socket",
+    "after": "Socket"
+  },
+  {
+    "id": "153",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Component & Specification",
+    "after": "Component & Specification"
+  },
+  {
+    "id": "154",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Banana plugs.",
+    "after": "Banana plugs."
+  },
+  {
+    "id": "155",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Leads Set (Banana)",
+    "after": "Leads Set (Banana)"
+  },
+  {
+    "id": "156",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Banana plugs, Flexible leads, Double (PVC) covered.",
+    "after": "Banana plugs, Flexible leads, Double (PVC) covered."
+  },
+  {
+    "id": "157",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Copper.",
+    "after": "Copper."
+  },
+  {
+    "id": "158",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"Banana\",\"无脚注\",\"是\",\"否\"]",
+    "after": "[\"Banana\",\"无脚注\",\"是\",\"否\"]"
+  },
+  {
+    "id": "159",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Overall Rankings by District",
+    "after": "Overall Rankings by District"
+  },
+  {
+    "id": "160",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "English",
+    "after": "英语"
+  },
+  {
+    "id": "161",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "5",
+    "after": "5"
+  },
+  {
+    "id": "162",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Ranking",
+    "after": "Ranking"
+  },
+  {
+    "id": "163",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "CC?",
+    "after": "CC?"
+  },
+  {
+    "id": "164",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Cal State Fullerton",
+    "after": "Cal State Fullerton"
+  },
+  {
+    "id": "165",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "University of Nevada Las Vegas",
+    "after": "University of Nevada Las Vegas"
+  },
+  {
+    "id": "166",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "CSU Chico",
+    "after": "CSU Chico"
+  },
+  {
+    "id": "167",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Weber State University",
+    "after": "Weber State University"
+  },
+  {
+    "id": "168",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"Idaho State University\",\"313\",\"250\",\"Fall 2012 NDT Ranking Report Page 13\"]",
+    "after": "[\"Idaho State University\",\"313\",\"250\",\"Fall 2012 NDT Ranking Report Page 13\"]"
+  },
+  {
+    "id": "169",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "ART. 03.- DATOS DE CONSUMO ESTIMADOS",
+    "after": "ART. 03.- DATOS DE CONSUMO ESTIMADOS"
+  },
+  {
+    "id": "170",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "西班牙语",
+    "after": "西班牙语"
+  },
+  {
+    "id": "171",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "172",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Partida",
+    "after": "Partida"
+  },
+  {
+    "id": "173",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Consumo",
+    "after": "Consumo"
+  },
+  {
+    "id": "174",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "10.200",
+    "after": "10.200"
+  },
+  {
+    "id": "175",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "16.0",
+    "after": "16.0"
+  },
+  {
+    "id": "176",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "10.000",
+    "after": "10.000"
+  },
+  {
+    "id": "177",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2",
+    "after": "2"
+  },
+  {
+    "id": "178",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"Teatro Principal\",\"Deportes\",5,\"PCT gasóleo C\"]",
+    "after": "[\"Teatro Principal\",\"Deportes\",5,\"PCT gasóleo C\"]"
+  },
+  {
+    "id": "179",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "Santykinis ir maksimalusis vandens srautas",
+    "after": "2.1. Santechnikos įtaisai"
+  },
+  {
+    "id": "180",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "Lithuanian",
+    "after": "立陶宛语"
+  },
+  {
+    "id": "181",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "2",
+    "after": "3"
+  },
+  {
+    "id": "182",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "Nr",
+    "after": "Nr."
+  },
+  {
+    "id": "183",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Vandens srautas [l/min.]",
+    "after": "Vandens srautas [l/min.]"
+  },
+  {
+    "id": "184",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Virtuvės čiaupai",
+    "after": "Virtuvės čiaupai"
+  },
+  {
+    "id": "185",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "8.0",
+    "after": "8.0"
+  },
+  {
+    "id": "186",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "8,0",
+    "after": "Virtuvės kriauklės čiaupai Be srauto ribojimo įtaiso"
+  },
+  {
+    "id": "187",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "8.0",
+    "after": "6.0"
+  },
+  {
+    "id": "188",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "[\"Virtuvės čiaupai\",\"8,0\",\"l/min.\",\"4\"]",
+    "after": "[\"Virtuvės kriauklės čiaupai\",2.0,\"l/min.\",3]"
+  },
+  {
+    "id": "189",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Program 1.1: Food regulatory activity and services to the Minister and Parliament",
+    "after": "Program 1.1: Food regulatory activity and services to the Minister and Parliament"
+  },
+  {
+    "id": "190",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "191",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "5",
+    "after": "5"
+  },
+  {
+    "id": "192",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Program 1.1: Food regulatory activity and services to the Minister and Parliament",
+    "after": "Program 1.1: Food regulatory activity and services to the Minister and Parliament"
+  },
+  {
+    "id": "193",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2015-16 Forward year 3",
+    "after": "2015-16 Forward year 3"
+  },
+  {
+    "id": "194",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "22429",
+    "after": "22429"
+  },
+  {
+    "id": "195",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "21572",
+    "after": "21572"
+  },
+  {
+    "id": "196",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "20817",
+    "after": "20817"
+  },
+  {
+    "id": "197",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "21075",
+    "after": "21075"
+  },
+  {
+    "id": "198",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"129\",\"129\",\"'000\",5]",
+    "after": "[\"129\",\"129\",\"'000\",5]"
+  },
+  {
+    "id": "199",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Material composition limits",
+    "after": "Material composition limits"
+  },
+  {
+    "id": "200",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "201",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "202",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Material",
+    "after": "Material"
+  },
+  {
+    "id": "203",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Si%",
+    "after": "Si%"
+  },
+  {
+    "id": "204",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "≤0.3",
+    "after": "≤0.3"
+  },
+  {
+    "id": "205",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "≤0.6",
+    "after": "≤0.6"
+  },
+  {
+    "id": "206",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "≤0.08",
+    "after": "≤0.08"
+  },
+  {
+    "id": "207",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "0.38-0.48",
+    "after": "0.38-0.48"
+  },
+  {
+    "id": "208",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"0.260\",\"0.450\",4,8]",
+    "after": "[\"0.260\",\"0.450\",4,8]"
+  },
+  {
+    "id": "209",
+    "status": "abstained",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Statement of financial position",
+    "after": "Statement of financial position"
+  },
+  {
+    "id": "210",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "English",
+    "after": "英语"
+  },
+  {
+    "id": "211",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "212",
+    "status": "abstained",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "ASSETS",
+    "after": "ASSETS"
+  },
+  {
+    "id": "213",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Forward estimate 2015-16",
+    "after": "Forward estimate 2015-16"
+  },
+  {
+    "id": "214",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "12884",
+    "after": "12884"
+  },
+  {
+    "id": "215",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "13178",
+    "after": "13178"
+  },
+  {
+    "id": "216",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "7615",
+    "after": "7615"
+  },
+  {
+    "id": "217",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "5563",
+    "after": "5563"
+  },
+  {
+    "id": "218",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "[\"2806\",\"1435\",\"5799\",5]",
+    "after": "[\"2806\",\"6485\",\"5735\",3]"
+  },
+  {
+    "id": "219",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "36.6",
+    "after": "36.6"
+  },
+  {
+    "id": "220",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "221",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8",
+    "after": "8"
+  },
+  {
+    "id": "222",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Areas",
+    "after": "Areas"
+  },
+  {
+    "id": "223",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "aOR (95% CI)†",
+    "after": "aOR (95% CI)†"
+  },
+  {
+    "id": "224",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4992",
+    "after": "4992"
+  },
+  {
+    "id": "225",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "20827",
+    "after": "20827"
+  },
+  {
+    "id": "226",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "5045",
+    "after": "5045"
+  },
+  {
+    "id": "227",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "10189",
+    "after": "10189"
+  },
+  {
+    "id": "228",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"2175\",\"3418\",\"34.7\",\"21\"]",
+    "after": "[\"2175\",\"3418\",\"34.7\",\"21\"]"
+  },
+  {
+    "id": "229",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Services performed and frequency",
+    "after": "Services performed and frequency"
+  },
+  {
+    "id": "230",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "231",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8",
+    "after": "8"
+  },
+  {
+    "id": "232",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Services Performed",
+    "after": "Services Performed"
+  },
+  {
+    "id": "233",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Total",
+    "after": "Total"
+  },
+  {
+    "id": "234",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "236",
+    "after": "236"
+  },
+  {
+    "id": "235",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "65",
+    "after": "65"
+  },
+  {
+    "id": "236",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "51%",
+    "after": "51%"
+  },
+  {
+    "id": "237",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "61",
+    "after": "61"
+  },
+  {
+    "id": "238",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"20\",\"21\",\"16\",\"2\"]",
+    "after": "[\"20\",\"21\",\"16\",\"2\"]"
+  },
+  {
+    "id": "239",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"297\",\"300\"]",
+    "after": "[\"297\",\"300\"]"
+  },
+  {
+    "id": "240",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "36",
+    "after": "36"
+  },
+  {
+    "id": "241",
+    "status": "failed",
+    "source": "blank",
+    "changed": false,
+    "before": "",
+    "after": ""
+  },
+  {
+    "id": "242",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"9\",\"7%\",\"8\",\"14\",\"17\",\"16\"]",
+    "after": "[\"9\",\"7%\",\"8\",\"14\",\"17\",\"16\"]"
+  },
+  {
+    "id": "243",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"Once a year or annually\",\"Never\"]",
+    "after": "[\"Once a year or annually\",\"Never\"]"
+  },
+  {
+    "id": "244",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"Never\",\"32%\"]",
+    "after": "[\"Never\",\"32%\"]"
+  },
+  {
+    "id": "245",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"Once every two years\",\"Once every three years\"]",
+    "after": "[\"Once every two years\",\"Once every three years\"]"
+  },
+  {
+    "id": "246",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Small Commercial Customers",
+    "after": "Small Commercial Customers"
+  },
+  {
+    "id": "247",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "597",
+    "after": "597"
+  },
+  {
+    "id": "248",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"Once every three years\",\"Don't know/Refused\"]",
+    "after": "[\"Once every three years\",\"Don't know/Refused\"]"
+  },
+  {
+    "id": "249",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"1\",\"0\",\"0\",\"0\"]",
+    "after": "[\"1\",\"0\",\"0\",\"0\"]"
+  },
+  {
+    "id": "250",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "251",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "7",
+    "after": "7"
+  },
+  {
+    "id": "252",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Target",
+    "after": "Target"
+  },
+  {
+    "id": "253",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "YTD",
+    "after": "YTD"
+  },
+  {
+    "id": "254",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "11",
+    "after": "11"
+  },
+  {
+    "id": "255",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "30",
+    "after": "30"
+  },
+  {
+    "id": "256",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "12",
+    "after": "12"
+  },
+  {
+    "id": "257",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8",
+    "after": "8"
+  },
+  {
+    "id": "258",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"1\",\"51\",\"4\",\"14\"]",
+    "after": "[\"1\",\"51\",\"4\",\"14\"]"
+  },
+  {
+    "id": "259",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "GLM-OCR",
+    "after": "GLM-OCR"
+  },
+  {
+    "id": "260",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文和英文",
+    "after": "中文和英文"
+  },
+  {
+    "id": "261",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8",
+    "after": "8"
+  },
+  {
+    "id": "262",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "GLM-OCR",
+    "after": "GLM-OCR"
+  },
+  {
+    "id": "263",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "GPT-5.2-2025-12-11",
+    "after": "GPT-5.2-2025-12-11"
+  },
+  {
+    "id": "264",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "94.6",
+    "after": "94.6"
+  },
+  {
+    "id": "265",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "94.0",
+    "after": "94.0"
+  },
+  {
+    "id": "266",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "96.5",
+    "after": "96.5"
+  },
+  {
+    "id": "267",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "85.2",
+    "after": "85.2"
+  },
+  {
+    "id": "268",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"86.0\",\"93.7\",\"86.1\",\"GLM-OCR\"]",
+    "after": "[\"86.0\",\"93.7\",\"86.1\",\"GLM-OCR\"]"
+  },
+  {
+    "id": "269",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "20 -20 学期第 学期课程表",
+    "after": "20 -20 学期第 学期课程表"
+  },
+  {
+    "id": "270",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "271",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "272",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "时间",
+    "after": "时间"
+  },
+  {
+    "id": "273",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "星期五",
+    "after": "星期五"
+  },
+  {
+    "id": "274",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "计算机网络工程",
+    "after": "计算机网络工程"
+  },
+  {
+    "id": "275",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "计算机网络技术",
+    "after": "计算机网络技术"
+  },
+  {
+    "id": "276",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "XX网络1班",
+    "after": "XX网络1班"
+  },
+  {
+    "id": "277",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "windows网络服务搭建配置与管理(1-15周)",
+    "after": "windows网络服务搭建配置与管理(1-15周)"
+  },
+  {
+    "id": "278",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"大学生心理健康教育(1-4周)\",\"网络设备及应用(1-16周)\",\"\",5]",
+    "after": "[\"大学生心理健康教育(1-4周)\",\"网络设备及应用(1-16周)\",\"\",5]"
+  },
+  {
+    "id": "279",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "280",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "挪威语",
+    "after": "挪威语"
+  },
+  {
+    "id": "281",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "282",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Fag",
+    "after": "Fag"
+  },
+  {
+    "id": "283",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Antall grupper",
+    "after": "Antall grupper"
+  },
+  {
+    "id": "284",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "33",
+    "after": "33"
+  },
+  {
+    "id": "285",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "60",
+    "after": "60"
+  },
+  {
+    "id": "286",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "61",
+    "after": "61"
+  },
+  {
+    "id": "287",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "10",
+    "after": "10"
+  },
+  {
+    "id": "288",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"0\",\"11\",\"21\",\"Tysk 1+2*\"]",
+    "after": "[\"0\",\"11\",\"21\",\"Tysk 1+2*\"]"
+  },
+  {
+    "id": "289",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Povinnosti výrobcu",
+    "after": "Povinnosti výrobcu"
+  },
+  {
+    "id": "290",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "斯洛伐克语",
+    "after": "斯洛伐克语"
+  },
+  {
+    "id": "291",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "3",
+    "after": "4"
+  },
+  {
+    "id": "292",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Povinnosti výrobcu",
+    "after": "Povinnosti výrobcu"
+  },
+  {
+    "id": "293",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Komentár",
+    "after": "Komentár"
+  },
+  {
+    "id": "294",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "8",
+    "after": "8"
+  },
+  {
+    "id": "295",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "vrátiť prevádzkovateľovi regionálnej distribučnej sústavy doplatok, ktorý mu bol vyplatený v rozpore s podmienkami podpory zákona o podpore",
+    "after": "vrátiť prevádzkovateľovi regionálnej distribučnej sústavy doplatok, ktorý mu bol vyplatený v rozpore s podmienkami podpory zákona o podpore"
+  },
+  {
+    "id": "296",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "vrátiť prevádzkovateľovi regionálnej distribučnej sústavy doplatok, ktorý mu bol vyplatený v rozpore s podmienkami podpory zákona o podpore",
+    "after": "predložiť PDS potvrdenie o pôvode vyrobenej elektriny za predchádzajúci kalendárny rok"
+  },
+  {
+    "id": "297",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "§4 ods. 2 písm. c) zákona o podpore",
+    "after": "najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky"
+  },
+  {
+    "id": "298",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "[\"31.12.\",\"15. augustu\",\"15. marca\",\"Príslúchajúci právny predpis\"]",
+    "after": "[\"15. apríla\",\"15. augustu\",\"31.12.\",\"Príslušajúci právny predpis\"]"
+  },
+  {
+    "id": "299",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Grupo Especial - Carnaval 2016.2 - Sábado",
+    "after": "Grupo Especial - Carnaval 2016.2 - Sábado"
+  },
+  {
+    "id": "300",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "葡萄牙语",
+    "after": "葡萄牙语"
+  },
+  {
+    "id": "301",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4",
+    "after": "4"
+  },
+  {
+    "id": "302",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Agremiação",
+    "after": "Agremiação"
+  },
+  {
+    "id": "303",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Notas por Extenso",
+    "after": "Notas por Extenso"
+  },
+  {
+    "id": "304",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "9.3",
+    "after": "9.3"
+  },
+  {
+    "id": "305",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "9.4",
+    "after": "9.4"
+  },
+  {
+    "id": "306",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "10",
+    "after": "10"
+  },
+  {
+    "id": "307",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "10",
+    "after": "10"
+  },
+  {
+    "id": "308",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"DEZ\",3,10,\"9,3\"]",
+    "after": "[\"DEZ\",3,10,\"9,3\"]"
+  },
+  {
+    "id": "309",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Excel测试成绩单",
+    "after": "Excel测试成绩单"
+  },
+  {
+    "id": "310",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "311",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "5",
+    "after": "5"
+  },
+  {
+    "id": "312",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "编号",
+    "after": "编号"
+  },
+  {
+    "id": "313",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "分数",
+    "after": "分数"
+  },
+  {
+    "id": "314",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "江风",
+    "after": "张明"
+  },
+  {
+    "id": "315",
+    "status": "abstained",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "91",
+    "after": "91"
+  },
+  {
+    "id": "316",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "93",
+    "after": "93"
+  },
+  {
+    "id": "317",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "江风",
+    "after": "江风"
+  },
+  {
+    "id": "318",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"70\",\"黄小云\",\"82\",11]",
+    "after": "[\"70\",\"黄小云\",\"82\",11]"
+  },
+  {
+    "id": "319",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "116.03",
+    "after": "116.03"
+  },
+  {
+    "id": "320",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "321",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2",
+    "after": "2"
+  },
+  {
+    "id": "322",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "权利人",
+    "after": "权利人"
+  },
+  {
+    "id": "323",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "权利其他状况",
+    "after": "权利其他状况"
+  },
+  {
+    "id": "324",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "共同共有",
+    "after": "共同共有"
+  },
+  {
+    "id": "325",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "国有建设用地使用权/房屋所有权",
+    "after": "国有建设用地使用权/房屋所有权"
+  },
+  {
+    "id": "326",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "出让/商品房",
+    "after": "出让/商品房"
+  },
+  {
+    "id": "327",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "城镇住宅用地/成套住宅",
+    "after": "城镇住宅用地/成套住宅"
+  },
+  {
+    "id": "328",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"46768.6m²\",\"116.03m²\",\"2077年08月31日止\",\"竖\"]",
+    "after": "[\"46768.6m²\",\"116.03m²\",\"2077年08月31日止\",\"竖\"]"
+  },
+  {
+    "id": "329",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "员工信息表",
+    "after": "员工信息表"
+  },
+  {
+    "id": "330",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "331",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8",
+    "after": "8"
+  },
+  {
+    "id": "332",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "姓名",
+    "after": "姓名"
+  },
+  {
+    "id": "333",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "备注",
+    "after": "备注"
+  },
+  {
+    "id": "334",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "王嵩",
+    "after": "王嵩"
+  },
+  {
+    "id": "335",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "WS WANG SONG",
+    "after": "WS WANG SONG"
+  },
+  {
+    "id": "336",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "男",
+    "after": "男"
+  },
+  {
+    "id": "337",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2000-04-03",
+    "after": "2000-04-03"
+  },
+  {
+    "id": "338",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"13902167523\",\"wongsong@wuyuan.com\",\"重庆因瀚信息技术有限公司\",\"5\"]",
+    "after": "[\"13902167523\",\"wongsong@wuyuan.com\",\"重庆因瀚信息技术有限公司\",\"5\"]"
+  },
+  {
+    "id": "339",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Quarkdown",
+    "after": "Quarkdown"
+  },
+  {
+    "id": "340",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "341",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "342",
+    "status": "abstained",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Concise and readable",
+    "after": "Concise and readable"
+  },
+  {
+    "id": "343",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "MDX",
+    "after": "MDX"
+  },
+  {
+    "id": "344",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "4",
+    "after": "4"
+  },
+  {
+    "id": "345",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "AsciiDoc, MDX",
+    "after": "AsciiDoc, MDX"
+  },
+  {
+    "id": "346",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Partial",
+    "after": "Partial"
+  },
+  {
+    "id": "347",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Experimental",
+    "after": "Experimental"
+  },
+  {
+    "id": "348",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"Third-party\",\"HTML, PDF, TXT\",\"HTML, PDF, ePub\",\"HTML\"]",
+    "after": "[\"Third-party\",\"HTML, PDF, TXT\",\"HTML, PDF, ePub\",\"HTML\"]"
+  },
+  {
+    "id": "349",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "NINGBO",
+    "after": "NINGBO"
+  },
+  {
+    "id": "350",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文和英文",
+    "after": "中文和英文"
+  },
+  {
+    "id": "351",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "10",
+    "after": "10"
+  },
+  {
+    "id": "352",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "境内发货人",
+    "after": "境内发货人"
+  },
+  {
+    "id": "353",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "杂费",
+    "after": "杂费"
+  },
+  {
+    "id": "354",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "121.75",
+    "after": "121.75"
+  },
+  {
+    "id": "355",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "356",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "否",
+    "after": "否"
+  },
+  {
+    "id": "357",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8539500000",
+    "after": "8539500000"
+  },
+  {
+    "id": "358",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"是\",\"是\",\"否\",\"是\"]",
+    "after": "[\"是\",\"是\",\"否\",\"是\"]"
+  },
+  {
+    "id": "359",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "课程表",
+    "after": "课程表"
+  },
+  {
+    "id": "360",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "361",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "7",
+    "after": "7"
+  },
+  {
+    "id": "362",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "上午",
+    "after": "上午"
+  },
+  {
+    "id": "363",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "星期五",
+    "after": "星期五"
+  },
+  {
+    "id": "364",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "班会",
+    "after": "班会"
+  },
+  {
+    "id": "365",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "语文",
+    "after": "语文"
+  },
+  {
+    "id": "366",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "数学",
+    "after": "数学"
+  },
+  {
+    "id": "367",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "体育",
+    "after": "体育"
+  },
+  {
+    "id": "368",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"数学\",\"音乐\",5,3]",
+    "after": "[\"数学\",\"音乐\",5,3]"
+  },
+  {
+    "id": "369",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Initial dye concentration (mg L-1)",
+    "after": "Initial dye concentration (mg L-1)"
+  },
+  {
+    "id": "370",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "371",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "372",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Factor",
+    "after": "Factor"
+  },
+  {
+    "id": "373",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Average particle size (nm)",
+    "after": "Average particle size (nm)"
+  },
+  {
+    "id": "374",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "25–35",
+    "after": "25–35"
+  },
+  {
+    "id": "375",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4–8",
+    "after": "4–8"
+  },
+  {
+    "id": "376",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4–8",
+    "after": "4–8"
+  },
+  {
+    "id": "377",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "50-150",
+    "after": "50-150"
+  },
+  {
+    "id": "378",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"8.635\",\"84.172\",\"Coded name\",4]",
+    "after": "[\"8.635\",\"84.172\",\"Coded name\",4]"
+  },
+  {
+    "id": "379",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "380",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "381",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "5",
+    "after": "5"
+  },
+  {
+    "id": "382",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Variable",
+    "after": "Variable"
+  },
+  {
+    "id": "383",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Bootstrap SE*",
+    "after": "Bootstrap SE*"
+  },
+  {
+    "id": "384",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "-0.0014",
+    "after": "-0.0014"
+  },
+  {
+    "id": "385",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "0.048",
+    "after": "0.048"
+  },
+  {
+    "id": "386",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "0.0999",
+    "after": "0.0999"
+  },
+  {
+    "id": "387",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Income: $40 to 60 K",
+    "after": "Income: $40 to 60 K"
+  },
+  {
+    "id": "388",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"0.1415\",\"0.1208\"]",
+    "after": "[\"0.1415\",\"0.1208\"]"
+  },
+  {
+    "id": "389",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "132",
+    "after": "132"
+  },
+  {
+    "id": "390",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "391",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "392",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Gender",
+    "after": "Gender"
+  },
+  {
+    "id": "393",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "P",
+    "after": "P"
+  },
+  {
+    "id": "394",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "938",
+    "after": "938"
+  },
+  {
+    "id": "395",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "962",
+    "after": "962"
+  },
+  {
+    "id": "396",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "343",
+    "after": "343"
+  },
+  {
+    "id": "397",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "363",
+    "after": "363"
+  },
+  {
+    "id": "398",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"14.1\",\"18.0\",\"54.3\",\"55.1\"]",
+    "after": "[\"14.1\",\"18.0\",\"54.3\",\"55.1\"]"
+  },
+  {
+    "id": "399",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "C",
+    "after": "C"
+  },
+  {
+    "id": "400",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "401",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "10",
+    "after": "10"
+  },
+  {
+    "id": "402",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Subjects",
+    "after": "Subjects"
+  },
+  {
+    "id": "403",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Peak pressure (kPa)",
+    "after": "Peak pressure (kPa)"
+  },
+  {
+    "id": "404",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "142.87±6.384",
+    "after": "142.87±6.384"
+  },
+  {
+    "id": "405",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "13.85210.0334",
+    "after": "13.85210.0334"
+  },
+  {
+    "id": "406",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "13.90±2.3796",
+    "after": "13.90±2.3796"
+  },
+  {
+    "id": "407",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "142.87±6.384",
+    "after": "142.87±6.384"
+  },
+  {
+    "id": "408",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"134086.33163\",\"2\",\"3\",\"2\"]",
+    "after": "[\"134086.33163\",\"2\",\"3\",\"2\"]"
+  },
+  {
+    "id": "409",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"应用广度\",\"应用深度\"]",
+    "after": "[\"应用广度\",\"应用深度\"]"
+  },
+  {
+    "id": "410",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "411",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "412",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "分类",
+    "after": "分类"
+  },
+  {
+    "id": "413",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "二级",
+    "after": "二级"
+  },
+  {
+    "id": "414",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "415",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "模型能力、工具平台能力、开放性",
+    "after": "模型能力、工具平台能力、开放性"
+  },
+  {
+    "id": "416",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "应用广度",
+    "after": "应用广度"
+  },
+  {
+    "id": "417",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "应用生态",
+    "after": "应用生态"
+  },
+  {
+    "id": "418",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"功能丰富度\",\"开放可体验的能力数\",\"已覆盖的行业数\"]",
+    "after": "[\"功能丰富度\",\"开放可体验的能力数\",\"已覆盖的行业数\"]"
+  },
+  {
+    "id": "419",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中标项目表",
+    "after": "中标项目表"
+  },
+  {
+    "id": "420",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "421",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "7",
+    "after": "7"
+  },
+  {
+    "id": "422",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "标段（包）编号",
+    "after": "标段（包）编号"
+  },
+  {
+    "id": "423",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "合同签订时间",
+    "after": "合同签订时间"
+  },
+  {
+    "id": "424",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "A3304810620000488001001",
+    "after": "A3304810620000488001001"
+  },
+  {
+    "id": "425",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "新昌县水利水电局2023-2024年度小额（水利）工程",
+    "after": "新昌县水利水电局2023-2024年度小额（水利）工程"
+  },
+  {
+    "id": "426",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "浙江前卫建设有限公司",
+    "after": "浙江前卫建设有限公司"
+  },
+  {
+    "id": "427",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "新昌县佳泰市政园林建设有限公司",
+    "after": "新昌县佳泰市政园林建设有限公司"
+  },
+  {
+    "id": "428",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"10.41%\",\"合同签订之日起至2024年12月31日，具体项目及工期按每个项目施工合同中确定\",\"王永平、梁卫凤、胡浙明\",\"2023年4月12日\"]",
+    "after": "[\"10.41%\",\"合同签订之日起至2024年12月31日，具体项目及工期按每个项目施工合同中确定\",\"王永平、梁卫凤、胡浙明\",\"2023年4月12日\"]"
+  },
+  {
+    "id": "429",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "FinTabNet and PubTabNet results",
+    "after": "FinTabNet and PubTabNet results"
+  },
+  {
+    "id": "430",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "431",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4",
+    "after": "4"
+  },
+  {
+    "id": "432",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Methods",
+    "after": "Methods"
+  },
+  {
+    "id": "433",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "TEDS",
+    "after": "TEDS"
+  },
+  {
+    "id": "434",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "98.63",
+    "after": "98.63"
+  },
+  {
+    "id": "435",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "98.21",
+    "after": "98.21"
+  },
+  {
+    "id": "436",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "96.31",
+    "after": "96.31"
+  },
+  {
+    "id": "437",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "95.1",
+    "after": "95.1"
+  },
+  {
+    "id": "438",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"96.31\",\"-\",\"PTN\",2]",
+    "after": "[\"96.31\",\"-\",\"PTN\",2]"
+  },
+  {
+    "id": "439",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "上海工业园区88号",
+    "after": "上海工业园区88号"
+  },
+  {
+    "id": "440",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "中英双语",
+    "after": "英文和中文"
+  },
+  {
+    "id": "441",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "442",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "Vehicle department用车部门",
+    "after": "Vehicle department 用车部门"
+  },
+  {
+    "id": "443",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "14人",
+    "after": "Number of passengers 乘车人数"
+  },
+  {
+    "id": "444",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "合合信息",
+    "after": "合合信息"
+  },
+  {
+    "id": "445",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "2020年5月20日",
+    "after": "2020年5月20日"
+  },
+  {
+    "id": "446",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "14人",
+    "after": "14人"
+  },
+  {
+    "id": "447",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "上海静安区市北·云立方A座",
+    "after": "上海静安区市北·云立方A座"
+  },
+  {
+    "id": "448",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "[\"18888888888\",\"公务出行\",\"沪M888888\",\"合小安\"]",
+    "after": "[\"021-88888888\",\"公务出行\",\"沪M888888\",\"合小安\"]"
+  },
+  {
+    "id": "449",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4",
+    "after": "4"
+  },
+  {
+    "id": "450",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "451",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8",
+    "after": "8"
+  },
+  {
+    "id": "452",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "姓名",
+    "after": "姓名"
+  },
+  {
+    "id": "453",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "主要职责",
+    "after": "主要职责"
+  },
+  {
+    "id": "454",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "雅资",
+    "after": "雅资"
+  },
+  {
+    "id": "455",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "男",
+    "after": "男"
+  },
+  {
+    "id": "456",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1992.5",
+    "after": "1992.5"
+  },
+  {
+    "id": "457",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "湖北",
+    "after": "湖北"
+  },
+  {
+    "id": "458",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"专科\",\"三峡大学\",\"1534914xxxx\",\"园林设计师\"]",
+    "after": "[\"专科\",\"三峡大学\",\"1534914xxxx\",\"园林设计师\"]"
+  },
+  {
+    "id": "459",
+    "status": "failed",
+    "source": "blank",
+    "changed": false,
+    "before": "",
+    "after": ""
+  },
+  {
+    "id": "460",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "461",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "462",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "项目",
+    "after": "项目"
+  },
+  {
+    "id": "463",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "年初余额",
+    "after": "年初余额"
+  },
+  {
+    "id": "464",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "5288011738.39",
+    "after": "5288011738.39"
+  },
+  {
+    "id": "465",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2629981089.49",
+    "after": "2629981089.49"
+  },
+  {
+    "id": "466",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "389409537.65",
+    "after": "389409537.65"
+  },
+  {
+    "id": "467",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "509510514.92",
+    "after": "509510514.92"
+  },
+  {
+    "id": "468",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"7059703916.00\",\"4428852485.11\",\"11211345599.37\",\"344034065.45\"]",
+    "after": "[\"7059703916.00\",\"4428852485.11\",\"11211345599.37\",\"344034065.45\"]"
+  },
+  {
+    "id": "469",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "NIKE SB COACHES 樱花粉 男女教练夹克",
+    "after": "NIKE SB COACHES 樱花粉 男女教练夹克"
+  },
+  {
+    "id": "470",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文和英文",
+    "after": "中文和英文"
+  },
+  {
+    "id": "471",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "472",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "商品名称",
+    "after": "商品名称"
+  },
+  {
+    "id": "473",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "XL",
+    "after": "XL"
+  },
+  {
+    "id": "474",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "耐克",
+    "after": "耐克"
+  },
+  {
+    "id": "475",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "聚酯纤维",
+    "after": "聚酯纤维"
+  },
+  {
+    "id": "476",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中国 829510 -678",
+    "after": "中国 829510 -678"
+  },
+  {
+    "id": "477",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "印尼 829509 -678",
+    "after": "印尼 829509 -678"
+  },
+  {
+    "id": "478",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"冷水机洗\",\"77\",\"95\",\"175-185\"]",
+    "after": "[\"冷水机洗\",\"77\",\"95\",\"175-185\"]"
+  },
+  {
+    "id": "479",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "项号 商品编号 商品名称及规格型号 数量及单位 单价/总价/币制 原产国（地区） 最终目的国（地区） 境内货源地 征免",
+    "after": "项号 商品编号 商品名称及规格型号 数量及单位 单价/总价/币制 原产国（地区） 最终目的国（地区） 境内货源地 征免"
+  },
+  {
+    "id": "480",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "481",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8",
+    "after": "8"
+  },
+  {
+    "id": "482",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "境外收货人",
+    "after": "境外收货人"
+  },
+  {
+    "id": "483",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "备案号",
+    "after": "备案号"
+  },
+  {
+    "id": "484",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "否",
+    "after": "否"
+  },
+  {
+    "id": "485",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "否",
+    "after": "否"
+  },
+  {
+    "id": "486",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "否",
+    "after": "否"
+  },
+  {
+    "id": "487",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "否",
+    "after": "否"
+  },
+  {
+    "id": "488",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"否\",\"是\",\"是\"]",
+    "after": "[\"否\",\"是\",\"是\"]"
+  },
+  {
+    "id": "489",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"注塑机MA3200ⅡS/1700\",\"注塑机MA860/260G\"]",
+    "after": "[\"注塑机MA3200ⅡS/1700\",\"注塑机MA860/260G\"]"
+  },
+  {
+    "id": "490",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "491",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "9",
+    "after": "9"
+  },
+  {
+    "id": "492",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "境内发货人",
+    "after": "境内发货人"
+  },
+  {
+    "id": "493",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "杂费",
+    "after": "杂费"
+  },
+  {
+    "id": "494",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "否",
+    "after": "否"
+  },
+  {
+    "id": "495",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "496",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "497",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "498",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"是\",\"否\",\"是\",\"否\"]",
+    "after": "[\"是\",\"否\",\"是\",\"否\"]"
+  },
+  {
+    "id": "499",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Nutrition Facts",
+    "after": "Nutrition Facts"
+  },
+  {
+    "id": "500",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "English",
+    "after": "English"
+  },
+  {
+    "id": "501",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2",
+    "after": "2"
+  },
+  {
+    "id": "502",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Nutrition Facts",
+    "after": "Nutrition Facts"
+  },
+  {
+    "id": "503",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Iron 2%",
+    "after": "Iron 2%"
+  },
+  {
+    "id": "504",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "About 1/4 cup (7g)",
+    "after": "About 1/4 cup (7g)"
+  },
+  {
+    "id": "505",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "About 4",
+    "after": "About 4"
+  },
+  {
+    "id": "506",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "25",
+    "after": "25"
+  },
+  {
+    "id": "507",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "0g",
+    "after": "0g"
+  },
+  {
+    "id": "508",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"0mg\",\"6g\",\"4g\",\"0g\"]",
+    "after": "[\"0mg\",\"6g\",\"4g\",\"0g\"]"
+  },
+  {
+    "id": "509",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Voeding / Nutrition",
+    "after": "Voeding / Nutrition"
+  },
+  {
+    "id": "510",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Dutch / French",
+    "after": "Dutch / French"
+  },
+  {
+    "id": "511",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4",
+    "after": "4"
+  },
+  {
+    "id": "512",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Gemiddelde waarden per: Valeurs moyennes pour :",
+    "after": "Gemiddelde waarden per: Valeurs moyennes pour :"
+  },
+  {
+    "id": "513",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "% RI* / % AR*",
+    "after": "% RI* / % AR*"
+  },
+  {
+    "id": "514",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "255 kJ 60 kcal",
+    "after": "255 kJ 60 kcal"
+  },
+  {
+    "id": "515",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "319 kJ 75 kcal",
+    "after": "319 kJ 75 kcal"
+  },
+  {
+    "id": "516",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "0 g",
+    "after": "0 g"
+  },
+  {
+    "id": "517",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3,5 g",
+    "after": "3,5 g"
+  },
+  {
+    "id": "518",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"3,5 g\",\"12 g\",\"14 g\",\"0,11 g\"]",
+    "after": "[\"3,5 g\",\"12 g\",\"14 g\",\"0,11 g\"]"
+  },
+  {
+    "id": "519",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "套餐表",
+    "after": "套餐表"
+  },
+  {
+    "id": "520",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "521",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "14",
+    "after": "14"
+  },
+  {
+    "id": "522",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "套餐",
+    "after": "套餐"
+  },
+  {
+    "id": "523",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "活动价",
+    "after": "活动价"
+  },
+  {
+    "id": "524",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "官方标配(原封)",
+    "after": "官方标配(原封)"
+  },
+  {
+    "id": "525",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "526",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "527",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "528",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"20699\",\"79999\",\"是\",3]",
+    "after": "[\"20699\",\"79999\",\"是\",3]"
+  },
+  {
+    "id": "529",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "530",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文为主，夹杂英文术语",
+    "after": "中文为主，夹杂英文术语"
+  },
+  {
+    "id": "531",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "7",
+    "after": "7"
+  },
+  {
+    "id": "532",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "时间",
+    "after": "时间"
+  },
+  {
+    "id": "533",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Day 6",
+    "after": "Day 6"
+  },
+  {
+    "id": "534",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "535",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "536",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "537",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "538",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"是\",\"是\",\"是\",\"22:00\"]",
+    "after": "[\"是\",\"是\",\"是\",\"22:00\"]"
+  },
+  {
+    "id": "539",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "芯片公司这么挣钱，员工能拿到多少？",
+    "after": "芯片公司这么挣钱，员工能拿到多少？"
+  },
+  {
+    "id": "540",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "中文",
+    "after": "中文"
+  },
+  {
+    "id": "541",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "5",
+    "after": "5"
+  },
+  {
+    "id": "542",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "澎湃·美数课",
+    "after": "澎湃·美数课"
+  },
+  {
+    "id": "543",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "人均奖金",
+    "after": "人均奖金"
+  },
+  {
+    "id": "544",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "万美元",
+    "after": "万美元"
+  },
+  {
+    "id": "545",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "30.1",
+    "after": "30.1"
+  },
+  {
+    "id": "546",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4986.6",
+    "after": "4986.6"
+  },
+  {
+    "id": "547",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1.8",
+    "after": "1.8"
+  },
+  {
+    "id": "548",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"3.6\",\"47.7\",\"39.3\",\"5\"]",
+    "after": "[\"3.6\",\"47.7\",\"39.3\",\"5\"]"
+  },
+  {
+    "id": "550",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"MoE\",\"MoE\",\"MoE\"]",
+    "after": "[\"MoE\",\"MoE\",\"MoE\"]"
+  },
+  {
+    "id": "551",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1.6T",
+    "after": "1.6T"
+  },
+  {
+    "id": "552",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"80.1\",\"82.6\",\"83.1\"]",
+    "after": "[\"80.1\",\"82.6\",\"83.1\"]"
+  },
+  {
+    "id": "553",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "73.5",
+    "after": "73.5"
+  },
+  {
+    "id": "554",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"62.8\",\"69.5\",\"76.8\"]",
+    "after": "[\"62.8\",\"69.5\",\"76.8\"]"
+  },
+  {
+    "id": "555",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "44.7",
+    "after": "44.7"
+  },
+  {
+    "id": "556",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8.0",
+    "after": "8.0"
+  },
+  {
+    "id": "557",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "DeepSeek-V4-Pro Base",
+    "after": "DeepSeek-V4-Pro Base"
+  },
+  {
+    "id": "558",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "183.9",
+    "after": "183.9"
+  },
+  {
+    "id": "560",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "[\"46.2\",\"45.3\",\"75.6\",\"36.9\",\"38.1\",\"57.9\"]",
+    "after": "[\"46.2\",\"45.3\",\"75.6\",\"36.9\",\"38.1\",\"57.9\"]"
+  },
+  {
+    "id": "561",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "3206",
+    "after": "3206"
+  },
+  {
+    "id": "562",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "90.2",
+    "after": "90.2"
+  },
+  {
+    "id": "563",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "75.1",
+    "after": "75.1"
+  },
+  {
+    "id": "564",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "1619",
+    "after": "1619"
+  },
+  {
+    "id": "565",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "40.7",
+    "after": "40.7"
+  },
+  {
+    "id": "566",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "4.20",
+    "after": "4.2"
+  },
+  {
+    "id": "567",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "60.9",
+    "after": "60.9"
+  },
+  {
+    "id": "568",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "82.80",
+    "after": "82.80"
+  },
+  {
+    "id": "570",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"869\",\"536\",\"159\",\"174\"]",
+    "after": "[\"869\",\"536\",\"159\",\"174\"]"
+  },
+  {
+    "id": "571",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "16.2",
+    "after": "16.2"
+  },
+  {
+    "id": "572",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "10453",
+    "after": "10453"
+  },
+  {
+    "id": "573",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "289",
+    "after": "289"
+  },
+  {
+    "id": "574",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "28.5",
+    "after": "28.5"
+  },
+  {
+    "id": "575",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "61.5",
+    "after": "61.5"
+  },
+  {
+    "id": "576",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "377",
+    "after": "377"
+  },
+  {
+    "id": "577",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "218",
+    "after": "218"
+  },
+  {
+    "id": "578",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "368",
+    "after": "368"
+  },
+  {
+    "id": "580",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"Subtotal (小计)\",\"1349\",\"879\",\"436\",\"34\",\"65.16\",\"32.32\",\"2.52\"]",
+    "after": "[\"Subtotal (小计)\",\"1349\",\"879\",\"436\",\"34\",\"65.16\",\"32.32\",\"2.52\"]"
+  },
+  {
+    "id": "581",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "73.29",
+    "after": "73.29"
+  },
+  {
+    "id": "582",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "98",
+    "after": "98"
+  },
+  {
+    "id": "583",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "68",
+    "after": "68"
+  },
+  {
+    "id": "584",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "40.0",
+    "after": "40.0"
+  },
+  {
+    "id": "585",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3170",
+    "after": "3170"
+  },
+  {
+    "id": "586",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "188",
+    "after": "188"
+  },
+  {
+    "id": "587",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Review (介绍评价)",
+    "after": "Review (介绍评价)"
+  },
+  {
+    "id": "588",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "642",
+    "after": "642"
+  },
+  {
+    "id": "590",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "836",
+    "after": "836"
+  },
+  {
+    "id": "591",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "26.67",
+    "after": "26.67"
+  },
+  {
+    "id": "592",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"24\",\"24\",\"0\"]",
+    "after": "[\"24\",\"24\",\"0\"]"
+  },
+  {
+    "id": "593",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "76.79",
+    "after": "76.79"
+  },
+  {
+    "id": "594",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "52.17",
+    "after": "52.17"
+  },
+  {
+    "id": "595",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"4\",\"2\",\"0\"]",
+    "after": "[\"4\",\"2\",\"0\"]"
+  },
+  {
+    "id": "596",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "515",
+    "after": "515"
+  },
+  {
+    "id": "597",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Lyrics (歌词)",
+    "after": "Lyrics (歌词)"
+  },
+  {
+    "id": "598",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "591",
+    "after": "591"
+  },
+  {
+    "id": "600",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8700",
+    "after": "8700"
+  },
+  {
+    "id": "601",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "P. radiata",
+    "after": "P. radiata"
+  },
+  {
+    "id": "602",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "100",
+    "after": "100"
+  },
+  {
+    "id": "603",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "0.64",
+    "after": "0.64"
+  },
+  {
+    "id": "604",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1134",
+    "after": "1134"
+  },
+  {
+    "id": "605",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "17",
+    "after": "17"
+  },
+  {
+    "id": "606",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2740",
+    "after": "2740"
+  },
+  {
+    "id": "607",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Lambrechtsbos B (SA)",
+    "after": "Lambrechtsbos B (SA)"
+  },
+  {
+    "id": "608",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8673",
+    "after": "8673"
+  },
+  {
+    "id": "610",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "21",
+    "after": "21"
+  },
+  {
+    "id": "611",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "78",
+    "after": "78"
+  },
+  {
+    "id": "612",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "100",
+    "after": "100"
+  },
+  {
+    "id": "613",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1388 (+6)",
+    "after": "1388 (+6)"
+  },
+  {
+    "id": "614",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "69",
+    "after": "69"
+  },
+  {
+    "id": "615",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"32\",\"35\"]",
+    "after": "[\"32\",\"35\"]"
+  },
+  {
+    "id": "616",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "-9",
+    "after": "-9"
+  },
+  {
+    "id": "617",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Redhill",
+    "after": "Redhill"
+  },
+  {
+    "id": "618",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "59.5",
+    "after": "59.5"
+  },
+  {
+    "id": "620",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "21021",
+    "after": "21021"
+  },
+  {
+    "id": "621",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2764",
+    "after": "2764"
+  },
+  {
+    "id": "622",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "0.63",
+    "after": "0.63"
+  },
+  {
+    "id": "623",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "15.5%",
+    "after": "15.5%"
+  },
+  {
+    "id": "624",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8.4",
+    "after": "8.4"
+  },
+  {
+    "id": "625",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6.50 - 7.00元",
+    "after": "6.50 - 7.00元"
+  },
+  {
+    "id": "626",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3580",
+    "after": "3580"
+  },
+  {
+    "id": "627",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8163",
+    "after": "8163"
+  },
+  {
+    "id": "628",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2023",
+    "after": "2023"
+  },
+  {
+    "id": "630",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"210.2\",\"227.8\",\"246.0\"]",
+    "after": "[\"210.2\",\"227.8\",\"246.0\"]"
+  },
+  {
+    "id": "631",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"220.2\",\"247.7\",\"275.3\"]",
+    "after": "[\"220.2\",\"247.7\",\"275.3\"]"
+  },
+  {
+    "id": "632",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"44.4%\",\"44.6%\",\"44.6%\"]",
+    "after": "[\"44.4%\",\"44.6%\",\"44.6%\"]"
+  },
+  {
+    "id": "633",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "22.6%",
+    "after": "22.6%"
+  },
+  {
+    "id": "634",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "12.1%",
+    "after": "12.1%"
+  },
+  {
+    "id": "635",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"28.5\",\"32.7\",\"36.2\"]",
+    "after": "[\"28.5\",\"32.7\",\"36.2\"]"
+  },
+  {
+    "id": "636",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "29.3",
+    "after": "29.3"
+  },
+  {
+    "id": "637",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1.1",
+    "after": "1.1"
+  },
+  {
+    "id": "638",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8163",
+    "after": "8163"
+  },
+  {
+    "id": "640",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "39270",
+    "after": "39270"
+  },
+  {
+    "id": "641",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "21021",
+    "after": "21021"
+  },
+  {
+    "id": "642",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "4897",
+    "after": "4897"
+  },
+  {
+    "id": "643",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "2155",
+    "after": "2155"
+  },
+  {
+    "id": "644",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "22388",
+    "after": "22388"
+  },
+  {
+    "id": "645",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "16050",
+    "after": "16050"
+  },
+  {
+    "id": "646",
+    "status": "abstained",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "16882",
+    "after": "16882"
+  },
+  {
+    "id": "647",
+    "status": "abstained",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3580",
+    "after": "3580"
+  },
+  {
+    "id": "648",
+    "status": "abstained",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "13270",
+    "after": "13270"
+  },
+  {
+    "id": "650",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "81.6",
+    "after": "81.6"
+  },
+  {
+    "id": "651",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "71.2",
+    "after": "71.2"
+  },
+  {
+    "id": "652",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "92.3",
+    "after": "92.3"
+  },
+  {
+    "id": "653",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "52.6",
+    "after": "52.6"
+  },
+  {
+    "id": "654",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "49.9",
+    "after": "49.9"
+  },
+  {
+    "id": "655",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "73.1",
+    "after": "73.1"
+  },
+  {
+    "id": "656",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1.4",
+    "after": "1.4"
+  },
+  {
+    "id": "657",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "TABLEFORMERLARGE inter-sqa",
+    "after": "TABLEFORMERLARGE inter-sqa"
+  },
+  {
+    "id": "658",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "17.4",
+    "after": "17.4"
+  },
+  {
+    "id": "660",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "61.1",
+    "after": "61.1"
+  },
+  {
+    "id": "661",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "66.7",
+    "after": "66.7"
+  },
+  {
+    "id": "662",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "15.1%",
+    "after": "15.1%"
+  },
+  {
+    "id": "663",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "75.9",
+    "after": "75.9"
+  },
+  {
+    "id": "664",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "61.0",
+    "after": "61.0"
+  },
+  {
+    "id": "665",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.1%",
+    "after": "0.1%"
+  },
+  {
+    "id": "666",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "6.3",
+    "after": "6.3"
+  },
+  {
+    "id": "667",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "TAPAS_BASE",
+    "after": "TAPASLARGE"
+  },
+  {
+    "id": "668",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.1",
+    "after": "0.1"
+  },
+  {
+    "id": "670",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "GeForce GTX 680",
+    "after": "GeForce GTX 680"
+  },
+  {
+    "id": "671",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "5.55",
+    "after": "5.55"
+  },
+  {
+    "id": "672",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "46",
+    "after": "46"
+  },
+  {
+    "id": "673",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "194.8",
+    "after": "194.8"
+  },
+  {
+    "id": "674",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Quadro FX 5800",
+    "after": "Quadro FX 5800"
+  },
+  {
+    "id": "675",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "9.82",
+    "after": "9.82"
+  },
+  {
+    "id": "676",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "157.8",
+    "after": "157.8"
+  },
+  {
+    "id": "677",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Our Method",
+    "after": "Our Method"
+  },
+  {
+    "id": "678",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "5.35",
+    "after": "5.35"
+  },
+  {
+    "id": "680",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "GB/T 3620.1—2016",
+    "after": "GB/T 3620.1—2016"
+  },
+  {
+    "id": "681",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"0.15\",\"0.10\",\"0.03\",\"0.015\",\"0.15\"]",
+    "after": "[\"0.15\",\"0.10\",\"0.03\",\"0.015\",\"0.15\"]"
+  },
+  {
+    "id": "682",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4.0~5.5",
+    "after": "4.0~5.5"
+  },
+  {
+    "id": "683",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Ti-5Al-1Sn-2Zr-1Mo-1Nd-0.25Si",
+    "after": "Ti-5Al-1Sn-2Zr-1Mo-1Nd-0.25Si"
+  },
+  {
+    "id": "684",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4.0~6.0",
+    "after": "4.0~6.0"
+  },
+  {
+    "id": "685",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "表1 工业纯钛、α型和近α型钛合金牌号和化学成分",
+    "after": "表1 工业纯钛、α型和近α型钛合金牌号和化学成分"
+  },
+  {
+    "id": "686",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "0.30",
+    "after": "0.30"
+  },
+  {
+    "id": "687",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "否",
+    "after": "否"
+  },
+  {
+    "id": "688",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "杂质,不大于",
+    "after": "杂质,不大于"
+  },
+  {
+    "id": "690",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "2",
+    "after": "2"
+  },
+  {
+    "id": "691",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "GB/T 3620.1—2016",
+    "after": "GB/T 3620.1—2016"
+  },
+  {
+    "id": "692",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "表1（续）",
+    "after": "表1（续）"
+  },
+  {
+    "id": "693",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "表2 β型和近β型钛合金牌号及化学成分",
+    "after": "表2 β型和近β型钛合金牌号及化学成分"
+  },
+  {
+    "id": "694",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "Ti-5Mo-5V-Cr-3Al",
+    "after": "Ti-5Mo-5V-8Cr-3Al"
+  },
+  {
+    "id": "695",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "3.0~4.5",
+    "after": "3.0～4.5"
+  },
+  {
+    "id": "696",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "697",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "3",
+    "after": "4"
+  },
+  {
+    "id": "698",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "TB4",
+    "after": "TB4"
+  },
+  {
+    "id": "700",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "13",
+    "after": "13"
+  },
+  {
+    "id": "701",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "0.30",
+    "after": "0.30"
+  },
+  {
+    "id": "702",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Ti-5Al-3Cr-3Sn",
+    "after": "Ti-5Al-3Cr-3Sn"
+  },
+  {
+    "id": "703",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "704",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2.5～3.5 2.6～3.4 — 2.5～3.5 3.0～4.0 2.5～3.5 — — 3.0～4.5 — ≤0.03 3.5～4.5 2.5～3.5 3.5～5.5",
+    "after": "2.5～3.5 2.6～3.4 — 2.5～3.5 3.0～4.0 2.5～3.5 — — 3.0～4.5 — ≤0.03 3.5～4.5 2.5～3.5 3.5～5.5"
+  },
+  {
+    "id": "705",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1",
+    "after": "1"
+  },
+  {
+    "id": "706",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "707",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4",
+    "after": "4"
+  },
+  {
+    "id": "708",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Ti",
+    "after": "Ti"
+  },
+  {
+    "id": "710",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "123456789",
+    "after": "123456789"
+  },
+  {
+    "id": "711",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "14 January 2025",
+    "after": "14 January 2025"
+  },
+  {
+    "id": "712",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Acme Billing Co.",
+    "after": "Acme Billing Co."
+  },
+  {
+    "id": "713",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "John Smith",
+    "after": "John Smith"
+  },
+  {
+    "id": "714",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"1000\",\"0.01\",\"10.00\"]",
+    "after": "[\"1000\",\"0.01\",\"10.00\"]"
+  },
+  {
+    "id": "715",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "$ 118.80",
+    "after": "$ 118.80"
+  },
+  {
+    "id": "716",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "110.00",
+    "after": "110.00"
+  },
+  {
+    "id": "717",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "110.00",
+    "after": "110.00"
+  },
+  {
+    "id": "718",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "118.80",
+    "after": "118.80"
+  },
+  {
+    "id": "720",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "100000",
+    "after": "100000"
+  },
+  {
+    "id": "721",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "$750,000",
+    "after": "$750,000"
+  },
+  {
+    "id": "722",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "$250,000",
+    "after": "$250,000"
+  },
+  {
+    "id": "723",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "$3,000,000",
+    "after": "$3,000,000"
+  },
+  {
+    "id": "724",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "$1,000,000",
+    "after": "$1,000,000"
+  },
+  {
+    "id": "725",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "888889",
+    "after": "888889"
+  },
+  {
+    "id": "726",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1000000",
+    "after": "1000000"
+  },
+  {
+    "id": "727",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "20000000",
+    "after": "20000000"
+  },
+  {
+    "id": "728",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "20000000",
+    "after": "20000000"
+  },
+  {
+    "id": "730",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "900",
+    "after": "900"
+  },
+  {
+    "id": "731",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "100",
+    "after": "100"
+  },
+  {
+    "id": "732",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "1000",
+    "after": "1000"
+  },
+  {
+    "id": "733",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "-100",
+    "after": "-100"
+  },
+  {
+    "id": "734",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "200",
+    "after": "200"
+  },
+  {
+    "id": "735",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "15.0%",
+    "after": "15.0%"
+  },
+  {
+    "id": "736",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "900",
+    "after": "900"
+  },
+  {
+    "id": "737",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "700",
+    "after": "700"
+  },
+  {
+    "id": "738",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "15.0%",
+    "after": "15.0%"
+  },
+  {
+    "id": "740",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "7804784",
+    "after": "7804784"
+  },
+  {
+    "id": "741",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "749988",
+    "after": "749988"
+  },
+  {
+    "id": "742",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "5541352",
+    "after": "5541352"
+  },
+  {
+    "id": "743",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "2.03",
+    "after": "2.03"
+  },
+  {
+    "id": "744",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "1155741",
+    "after": "1155741"
+  },
+  {
+    "id": "745",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "797957",
+    "after": "797957"
+  },
+  {
+    "id": "746",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "1602068",
+    "after": "1602068"
+  },
+  {
+    "id": "747",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "3108513",
+    "after": "3108513"
+  },
+  {
+    "id": "748",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "3894904",
+    "after": "3894904"
+  },
+  {
+    "id": "750",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "118573",
+    "after": "118573"
+  },
+  {
+    "id": "751",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "41322",
+    "after": "41322"
+  },
+  {
+    "id": "752",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "107006",
+    "after": "107006"
+  },
+  {
+    "id": "753",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "111934",
+    "after": "111934"
+  },
+  {
+    "id": "754",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2371",
+    "after": "2371"
+  },
+  {
+    "id": "755",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6.15",
+    "after": "6.15"
+  },
+  {
+    "id": "756",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4106",
+    "after": "4106"
+  },
+  {
+    "id": "757",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6000",
+    "after": "6000"
+  },
+  {
+    "id": "758",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "59280",
+    "after": "59280"
+  },
+  {
+    "id": "760",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "14557",
+    "after": "14557"
+  },
+  {
+    "id": "761",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "18434",
+    "after": "18434"
+  },
+  {
+    "id": "762",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "-7756",
+    "after": "-7756"
+  },
+  {
+    "id": "763",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "-27819",
+    "after": "-27819"
+  },
+  {
+    "id": "764",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "9860",
+    "after": "9860"
+  },
+  {
+    "id": "765",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "20522",
+    "after": "20522"
+  },
+  {
+    "id": "766",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "1188",
+    "after": "1188"
+  },
+  {
+    "id": "767",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "1642",
+    "after": "1642"
+  },
+  {
+    "id": "768",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "23765",
+    "after": "-3789"
+  },
+  {
+    "id": "769",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "181210",
+    "after": "181210"
+  },
+  {
+    "id": "770",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "181210",
+    "after": "181210"
+  },
+  {
+    "id": "771",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "158311",
+    "after": "158311"
+  },
+  {
+    "id": "772",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2474",
+    "after": "2474"
+  },
+  {
+    "id": "773",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "295351",
+    "after": "295351"
+  },
+  {
+    "id": "774",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "37505",
+    "after": "37505"
+  },
+  {
+    "id": "775",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "293627",
+    "after": "293627"
+  },
+  {
+    "id": "776",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "99536",
+    "after": "99536"
+  },
+  {
+    "id": "777",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "13839",
+    "after": "13839"
+  },
+  {
+    "id": "778",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2017",
+    "after": "2017"
+  },
+  {
+    "id": "780",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "CBSE",
+    "after": "CBSE"
+  },
+  {
+    "id": "781",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "65",
+    "after": "65"
+  },
+  {
+    "id": "782",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Sports facility is not available for this class",
+    "after": "Sports facility is not available for this class"
+  },
+  {
+    "id": "783",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "45",
+    "after": "45"
+  },
+  {
+    "id": "784",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "82",
+    "after": "82"
+  },
+  {
+    "id": "785",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Sports facility is available for this class",
+    "after": "Sports facility is available for this class"
+  },
+  {
+    "id": "786",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "105",
+    "after": "105"
+  },
+  {
+    "id": "787",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "165",
+    "after": "165"
+  },
+  {
+    "id": "788",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "XYZ Public School, XII",
+    "after": "XYZ Public School, XII"
+  },
+  {
+    "id": "790",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "after": "表1-2 分部分项工程量清单及计价表（号清单）"
+  },
+  {
+    "id": "791",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "第 7 页 共 10 页",
+    "after": "第 7 页 共 10 页"
+  },
+  {
+    "id": "792",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "现浇构件钢筋",
+    "after": "现浇构件钢筋"
+  },
+  {
+    "id": "793",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2.238",
+    "after": "2.238"
+  },
+  {
+    "id": "794",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "塑料管",
+    "after": "塑料管"
+  },
+  {
+    "id": "795",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "82809",
+    "after": "82809"
+  },
+  {
+    "id": "796",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "12786",
+    "after": "12786"
+  },
+  {
+    "id": "797",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "16196.00",
+    "after": "16196.00"
+  },
+  {
+    "id": "798",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "污水",
+    "after": "污水"
+  },
+  {
+    "id": "800",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "35184",
+    "after": "35184"
+  },
+  {
+    "id": "801",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2",
+    "after": "2"
+  },
+  {
+    "id": "802",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "0.26",
+    "after": "0.26"
+  },
+  {
+    "id": "803",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "20",
+    "after": "20"
+  },
+  {
+    "id": "804",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "63",
+    "after": "63"
+  },
+  {
+    "id": "805",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "81714",
+    "after": "81714"
+  },
+  {
+    "id": "806",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "201",
+    "after": "201"
+  },
+  {
+    "id": "807",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "25636",
+    "after": "25636"
+  },
+  {
+    "id": "808",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Breast pathology",
+    "after": "Breast pathology"
+  },
+  {
+    "id": "810",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Formosa",
+    "after": "Formosa"
+  },
+  {
+    "id": "811",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4535.26",
+    "after": "4535.26"
+  },
+  {
+    "id": "812",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "250.0",
+    "after": "250.0"
+  },
+  {
+    "id": "813",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "LG Chem.",
+    "after": "LG Chem."
+  },
+  {
+    "id": "814",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "95.91",
+    "after": "95.91"
+  },
+  {
+    "id": "815",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "April 25, 2017",
+    "after": "April 25, 2017"
+  },
+  {
+    "id": "816",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4899.30",
+    "after": "4899.30"
+  },
+  {
+    "id": "817",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Stearalkonium Chloride",
+    "after": "Stearalkonium Chloride"
+  },
+  {
+    "id": "818",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "205",
+    "after": "205"
+  },
+  {
+    "id": "820",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Warning",
+    "after": "Warning"
+  },
+  {
+    "id": "821",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "244.97",
+    "after": "244.97"
+  },
+  {
+    "id": "822",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "61.67",
+    "after": "61.67"
+  },
+  {
+    "id": "823",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Warning",
+    "after": "Warning"
+  },
+  {
+    "id": "824",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "11026.43",
+    "after": "11026.43"
+  },
+  {
+    "id": "825",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Risk",
+    "after": "Risk"
+  },
+  {
+    "id": "826",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "36.49",
+    "after": "36.49"
+  },
+  {
+    "id": "827",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "33761.56",
+    "after": "33761.56"
+  },
+  {
+    "id": "828",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "DowDuPont",
+    "after": "DowDuPont"
+  },
+  {
+    "id": "830",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Sandeep",
+    "after": "Sandeep"
+  },
+  {
+    "id": "831",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Singh",
+    "after": "Singh"
+  },
+  {
+    "id": "832",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "kambjo@yahoo.com",
+    "after": "kambjo@yahoo.com"
+  },
+  {
+    "id": "833",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "India",
+    "after": "India"
+  },
+  {
+    "id": "834",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Nitin",
+    "after": "Nitin"
+  },
+  {
+    "id": "835",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "343242423432",
+    "after": "343242423432"
+  },
+  {
+    "id": "836",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Sandeep Singh",
+    "after": "Sandeep Singh"
+  },
+  {
+    "id": "837",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "11",
+    "after": "11"
+  },
+  {
+    "id": "838",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "example@gmail.com",
+    "after": "example@gmail.com"
+  },
+  {
+    "id": "840",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.91",
+    "after": "0.91"
+  },
+  {
+    "id": "841",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.86",
+    "after": "0.86"
+  },
+  {
+    "id": "842",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.28",
+    "after": "0.28"
+  },
+  {
+    "id": "843",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.87",
+    "after": "0.87"
+  },
+  {
+    "id": "844",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.18",
+    "after": "0.18"
+  },
+  {
+    "id": "845",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.87",
+    "after": "0.87"
+  },
+  {
+    "id": "846",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.76",
+    "after": "0.76"
+  },
+  {
+    "id": "847",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Orange",
+    "after": "Orange"
+  },
+  {
+    "id": "848",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "0.73",
+    "after": "0.73"
+  },
+  {
+    "id": "850",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Oceania",
+    "after": "Oceania"
+  },
+  {
+    "id": "851",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Melbourne",
+    "after": "Melbourne"
+  },
+  {
+    "id": "852",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Australia",
+    "after": "Australia"
+  },
+  {
+    "id": "853",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "22 November",
+    "after": "22 November"
+  },
+  {
+    "id": "854",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Sydney",
+    "after": "Sydney"
+  },
+  {
+    "id": "855",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1 October",
+    "after": "1 October"
+  },
+  {
+    "id": "856",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "2",
+    "after": "2"
+  },
+  {
+    "id": "857",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "44",
+    "after": "44"
+  },
+  {
+    "id": "858",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "27",
+    "after": "27"
+  },
+  {
+    "id": "859",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "4",
+    "after": "4"
+  },
+  {
+    "id": "860",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "1",
+    "after": "1"
+  },
+  {
+    "id": "861",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "862",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"9\",\"10\"]",
+    "after": "[\"9\",\"10\"]"
+  },
+  {
+    "id": "863",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "18",
+    "after": "18"
+  },
+  {
+    "id": "864",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "8",
+    "after": "8"
+  },
+  {
+    "id": "865",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "13",
+    "after": "13"
+  },
+  {
+    "id": "866",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "19",
+    "after": "19"
+  },
+  {
+    "id": "867",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "33",
+    "after": "33"
+  },
+  {
+    "id": "868",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "[\"1\",\"4\",\"5\",\"6\",\"7\",\"11\",\"12\",\"13\",\"17\",\"18\"]",
+    "after": "[\"1\",\"4\",\"5\",\"6\",\"7\",\"11\",\"12\",\"13\",\"17\",\"18\"]"
+  },
+  {
+    "id": "870",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "ColumnSpan=\"2\"",
+    "after": "ColumnSpan=\"2\""
+  },
+  {
+    "id": "871",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "RowSpan=\"5\"",
+    "after": "RowSpan=\"5\""
+  },
+  {
+    "id": "872",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "RowSpan=\"5\"",
+    "after": "RowSpan=\"5\""
+  },
+  {
+    "id": "873",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Row 7",
+    "after": "Row 7"
+  },
+  {
+    "id": "874",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "Row 8",
+    "after": "Row 8"
+  },
+  {
+    "id": "875",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "9",
+    "after": "9"
+  },
+  {
+    "id": "876",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "877",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  },
+  {
+    "id": "878",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3",
+    "after": "3"
+  },
+  {
+    "id": "880",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "34",
+    "after": "34"
+  },
+  {
+    "id": "881",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "9",
+    "after": "9"
+  },
+  {
+    "id": "882",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "6",
+    "after": "6"
+  },
+  {
+    "id": "883",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "35",
+    "after": "35"
+  },
+  {
+    "id": "884",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "85.4",
+    "after": "85.4"
+  },
+  {
+    "id": "885",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "85.0",
+    "after": "85.0"
+  },
+  {
+    "id": "886",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "84",
+    "after": "84"
+  },
+  {
+    "id": "887",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "69",
+    "after": "69"
+  },
+  {
+    "id": "888",
+    "status": "failed",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "20.9%",
+    "after": "20.9%"
+  },
+  {
+    "id": "890",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "Debash Mukherjee",
+    "after": "Debajit Mukherjee"
+  },
+  {
+    "id": "891",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "16000000",
+    "after": "16000000"
+  },
+  {
+    "id": "892",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "500000",
+    "after": "500000"
+  },
+  {
+    "id": "893",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "6.75",
+    "after": "32"
+  },
+  {
+    "id": "894",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "-1108907",
+    "after": "-1108907"
+  },
+  {
+    "id": "895",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "79%",
+    "after": "84%"
+  },
+  {
+    "id": "896",
+    "status": "abstained",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "20250000",
+    "after": "20250000"
+  },
+  {
+    "id": "897",
+    "status": "abstained",
+    "source": "baseline_fallback",
+    "changed": false,
+    "before": "3150574",
+    "after": "3150574"
+  },
+  {
+    "id": "898",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "Yes",
+    "after": "是"
+  },
+  {
+    "id": "900",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "XXX",
+    "after": "XXX"
+  },
+  {
+    "id": "901",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "Summary",
+    "after": "Summary"
+  },
+  {
+    "id": "902",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "The following records relate to first pass",
+    "after": "Note: The following records relate to first pass"
+  },
+  {
+    "id": "903",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "NNN, NNN1, NNN2, NNNNNNN2, XYZDDD, SOURCE, TARGET",
+    "after": "NNN, NNN1, NNN2, NNNNNN2, XYZDDD, SOURCE, TARGET"
+  },
+  {
+    "id": "904",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "REDS,XXX,NNN,LLL,LLLL",
+    "after": "REDS, XXX, NNN, LLL, LLLL"
+  },
+  {
+    "id": "905",
+    "status": "ok",
+    "source": "new",
+    "changed": true,
+    "before": "[\"basic structure\",\"local structure\"]",
+    "after": "[\"basic structure\",\"local structure perturbations\"]"
+  },
+  {
+    "id": "906",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "7",
+    "after": "7"
+  },
+  {
+    "id": "907",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "5",
+    "after": "5"
+  },
+  {
+    "id": "908",
+    "status": "ok",
+    "source": "new",
+    "changed": false,
+    "before": "是",
+    "after": "是"
+  }
+]

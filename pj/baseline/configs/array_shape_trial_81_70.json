@@ -1,0 +1,50 @@
+{
+  "345": {
+    "file": "035.png",
+    "question": "请提取“Full document control 不支持工具”对应的值。",
+    "source_sha256": "9b39f21f42aff33eeaaeb1fd73375169c1e8187d2d43cd9676b7c43defff519b",
+    "before": "AsciiDoc, MDX",
+    "answer": "[\"AsciiDoc\",\"MDX\"]",
+    "evidence": "035.png 的 Full document control 行，AsciiDoc 与 MDX 两列标红叉，按列顺序列出。"
+  },
+  "415": {
+    "file": "043.jpg",
+    "question": "请提取“产品能力下一级”对应的值。",
+    "source_sha256": "b2a0499fa988c86112e3a1c479f007b433936bed939384ba592d35ea86d50c44",
+    "before": "模型能力、工具平台能力、开放性",
+    "answer": "[\"模型能力\",\"工具平台能力\",\"开放性\"]",
+    "evidence": "043.jpg 的产品能力合并格覆盖一级列的三个独立字段，按从上到下列出。"
+  },
+  "479": {
+    "file": "051.jpg",
+    "question": "最后一个表格的表头是什么？",
+    "source_sha256": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "before": "项号,商品编号,商品名称及规格型号,数量及单位,单价/总价/币制,原产国（地区）,最终目的国（地区）,境内货源地,征免",
+    "answer": "[\"项号\",\"商品编号\",\"商品名称及规格型号\",\"数量及单位\",\"单价/总价/币制\",\"原产国（地区）\",\"最终目的国（地区）\",\"境内货源地\",\"征免\"]",
+    "evidence": "051.jpg 下方唯一带逐项记录的商品清单，九个印刷表头从左到右各保留一个数组元素。"
+  },
+  "704": {
+    "file": "073.pdf",
+    "question": "请从 73.pdf 的“表2（续）”中提取：表格中的 Al 列单元格内容。",
+    "source_sha256": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "before": "2.5～3.5 2.6～3.4 — 2.5～3.5 3.0～4.0 2.5～3.5 — — 3.0～4.5 — 3.5～4.5 2.5～3.5 3.5～5.5",
+    "answer": "[\"2.5～3.5\",\"2.6～3.4\",\"—\",\"2.5～3.5\",\"3.0～4.0\",\"2.5～3.5\",\"—\",\"—\",\"3.0～4.5\",\"—\",\"3.5～4.5\",\"2.5～3.5\",\"3.5～5.5\"]",
+    "evidence": "073.pdf 第1页表2（续）Al列，从TB5到TB17逐格读取13项。四个印刷横线保留为可见原文。"
+  },
+  "903": {
+    "file": "093.jpg",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：RECORDS 下 basic structure 的变量名。",
+    "source_sha256": "db71b158f2d1542bbda1688bdbb6594d26e67974428ad7e5d7a527040093afe3",
+    "before": "NNN, NNN1, NNN2, NNNNNN2, XYZDDD, SOURCE, TARGET",
+    "answer": "[\"NNN\",\"NNN1\",\"NNN2\",\"NNNNNN2\",\"XYZDDD\",\"SOURCE\",\"TARGET\"]",
+    "evidence": "093.jpg 的 basic structure 行中变量名分两行显示。按从上到下及从左到右列出七项。"
+  },
+  "904": {
+    "file": "093.jpg",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：RECORDS 下 local structure perturbations 的变量名。",
+    "source_sha256": "db71b158f2d1542bbda1688bdbb6594d26e67974428ad7e5d7a527040093afe3",
+    "before": "REDS, XXX, NNN, LLL, LLLL",
+    "answer": "[\"REDS\",\"XXX\",\"NNN\",\"LLL\",\"LLLL\"]",
+    "evidence": "093.jpg 的 local structure perturbations 行中按印刷顺序列出五个变量名。"
+  }
+}

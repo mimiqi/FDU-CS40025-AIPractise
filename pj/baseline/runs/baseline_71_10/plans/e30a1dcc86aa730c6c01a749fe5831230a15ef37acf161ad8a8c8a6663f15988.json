@@ -1,0 +1,20 @@
+{
+  "row_count": 7,
+  "col_count": 4,
+  "header_rows": 3,
+  "row_labels": [
+    "XXX | Summary",
+    "| Description | Variable Names(units)",
+    "Note: The following records relate to first pass",
+    "RECORDS | basic structure | NNN, NNN1, NNN2, NNNNNNN2, XYZDDD,SOURCE, TARGET",
+    "",
+    "| local structure | REDS, XXX, NNN, LLL, LLLL",
+    "| perturbations |"
+  ],
+  "column_labels": [
+    "记录类型 (Records Type)",
+    "分隔符/辅助列 (Separator/Helper Column)",
+    "描述 (Description)",
+    "变量名及单位 (Variable Names(units))"
+  ]
+}

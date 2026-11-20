@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "650",
+    "q02": "651",
+    "q03": "652",
+    "q04": "653",
+    "q05": "654",
+    "q06": "655",
+    "q07": "656",
+    "q08": "657",
+    "q09": "658"
+  },
+  "response": {
+    "id": "chatcmpl-5a0c5a99-1ce8-9269-9594-26c672faaa8f",
+    "object": "chat.completion",
+    "created": 1795087395,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\"key\":\"q01\",\"answer\":81.6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 2, TABLEFORMERLARGE inter row, Before Perturb test column\"}},\n  {\"key\":\"q02\",\"answer\":71.2,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 2, TAPASBASE row, After Perturb test column\"}},\n  {\"key\":\"q03\",\"answer\":92.3,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 2, Eisenschlos et al. (2020) row, Before Perturb testsimple column\"}},\n  {\"key\":\"q04\",\"answer\":52.6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 3, TABLEFORMERLARGE inter-sqa row, test column\"}},\n  {\"key\":\"q05\",\"answer\":49.9,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 3, TAPASLARGE inter-sqa row, dev column\"}},\n  {\"key\":\"q06\",\"answer\":73.1,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 2, TABLEFORMERBASE inter row, Before Perturb testcomplex column\"}},\n  {\"key\":\"q07\",\"answer\":1.4,\"calculations\":[{\"index\":null,\"expression\":\"80.6-79.2\",\"decimals\":1,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Table 2, TAPASLARGE inter: Before Perturb test=80.6, After Perturb test=79.2\"}},\n  {\"key\":\"q08\",\"answer\":\"TABLEFORMERLARGE inter-sqa\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 3, test column max=52.6 for TABLEFORMERLARGE inter-sqa\"}},\n  {\"key\":\"q09\",\"answer\":17.4,\"calculations\":[{\"index\":null,\"expression\":\"93.3-75.9\",\"decimals\":1,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Table 2, TABLEFORMERLARGE inter: After testsimple=93.3, After testcomplex=75.9\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6426,
+      "total_tokens": 6943,
+      "completion_tokens": 517,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 3104,
+        "text_tokens": 3322
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

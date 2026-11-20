@@ -1,0 +1,43 @@
+{
+  "row_count": 28,
+  "col_count": 6,
+  "header_rows": 1,
+  "row_labels": [
+    "Benchmark (Metric) | # Shots | DeepSeek-V3.2 Base | DeepSeek-V4-Flash Base | DeepSeek-V4-Pro Base",
+    "Architecture | - | MoE | MoE | MoE",
+    "# Activated Params | - | 37B | 13B | 49B",
+    "# Total Params | - | 671B | 284B | 1.6T",
+    "World Knowl. | AGIEval (EM) | 0-shot | 80.1 | 82.6 | 83.1",
+    "World Knowl. | MMLU (EM) | 5-shot | 87.8 | 88.7 | 90.1",
+    "World Knowl. | MMLU-Redux (EM) | 5-shot | 87.5 | 89.4 | 90.8",
+    "World Knowl. | MMLU-Pro (EM) | 5-shot | 65.5 | 68.3 | 73.5",
+    "World Knowl. | MMLU (EM) | 5-shot | 87.9 | 88.8 | 90.3",
+    "World Knowl. | C-Eval (EM) | 5-shot | 90.4 | 92.1 | 93.1",
+    "World Knowl. | CMMLU (EM) | 5-shot | 88.9 | 90.4 | 90.8",
+    "World Knowl. | MultiLoKo (EM) | 5-shot | 38.7 | 42.2 | 51.1",
+    "World Knowl. | Simple-QA verified (EM) | 25-shot | 28.3 | 30.1 | 55.2",
+    "World Knowl. | SuperGPQA (EM) | 5-shot | 45.0 | 46.5 | 53.9",
+    "World Knowl. | FACTS Parametric (EM) | 25-shot | 27.1 | 33.9 | 62.6",
+    "World Knowl. | TriviaQA (EM) | 5-shot | 83.3 | 82.8 | 85.6",
+    "Lang. & Reas. | BBH (EM) | 3-shot | 87.6 | 86.9 | 87.5",
+    "Lang. & Reas. | DROP (F1) | 1-shot | 88.2 | 88.6 | 88.7",
+    "Lang. & Reas. | HellaSwag (EM) | 0-shot | 86.4 | 85.7 | 88.0",
+    "Lang. & Reas. | WinoGrande (EM) | 0-shot | 78.9 | 79.5 | 81.5",
+    "Lang. & Reas. | CLUEWSC (EM) | 5-shot | 83.5 | 82.2 | 85.2",
+    "Code & Math | BigCodeBench (Pass@1) | 3-shot | 63.9 | 56.8 | 59.2",
+    "Code & Math | HumanEval (Pass@1) | 0-shot | 62.8 | 69.5 | 76.8",
+    "Code & Math | GSM8K (EM) | 8-shot | 91.1 | 90.8 | 92.6",
+    "Code & Math | MATH (EM) | 4-shot | 60.5 | 57.4 | 64.5",
+    "Code & Math | MGSM (EM) | 8-shot | 81.3 | 85.7 | 84.4",
+    "Code & Math | CMath (EM) | 3-shot | 92.6 | 93.6 | 90.9",
+    "Long Context | LongBench-V2 (EM) | 1-shot | 40.2 | 44.7 | 51.5"
+  ],
+  "column_labels": [
+    "类别/分组标签",
+    "基准测试名称及指标",
+    "Few-shot 数量",
+    "DeepSeek-V3.2 Base 得分",
+    "DeepSeek-V4-Flash Base 得分",
+    "DeepSeek-V4-Pro Base 得分"
+  ]
+}

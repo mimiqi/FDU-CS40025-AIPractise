@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "199",
+    "q02": "200",
+    "q03": "201",
+    "q04": "202",
+    "q05": "203",
+    "q06": "204",
+    "q07": "205",
+    "q08": "206",
+    "q09": "207",
+    "q10": "208"
+  },
+  "response": {
+    "id": "chatcmpl-bfdf35ff-4cef-91a3-8584-db92d7312d46",
+    "object": "chat.completion",
+    "created": 1795087152,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"表头为Material、C%、Si%，无独立主标题\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"英文\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"表头Material、C%、Si%及内容ASTM标准均为英文\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": 3,\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"三列：Material、C%、Si%\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"Material\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最左列表头Material\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"Si%\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最右列表头Si%\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"≤0.3\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"ASTM A216-16 WCB行C%列红色单元≤0.3\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"≤0.6\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"ASTM A216-16 WCB行Si%列红色单元≤0.6\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"≤0.08\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"ASTM A182-16 F316行C%列红色单元≤0.08\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": \"0.38-0.48\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"ASTM A193-16 B7M行C%列红色单元0.38-0.48\"\n    }\n  },\n  {\n    \"key\": \"q10\",\n    \"answer\": [\n      \"0.260\",\n      \"0.450\",\n      8,\n      16\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"2HM行Si%=0.260、C%=0.450；红色限制单元4行×2=8，绿色数值单元8行×2=16\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4171,
+      "total_tokens": 4961,
+      "completion_tokens": 790,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 914,
+        "text_tokens": 3257
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

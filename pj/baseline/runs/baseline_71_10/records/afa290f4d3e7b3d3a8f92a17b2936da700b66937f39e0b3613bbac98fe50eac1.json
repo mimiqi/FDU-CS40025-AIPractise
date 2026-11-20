@@ -1,0 +1,14 @@
+{
+  "id": "779",
+  "question_type": "structure",
+  "fingerprint": "afa290f4d3e7b3d3a8f92a17b2936da700b66937f39e0b3613bbac98fe50eac1",
+  "cached": false,
+  "answer": "{\"row_count\":10,\"col_count\":5,\"cells\":[{\"text\":\"SCHOOL\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"BOARD\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"CLASSES\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":3},{\"text\":\"ABC Public School\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"CBSE\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"CLASS\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"STRENGTH\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"SPORTS\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 12.578,
+  "attempts": 4,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

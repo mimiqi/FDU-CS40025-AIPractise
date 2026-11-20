@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-e4b61cae-09c4-9493-a443-01751818c511",
+  "object": "chat.completion",
+  "created": 1794972889,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\": {\"row_count\": 9, \"col_count\": 6, \"header_rows\": 1, \"row_labels\": [\"A\", \"B\", \"C\", \"D\", \"E\", \"F\"], \"column_labels\": [\"Row 1\", \"Row 2\", \"Row 3\", \"Row 4\", \"Row 5\", \"Row 6\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 626,
+    "completion_tokens": 82,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 211,
+      "text_tokens": 333
+    },
+    "completion_tokens_details": {
+      "text_tokens": 82
+    }
+  },
+  "_pipeline_stage": "plan"
+}

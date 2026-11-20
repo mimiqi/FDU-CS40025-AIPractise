@@ -1,0 +1,114 @@
+{
+  "format": "image-ocr-boxes-v1",
+  "source_sha256": "db71b158f2d1542bbda1688bdbb6594d26e67974428ad7e5d7a527040093afe3",
+  "versions": {
+    "rapidocr-onnxruntime": "1.4.4",
+    "onnxruntime": "1.32.0",
+    "opencv-python": "5.1.0.95",
+    "Pillow": "12.3.0"
+  },
+  "preprocessing": "exif-white-lanczos-2x-long-side1800-score080",
+  "pages": [
+    {
+      "page": 1,
+      "boxes": [
+        [
+          103,
+          134,
+          143,
+          182,
+          "XXX",
+          0.984
+        ],
+        [
+          662,
+          134,
+          749,
+          188,
+          "Summary",
+          0.997
+        ],
+        [
+          423,
+          275,
+          563,
+          325,
+          "Description",
+          0.998
+        ],
+        [
+          632,
+          275,
+          891,
+          323,
+          "VariableNames(units)",
+          0.961
+        ],
+        [
+          65,
+          413,
+          663,
+          470,
+          "Note: The following records relate to first pass",
+          0.957
+        ],
+        [
+          405,
+          556,
+          602,
+          608,
+          "basicstructure",
+          0.997
+        ],
+        [
+          616,
+          558,
+          891,
+          608,
+          "NNN,NNN1,NNN2,NNNNNN2",
+          0.957
+        ],
+        [
+          618,
+          628,
+          886,
+          678,
+          "XYZDDD,SOURCE,TARGET",
+          0.969
+        ],
+        [
+          115,
+          699,
+          203,
+          745,
+          "RECORDS",
+          0.995
+        ],
+        [
+          405,
+          768,
+          602,
+          822,
+          "|local structure",
+          0.936
+        ],
+        [
+          614,
+          770,
+          885,
+          820,
+          "REDS,XXX,NNN,LLL,LLLL",
+          0.936
+        ],
+        [
+          406,
+          836,
+          575,
+          892,
+          "perturbations",
+          0.998
+        ]
+      ]
+    }
+  ]
+}

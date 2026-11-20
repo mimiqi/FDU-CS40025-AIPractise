@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "900",
+    "q02": "901",
+    "q03": "902",
+    "q04": "903",
+    "q05": "904",
+    "q06": "905",
+    "q07": "906",
+    "q08": "907",
+    "q09": "908"
+  },
+  "response": {
+    "id": "chatcmpl-48f643ec-6ae0-9044-92db-aa50ac806779",
+    "object": "chat.completion",
+    "created": 1795087520,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":\"XXX\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"左上角标题 XXX\"}},{\"key\":\"q02\",\"answer\":\"Summary\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"右上角标题 Summary\"}},{\"key\":\"q03\",\"answer\":\"Note: The following records relate to first pass\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"说明文字 Note: The following records relate to first pass\"}},{\"key\":\"q04\",\"answer\":\"NNN, NNN1, NNN2, NNNNNN2, XYZDDD, SOURCE, TARGET\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"basic structure 变量名 NNN, NNN1, NNN2, NNNNNN2, XYZDDD, SOURCE, TARGET\"}},{\"key\":\"q05\",\"answer\":\"REDS, XXX, NNN, LLL, LLLL\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"local structure perturbations 变量名 REDS, XXX, NNN, LLL, LLLL\"}},{\"key\":\"q06\",\"answer\":[\"basic structure\",\"local structure perturbations\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"中间列 Description basic structure, local structure perturbations\"}},{\"key\":\"q07\",\"answer\":7,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"basic structure 变量个数 7\"}},{\"key\":\"q08\",\"answer\":5,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"local structure perturbations 变量个数 5\"}},{\"key\":\"q09\",\"answer\":\"是\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表格使用 ASCII 线框\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2332,
+      "total_tokens": 2707,
+      "completion_tokens": 375,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 202,
+        "text_tokens": 2130
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

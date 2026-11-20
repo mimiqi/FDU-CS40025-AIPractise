@@ -1,0 +1,30 @@
+{
+  "108": {
+    "file": "011.jpg",
+    "question": "请按表中顺序列出以下字段的答案：授课语言/Language of Instruction、开课院系/School、先修课程/Prerequisite、授课教师/Teacher。",
+    "source_sha256": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "answer": "[\"双语/全英文Chinese or English\",\"生命科学技术学院School of Life Sciences and Biotechnology\",\"概率统计Probability and Statistics\",\"韦朝春\"]",
+    "evidence": "课程大纲中授课语言、开课院系、先修课程和授课教师四行。放大原图复核四项，中英文接缝有字库替代符，答案连接可读中英文文字。"
+  },
+  "301": {
+    "file": "031.png",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "source_sha256": "551a00e2b6607c305012ac3889d5dbb3d0c8f300be9fe9c2987f8671d327028f",
+    "answer": "4",
+    "evidence": "成绩表六条队伍记录有图标、队名、Nota 和 Notas por Extenso 四条固定数据列。Agremiação 表头覆盖图标和队名两列。"
+  },
+  "489": {
+    "file": "052.jpg",
+    "question": "两种机器的名称及型号是什么？",
+    "source_sha256": "4dc5ea620d7ee114a8962a2d47d658d8768dad86dacc7efa6a8de5a5e53a7c72",
+    "answer": "[\"注塑机MA3200ⅡS/1700\",\"注塑机MA860/260G\"]",
+    "evidence": "报关单逐项商品明细区前两行的商品名称及规格型号原文。第一行是注塑机MA3200ⅡS/1700，第二行是注塑机MA860/260G。罗马数字 Ⅱ 按扫描原文照录。"
+  },
+  "580": {
+    "file": "061.pdf",
+    "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Business Writing 的 Subtotal 行。",
+    "source_sha256": "6d49335e03a4fcc5f301e3dd7e9dea0cc540fc7490d99813430eea95f59ed2aa",
+    "answer": "[\"Subtotal (小计)\",\"1349\",\"879\",\"436\",\"34\",\"65.16\",\"32.32\",\"2.52\"]",
+    "evidence": "第 1 页 Table 12 的 Business Writing 中，第一个横线框小计行左起印有 Subtotal (小计)，随后是 1349、879、436、34、65.16、32.32、2.52。879+436+34=1349。按题干要求取整行的可见单元格，包含小计行标签。"
+  }
+}

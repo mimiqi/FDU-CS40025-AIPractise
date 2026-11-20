@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-2933c266-25ed-97ce-995b-8ae2ab247acf",
+  "object": "chat.completion",
+  "created": 1794982173,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[\n{\"text\":\"Category\", \"row\":0, \"col\":0, \"rowspan\":2, \"colspan\":1},\n{\"text\":\"Subcategory\", \"row\":0, \"col\":1, \"rowspan\":2, \"colspan\":1},\n{\"text\":\"#\", \"row\":0, \"col\":2, \"rowspan\":2, \"colspan\":1},\n{\"text\":\"Internal Evaluation (内部综合评估)\", \"row\":0, \"col\":3, \"rowspan\":1, \"colspan\":6},\n{\"text\":\"DS win\", \"row\":1, \"col\":3, \"rowspan\":1, \"colspan\":1},\n{\"text\":\"Gem win\", \"row\":1, \"col\":4, \"rowspan\":1, \"colspan\":1},\n{\"text\":\"Tie\", \"row\":1, \"col\":5, \"rowspan\":1, \"colspan\":1},\n{\"text\":\"DS%\", \"row\":1, \"col\":6, \"rowspan\":1, \"colspan\":1},\n{\"text\":\"Gem%\", \"row\":1, \"col\":7, \"rowspan\":1, \"colspan\":1},\n{\"text\":\"Tie%\", \"row\":1, \"col\":8, \"rowspan\":1, \"colspan\":1}\n]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5065,
+    "total_tokens": 5363,
+    "completion_tokens": 298,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 3104,
+      "text_tokens": 1961
+    },
+    "completion_tokens_details": {
+      "text_tokens": 298
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

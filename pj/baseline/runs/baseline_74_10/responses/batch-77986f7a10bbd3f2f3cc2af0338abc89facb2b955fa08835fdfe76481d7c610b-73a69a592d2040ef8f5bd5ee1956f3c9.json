@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "379",
+    "q02": "380",
+    "q03": "381",
+    "q04": "382",
+    "q05": "383",
+    "q06": "384",
+    "q07": "385",
+    "q08": "386",
+    "q09": "387",
+    "q10": "388"
+  },
+  "response": {
+    "id": "chatcmpl-d14e4c4b-bff8-9e2f-93d9-1b93add0326f",
+    "object": "chat.completion",
+    "created": 1795087248,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"key\":\"q01\",\"answer\":\"否\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Income $20-40K: 0.1019; $40-60K: 0.0841; $60-80K: 0.0999; $80K+: 0.1065 — not monotonically decreasing\"}},\n{\"key\":\"q02\",\"answer\":\"英语\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"表头 Variable, Category, Coefficient, Bootstrap SE 及行标签均为英文\"}},\n{\"key\":\"q03\",\"answer\":6,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Variable | Category | Coefficient | Bootstrap SE* | Coefficient | Bootstrap SE*\"}},\n{\"key\":\"q04\",\"answer\":\"Variable\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最左列表头 Variable，坐标 [4,42,69,76]\"}},\n{\"key\":\"q05\",\"answer\":\"Bootstrap SE*\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"最右列表头 Bootstrap SE*，坐标 [843,86,947,119]\"}},\n{\"key\":\"q06\",\"answer\":\"-0.0014\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Age / Years 行，EQ-5D Coefficient 列：-0.0014\"}},\n{\"key\":\"q07\",\"answer\":0.0170,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Gender / Female versus male 行，EQ-5D Coefficient 列：0.0170\"}},\n{\"key\":\"q08\",\"answer\":0.0999,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Income: $60 to 80 K 行，EQ-5D Coefficient 列：0.0999\"}},\n{\"key\":\"q09\",\"answer\":\"$80K+\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Income $80K and + 系数 0.1065，高于 $20-40K(0.1019)、$40-60K(0.0841)、$60-80K(0.0999)\"}},\n{\"key\":\"q10\",\"answer\":[\"0.1028\",\"0.0877\"],\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Multiple R-squared EQ-5D列: 0.1028；Adjusted R-squared EQ-5D列: 0.0877\"}}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4629,
+      "total_tokens": 5252,
+      "completion_tokens": 623,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 162,
+        "text_tokens": 4467
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-f38c35ab-1521-90dd-8430-bcf30b967b5c",
+  "object": "chat.completion",
+  "created": 1794972648,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":21,\"col_count\":14,\"cells\":[{\"text\":\"Subcategory (文体)\",\"row\":0,\"col\":0,\"rowspan\":2,\"colspan\":1},{\"text\":\"#\",\"row\":0,\"col\":1,\"rowspan\":2,\"colspan\":1},{\"text\":\"Instruction Following(指令遵循)\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":6},{\"text\":\"Writing Quality (写作质量)\",\"row\":0,\"col\":8,\"rowspan\":1,\"colspan\":6},{\"text\":\"DS\",\"row\":1,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Gem\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Tie\",\"row\":1,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"DS%\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Gem%\",\"row\":1,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Tie%\",\"row\":1,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"DS\",\"row\":1,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"Gem\",\"row\":1,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"Tie\",\"row\":1,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"DS%\",\"row\":1,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"Gem%\",\"row\":1,\"col\":12,\"rowspan\":1,\"colspan\":1},{\"text\":\"Tie%\",\"row\":1,\"col\":13,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5014,
+    "total_tokens": 5410,
+    "completion_tokens": 396,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 1910
+    },
+    "completion_tokens_details": {
+      "text_tokens": 396
+    }
+  },
+  "_pipeline_stage": "cells"
+}

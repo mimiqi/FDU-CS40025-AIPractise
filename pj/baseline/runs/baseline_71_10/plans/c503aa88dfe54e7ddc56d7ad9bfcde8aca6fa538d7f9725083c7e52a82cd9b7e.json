@@ -1,0 +1,24 @@
+{
+  "row_count": 9,
+  "col_count": 6,
+  "header_rows": 1,
+  "row_labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "Row 1",
+    "Row 2",
+    "Row 3"
+  ],
+  "column_labels": [
+    "Column A",
+    "Column B",
+    "Column C",
+    "Column D",
+    "Column E",
+    "Column F"
+  ]
+}

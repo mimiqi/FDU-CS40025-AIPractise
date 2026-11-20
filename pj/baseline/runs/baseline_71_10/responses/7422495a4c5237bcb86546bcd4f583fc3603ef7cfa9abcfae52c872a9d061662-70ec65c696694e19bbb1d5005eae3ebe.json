@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-76a67a65-bc6b-9415-8818-d1ac65535530",
+  "object": "chat.completion",
+  "created": 1794972827,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":28,\"col_count\":4,\"header_rows\":2,\"row_labels\":[\"表头行1：Year Ended December 31,\",\"表头行2：2015, 2016, 2017\",\"Net product sales\",\"Net service sales\",\"Total net sales\",\"Operating expenses:\",\"Cost of sales\",\"Fulfillment\",\"Marketing\",\"Technology and content\",\"General and administrative\",\"Other operating expense, net\",\"Total operating expenses\",\"Operating income\",\"Interest income\",\"Interest expense\",\"Other income (expense), net\",\"Total non-operating income (expense)\",\"Income before income taxes\",\"Provision for income taxes\",\"Equity-method investment activity, net of tax\",\"Net income\",\"Basic earnings per share\",\"Diluted earnings per share\",\"Weighted-average shares used in computation of earnings per share:\",\"Basic\",\"Diluted\"],\"column_labels\":[\"项目/科目名称\",\"2015年数据\",\"2016年数据\",\"2017年数据\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1435,
+    "total_tokens": 1646,
+    "completion_tokens": 211,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "image_tokens": 842,
+      "text_tokens": 593
+    },
+    "completion_tokens_details": {
+      "text_tokens": 211
+    }
+  },
+  "_pipeline_stage": "plan"
+}

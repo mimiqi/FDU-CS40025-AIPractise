@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-2b3f899a-49d0-9f8c-b3dd-a946fd5d10ab",
+  "object": "chat.completion",
+  "created": 1794972661,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\n\"answer\": {\n\"row_count\": 10,\n\"col_count\": 7,\n\"cells\": [\n{\"text\": \"Catchment\", \"row\": 0, \"col\": 0, \"rowspan\": 2, \"colspan\": 1},\n{\"text\": \"Year\", \"row\": 0, \"col\": 1, \"rowspan\": 2, \"colspan\": 1},\n{\"text\": \"Rainfall (mm)\", \"row\": 0, \"col\": 2, \"rowspan\": 2, \"colspan\": 1},\n{\"text\": \"Total flow reduction (%)\", \"row\": 0, \"col\": 3, \"rowspan\": 2, \"colspan\": 1},\n{\"text\": \"Low flow reduction (%)\", \"row\": 0, \"col\": 4, \"rowspan\": 2, \"colspan\": 1},\n{\"text\": \"Estimated from Fig. 4\", \"row\": 0, \"col\": 5, \"rowspan\": 1, \"colspan\": 2},\n{\"text\": \"Total flow reduction (%)\", \"row\": 1, \"col\": 5, \"rowspan\": 1, \"colspan\": 1},\n{\"text\": \"Low flow reduction (%)\", \"row\": 1, \"col\": 6, \"rowspan\": 1, \"colspan\": 1}\n]\n}\n}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3264,
+    "total_tokens": 3584,
+    "completion_tokens": 320,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 2438,
+      "text_tokens": 826
+    },
+    "completion_tokens_details": {
+      "text_tokens": 320
+    }
+  },
+  "_pipeline_stage": "cells"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "549",
+  "question_type": "structure",
+  "fingerprint": "6df507c07dfa22f308930af5129d2a2735e18c8c3c2a2f831db2aa7d60e1fd5c",
+  "cached": false,
+  "answer": "{\"row_count\":28,\"col_count\":6,\"cells\":[{\"text\":\"\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Benchmark (Metric)\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"# Shots\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"DeepSeek-V3.2 Base\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"DeepSeek-V4-Flash Base\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"DeepSeek-V4-Pro Base\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1}]}",
+  "status": "ok",
+  "seconds": 20.578,
+  "attempts": 3,
+  "model_returned": "qwen3.8-flash",
+  "generation_mode": "structure_planned",
+  "structure_prompt_sha256": "80eb9d8027b38bbd11f5cea6b5421bb83294f3f0818455c2cf14307fb1b61a53",
+  "scope_validation": "passed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-9894f43c-edd9-9407-b60d-6274bedc495d",
+  "object": "chat.completion",
+  "created": 1794972684,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":28,\"col_count\":10,\"cells\":[{\"text\":\"\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"2022A\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"2023A\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"2024E\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"2025E\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"2026E\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"2023H1\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"2023H2\",\"row\":0,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"2024H1\",\"row\":0,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"2024H2\",\"row\":0,\"col\":9,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5135,
+    "total_tokens": 5412,
+    "completion_tokens": 277,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3104,
+      "text_tokens": 2031
+    },
+    "completion_tokens_details": {
+      "text_tokens": 277
+    }
+  },
+  "_pipeline_stage": "cells"
+}

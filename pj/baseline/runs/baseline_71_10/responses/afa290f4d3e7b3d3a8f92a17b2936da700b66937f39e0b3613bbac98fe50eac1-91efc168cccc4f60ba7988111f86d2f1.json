@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-6e2c4db6-1529-9424-847d-479c5e1a1bf8",
+  "object": "chat.completion",
+  "created": 1794972830,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"plan\":{\"row_count\":10,\"col_count\":5,\"header_rows\":2,\"row_labels\":[\"SCHOOL | BOARD | CLASSES (跨3列)\",\"ABC Public School | CBSE | CLASS | STRENGTH | SPORTS\",\"(同上，跨行) | (同上，跨行) | XI | 65 | Sports facility is not available for this class\",\"(同上，跨行) | (同上，跨行) | XII | 40 | Sports facility is not available for this class\",\"XYZ Public School | CBSE | CLASS | STRENGTH | SPORTS\",\"(同上，跨行) | (同上，跨行) | X | 45 | Sports facility is available for this class\",\"(同上，跨行) | (同上，跨行) | XI | 38 | Sports facility is available for this class\",\"(同上，跨行) | (同上，跨行) | XII | 82 | Sports facility is available for this class\"],\"column_labels\":[\"学校名称\",\"考试局\",\"班级\",\"人数\",\"体育设施情况\"]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1024,
+    "total_tokens": 1251,
+    "completion_tokens": 227,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 682,
+      "text_tokens": 342
+    },
+    "completion_tokens_details": {
+      "text_tokens": 227
+    }
+  },
+  "_pipeline_stage": "plan"
+}

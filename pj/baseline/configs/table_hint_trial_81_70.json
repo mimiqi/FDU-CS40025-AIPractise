@@ -1,0 +1,20 @@
+{
+  "111": {
+    "file": "012.jpg",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Co-Scholastic Achievement",
+    "source_sha256": "f68c2952013ea88d8ca3489648552db7fbace9ea8df28241fc63f0a7d70fdb60",
+    "before": "11",
+    "answer": "3",
+    "evidence": "提示与第109题识别出的页顶（B）Co-Scholastic Achievement标题一致。该表下方首个框位于x=72到566、y=123到307，四条贯穿的竖线在x=72、95、420、566，分成序号、事项、证明要求三列。11列为下方另有标题的TGT课程成绩表。"
+  },
+  "122": {
+    "file": "013.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Air conditioner specification",
+    "source_sha256": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "before": "Item No",
+    "answer": "Component & Specification",
+    "evidence": "空调规格框首行y=135到161，左侧x=77到646合并表头为Component & Specification，右侧x=646到831为Notes，与第123题对应。Item No在边框之上的商品信息条。"
+  }
+}

@@ -1,0 +1,733 @@
+{
+  "submission_sha256": "64269f19c469d1cfd6df29c128ba2a03b01eb82703490733a26f7f46d3d4ee3c",
+  "questions_checked": 88,
+  "by_check": {
+    "explicit_structure_range": 6,
+    "explicit_array_slots": 49,
+    "submitted_header_prefix": 32,
+    "source_outline": 1
+  },
+  "statuses": {
+    "covered": 88
+  },
+  "flagged_ids": [],
+  "api_requests": 0,
+  "report": "D:\\text\\06_人工智能前沿探索\\pj\\baseline\\runs\\offline\\answer_scope_audit_64269f19c469_5bc1ac6a0641.json",
+  "structure_review_sha256": "5bc1ac6a0641df57c48d36a5f7b9d05736046f05a64f8070305b8689e8f3168c",
+  "checks": [
+    {
+      "id": "1",
+      "file": "001.pdf",
+      "question": "恢复一下 第一行 和 前3列的表格结构",
+      "kind": "explicit_structure_range",
+      "status": "covered"
+    },
+    {
+      "id": "25",
+      "file": "006.pdf",
+      "question": "应收账款表，恢复一下 第一行 和 前1列的表格结构",
+      "kind": "explicit_structure_range",
+      "status": "covered"
+    },
+    {
+      "id": "32",
+      "file": "006.pdf",
+      "question": "坏账表中，恢复前2行和第一列的表格结构",
+      "kind": "explicit_structure_range",
+      "status": "covered"
+    },
+    {
+      "id": "43",
+      "file": "006.pdf",
+      "question": "单项计提坏账准备表，恢复前两行和第一列",
+      "kind": "explicit_structure_range",
+      "status": "covered"
+    },
+    {
+      "id": "51",
+      "file": "007.pdf",
+      "question": "恢复固定资产情况表的第一行，第一列表结构。",
+      "kind": "explicit_structure_range",
+      "status": "covered"
+    },
+    {
+      "id": "108",
+      "file": "011.jpg",
+      "question": "请按表中顺序列出以下字段的答案：授课语言/Language of Instruction、开课院系/School、先修课程/Prerequisite、授课教师/Teacher。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "118",
+      "file": "012.jpg",
+      "question": "请按表中顺序列出以下字段的答案：数学表的阶段数、科学表包含科目、社会科学表包含科目、是否多级表头。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "128",
+      "file": "013.jpg",
+      "question": "请按表中顺序列出以下字段的答案：电源、过滤网、室内机颜色、保修。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "138",
+      "file": "014.jpg",
+      "question": "请按表中顺序列出以下字段的答案：直缝纫机送料机构、直缝纫机针距、直缝纫机保修、之字形缝纫机最大速度。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "148",
+      "file": "015.jpg",
+      "question": "请按表中顺序列出以下字段的答案：电风扇颜色、表格所在页码、圆形线圈表包含规格区、电风扇表包含 Specifications 区。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "158",
+      "file": "016.jpg",
+      "question": "请按表中顺序列出以下字段的答案：Leads Set 数量单位、第一页脚注格式、Photoelectric 是否带红字标题、Leads Set 是否含图片/示意表。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "168",
+      "file": "017.jpg",
+      "question": "请按表中顺序列出以下字段的答案：District 2 第二名学校、District 1 第一名分数、District 2 第一名分数、页脚。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "178",
+      "file": "018.jpg",
+      "question": "请按表中顺序列出以下字段的答案：标黄服务、标蓝分组、表格页码、文件主题。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "188",
+      "file": "019.jpg",
+      "question": "请按表中顺序列出以下字段的答案：1.3 表第一个 gaminių pogrupis、1.3 表第一个水流值、主要单位、表格数量。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "198",
+      "file": "020.png",
+      "question": "请按表中顺序列出以下字段的答案：2011-12 Average staffing level、2012-13 Average staffing level、列单位、年度列数。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "208",
+      "file": "021.jpg",
+      "question": "请按表中顺序列出以下字段的答案：BTM Si%、2HM C%、红色限制单元数量、绿色数值单元数量。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "218",
+      "file": "022.png",
+      "question": "请按表中顺序列出以下字段的答案：2011-12 Cash and cash equivalents、2012-13 Receivables、2014-15 Employee provisions、估算年度列数。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "228",
+      "file": "023.png",
+      "question": "请按表中顺序列出以下字段的答案：Total Malaria visit non-user、Total Non-malaria visit non-user、Total Malaria prevalence、Area 数量。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "238",
+      "file": "024.png",
+      "question": "请按表中顺序列出以下字段的答案：Never serviced residential inland、Don’t know/refused residential total、Frequency once every two years residential inland、表格主分区数量。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "242",
+      "file": "025.png",
+      "question": "提取“Twice times a year”一行的全部数据，并按照“住宅 Inland、住宅 Mild、住宅 Total、商业 Inland、商业 Mild、商业 Total”的顺序返回。",
+      "kind": "explicit_array_slots",
+      "expected": 6,
+      "observed": 6,
+      "status": "covered"
+    },
+    {
+      "id": "258",
+      "file": "026.png",
+      "question": "请按表中顺序列出以下字段的答案：Total 4Q2017、Total YTD、Wrong Patient YTD、Procedure Not Followed YTD。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "268",
+      "file": "027.webp",
+      "question": "请按表中顺序列出以下字段的答案：GLM-OCR TEDs_TEST、GLM-OCR Nanonts-KIE、GLM-OCR Handwritten-Forms、突出显示模型。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "278",
+      "file": "028.jpg",
+      "question": "请按表中顺序列出以下字段的答案：星期三第一二节、星期五第九十节、午休行文本、每周列数。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "288",
+      "file": "029.png",
+      "question": "请按表中顺序列出以下字段的答案：Fransk nivå 3 endelig valg、Spansk 1+2 endelig valg、Tysk 1+2* endelig valg、最高 endelig valg 科目。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "298",
+      "file": "030.png",
+      "question": "请按表中顺序列出以下字段的答案：第五条日期、第六条日期、第八条日期、法律依据列名。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "308",
+      "file": "031.png",
+      "question": "请按表中顺序列出以下字段的答案：Borboleta Transgênero nota、满分队伍数量、最高分、最低分。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "318",
+      "file": "032.jpg",
+      "question": "请按表中顺序列出以下字段的答案：最低分、最低分姓名、计应10班分数、记录人数。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "328",
+      "file": "033.jpg",
+      "question": "请按表中顺序列出以下字段的答案：共有宗地面积、房屋建筑面积、使用期限、表格方向。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "338",
+      "file": "034.png",
+      "question": "请按表中顺序列出以下字段的答案：手机、电子邮件、入职公司、职级。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "348",
+      "file": "035.png",
+      "question": "请按表中顺序列出以下字段的答案：MDX Book/article export、Quarkdown Targets、AsciiDoc Targets、MDX Targets。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "358",
+      "file": "036.jpg",
+      "question": "请按表中顺序列出以下字段的答案：是否横向拍摄、是否含金额列、是否含订单号字段、是否含明细行。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "368",
+      "file": "037.jpg",
+      "question": "请按表中顺序列出以下字段的答案：周三第三节、周四第六节、上午节数、下午节数。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "378",
+      "file": "038.png",
+      "question": "请按表中顺序列出以下字段的答案：HCMRM total pore volume、HCMRM average particle size、编码列名、设计因素数量。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "388",
+      "file": "039.png",
+      "question": "请按表中顺序列出以下字段的答案：Multiple R-squared、Adjusted R-squared。",
+      "kind": "explicit_array_slots",
+      "expected": 2,
+      "observed": 2,
+      "status": "covered"
+    },
+    {
+      "id": "398",
+      "file": "040.png",
+      "question": "请按表中顺序列出以下字段的答案：Current smoker control percent、Current smoker case percent、Age mean control、Age mean case。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "408",
+      "file": "041.png",
+      "question": "请按表中顺序列出以下字段的答案：Elderly total peak pressure C、分组数量、面罩类别数量、指标区块数量。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "418",
+      "file": "043.jpg",
+      "question": "请按表中顺序列出以下字段的答案：工具平台能力二级之一、开发性二级说明之二、应用广度二级说明。",
+      "kind": "explicit_array_slots",
+      "expected": 3,
+      "observed": 3,
+      "status": "covered"
+    },
+    {
+      "id": "428",
+      "file": "044.jpg",
+      "question": "请按表中顺序列出以下字段的答案：中标价、工期、项目经理、合同签订时间。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "438",
+      "file": "045.jpg",
+      "question": "请按表中顺序列出以下字段的答案：PubTabNet VAST TEDS、PubTabNet TSRFormer S-TEDS、训练数据集类型之一、表中分组数量。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "448",
+      "file": "046.jpg",
+      "question": "请按表中顺序列出以下字段的答案：Driver contact number、Car reason、License plate number、Driver name。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "458",
+      "file": "047.jpg",
+      "question": "请按表中顺序列出以下字段的答案：学历、毕业院校、联系电话、求职意向。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "468",
+      "file": "048.jpg",
+      "question": "请按表中顺序列出以下字段的答案：流动资产合计期末余额、流动资产合计年初余额、固定资产期末余额、在建工程期末余额。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "478",
+      "file": "049.jpg",
+      "question": "请按表中顺序列出以下字段的答案：洗涤建议、尺码 XL 衣长、尺码 M 胸围、XL 适合身高。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "488",
+      "file": "051.jpg",
+      "question": "请按表中顺序列出以下字段的答案：是否含税率列、是否含日期字段、是否含签章栏。",
+      "kind": "explicit_array_slots",
+      "expected": 3,
+      "observed": 3,
+      "status": "covered"
+    },
+    {
+      "id": "498",
+      "file": "052.jpg",
+      "question": "请按表中顺序列出以下字段的答案：是否含单价列、是否含金额列、是否含多行明细、是否横向拍摄。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "508",
+      "file": "053.jpg",
+      "question": "请按表中顺序列出以下字段的答案：Sodium、Total Carbohydrate、Sugars、Protein。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "518",
+      "file": "054.jpg",
+      "question": "请按表中顺序列出以下字段的答案：Carbohydrates 125g、Proteins 100g、Proteins 125g、Salt 100g。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "528",
+      "file": "055.jpg",
+      "question": "请按表中顺序列出以下字段的答案：最低活动价、最高活动价、备注中是否含退换规则、表格下方说明条数。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "538",
+      "file": "056.png",
+      "question": "请按表中顺序列出以下字段的答案：是否包含自由调整、是否包含评审记录、是否包含复盘、最后时间段。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "548",
+      "file": "057.jpg",
+      "question": "请按表中顺序列出以下字段的答案：台积电人均奖金2025、SK海力士人均奖金2026E、三星电子人均奖金2026E、公司数量。",
+      "kind": "explicit_array_slots",
+      "expected": 4,
+      "observed": 4,
+      "status": "covered"
+    },
+    {
+      "id": "549",
+      "file": "058.pdf",
+      "question": "请恢复 58.pdf 中“Table 1 DeepSeek 基座模型对比”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "550",
+      "file": "058.pdf",
+      "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：Architecture 行三个模型的值。",
+      "kind": "explicit_array_slots",
+      "expected": 3,
+      "observed": 3,
+      "status": "covered"
+    },
+    {
+      "id": "552",
+      "file": "058.pdf",
+      "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：AGIEval (EM) 的三列分数。",
+      "kind": "explicit_array_slots",
+      "expected": 3,
+      "observed": 3,
+      "status": "covered"
+    },
+    {
+      "id": "554",
+      "file": "058.pdf",
+      "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：HumanEval (Pass@1) 的三列分数。",
+      "kind": "explicit_array_slots",
+      "expected": 3,
+      "observed": 3,
+      "status": "covered"
+    },
+    {
+      "id": "559",
+      "file": "059.pdf",
+      "question": "请恢复 59.pdf 中“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "560",
+      "file": "059.pdf",
+      "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：SimpleQA-Verified (Pass@1) 六个模型分数。",
+      "kind": "explicit_array_slots",
+      "expected": 6,
+      "observed": 6,
+      "status": "covered"
+    },
+    {
+      "id": "569",
+      "file": "060.pdf",
+      "question": "请恢复 60.pdf 中“Table 9”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "579",
+      "file": "061.pdf",
+      "question": "请恢复 61.pdf 中“Table 12 中文功能写作评估”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "589",
+      "file": "062.pdf",
+      "question": "请恢复 62.pdf 中“Table 13 中文创意写作评估”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "599",
+      "file": "063.pdf",
+      "question": "请恢复 63.pdf 中“Table 1 catchment site characteristics”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "609",
+      "file": "064.pdf",
+      "question": "请恢复 64.pdf 中“Table 5”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "619",
+      "file": "065.pdf",
+      "question": "请恢复 65.pdf 中“盈利预测和财务指标”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "629",
+      "file": "066.pdf",
+      "question": "请恢复 66.pdf 中“图7 盈利预测假设拆分表”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "639",
+      "file": "067.pdf",
+      "question": "请恢复 67.pdf 中“关键财务与估值指标”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "649",
+      "file": "068.pdf",
+      "question": "请恢复 68.pdf 中“第一张表”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "659",
+      "file": "069.pdf",
+      "question": "请恢复 69.pdf 中“Table 1 SQA perturbation results”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "669",
+      "file": "070.pdf",
+      "question": "请恢复 70.pdf 中“Table II real-time stereo matching methods”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "679",
+      "file": "071.pdf",
+      "question": "请恢复 71.pdf 中“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "689",
+      "file": "072.pdf",
+      "question": "请恢复 72.pdf 中“表1（续）和表2 β型和近β型钛合金牌号及化学成分”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "699",
+      "file": "073.pdf",
+      "question": "请恢复 73.pdf 中“表2（续）”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "709",
+      "file": "074.jpg",
+      "question": "请恢复 74.jpg 中“A complex table invoice”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "719",
+      "file": "075.jpg",
+      "question": "请恢复 75.jpg 中“Pro Forma Capitalization Table”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "729",
+      "file": "076.jpg",
+      "question": "请恢复 76.jpg 中“Simple Income Statement”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "739",
+      "file": "077.pdf",
+      "question": "请恢复 77.pdf 中“Monster Beverage consolidated financial statements”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "749",
+      "file": "078.png",
+      "question": "请恢复 78.png 中“Amazon consolidated statements of operations”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "759",
+      "file": "079.png",
+      "question": "请恢复 79.png 中“Amazon consolidated statements of cash flows”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "779",
+      "file": "081.png",
+      "question": "请恢复 81.png 中“School board classes table”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "789",
+      "file": "082.png",
+      "question": "请恢复 82.png 中“表1-2 分部分项工程量清单及计价表（号清单）”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "799",
+      "file": "083.png",
+      "question": "请恢复 83.png 中“The Error Rate on Different Forms”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "809",
+      "file": "084.png",
+      "question": "请恢复 84.png 中“Catalog of chemicals”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "819",
+      "file": "085.png",
+      "question": "请恢复 85.png 中“Production and distribution”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "829",
+      "file": "086.png",
+      "question": "请恢复 86.png 中“entry field value table”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "839",
+      "file": "087.png",
+      "question": "请恢复 87.png 中“Classification Results Heatmap”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "849",
+      "file": "088.png",
+      "question": "请恢复 88.png 中“Games by Continent”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "869",
+      "file": "090.png",
+      "question": "请恢复 90.png 中的整个表格。",
+      "kind": "explicit_structure_range",
+      "status": "covered"
+    },
+    {
+      "id": "879",
+      "file": "091.png",
+      "question": "请恢复 91.png 中“Actual vs Predicted confusion/percent table”的表头行结构。",
+      "kind": "source_outline",
+      "status": "covered"
+    },
+    {
+      "id": "889",
+      "file": "092.jpg",
+      "question": "请恢复 92.jpg 中“Funnel management plan conversion rates”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    },
+    {
+      "id": "899",
+      "file": "093.jpg",
+      "question": "请恢复 93.jpg 中“ASCII Summary records table”的表头行结构。",
+      "kind": "submitted_header_prefix",
+      "status": "covered"
+    }
+  ]
+}

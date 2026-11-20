@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "660",
+    "q02": "661",
+    "q03": "662",
+    "q04": "663",
+    "q05": "664",
+    "q06": "665",
+    "q07": "666",
+    "q08": "667",
+    "q09": "668"
+  },
+  "response": {
+    "id": "chatcmpl-2fd982e8-9397-934a-86df-8164e1ab05a8",
+    "object": "chat.completion",
+    "created": 1795087399,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":61.1,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 1, TAPASBASE row, Before Perturb ALL column: 61.1\"}},{\"key\":\"q02\",\"answer\":66.7,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 1, TABLEFORMERBASE row, After Perturb ALL column: 66.7\"}},{\"key\":\"q03\",\"answer\":\"15.1%\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 1, TAPASLARGE row, VP column: 15.1%\"}},{\"key\":\"q04\",\"answer\":75.9,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 1, TABLEFORMERLARGE inter row, Before Perturb ALLd column: 75.9\"}},{\"key\":\"q05\",\"answer\":61.0,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 1, TAPASBASE inter row, After Perturb ALL column: 61.0\"}},{\"key\":\"q06\",\"answer\":\"0.1%\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 1, TABLEFORMERBASE inter row, VP column: 0.1%\"}},{\"key\":\"q07\",\"answer\":6.3,\"calculations\":[{\"index\":null,\"expression\":\"66.8-60.5\",\"decimals\":1,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Table 1, TAPASLARGE row, Before ALL=66.8, After ALL=60.5\"}},{\"key\":\"q08\",\"answer\":\"TAPASLARGE\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Table 1, VP column max value 15.1% belongs to TAPASLARGE\"}},{\"key\":\"q09\",\"answer\":0.1,\"calculations\":[{\"index\":null,\"expression\":\"72.4-72.3\",\"decimals\":1,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Table 1, TABLEFORMERLARGE inter row, Before ALL=72.4, After ALL=72.3\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5872,
+      "total_tokens": 6377,
+      "completion_tokens": 505,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 3104,
+        "text_tokens": 2768
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

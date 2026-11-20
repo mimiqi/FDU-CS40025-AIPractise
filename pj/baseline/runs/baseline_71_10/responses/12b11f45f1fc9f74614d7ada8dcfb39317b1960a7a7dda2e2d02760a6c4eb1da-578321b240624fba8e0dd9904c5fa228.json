@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-b65b4290-a805-9020-ad83-9144d5d555af",
+  "object": "chat.completion",
+  "created": 1794972883,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"row_count\":6,\"col_count\":13,\"cells\":[{\"text\":\"Fruit\",\"row\":0,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data1-Precision\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data1-Recall\",\"row\":0,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data1-F1\",\"row\":0,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data2-Orig-Precision\",\"row\":0,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data2-Orig-Recall\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data2-Orig-F1\",\"row\":0,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data2-Exp3-Precision\",\"row\":0,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data2-Exp3-Recall\",\"row\":0,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data2-Exp3-F1\",\"row\":0,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data2-Exp4-Precision\",\"row\":0,\"col\":10,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data2-Exp4-Recall\",\"row\":0,\"col\":11,\"rowspan\":1,\"colspan\":1},{\"text\":\"Data2-Exp4-F1\",\"row\":0,\"col\":12,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3850,
+    "total_tokens": 4222,
+    "completion_tokens": 372,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 3377,
+      "text_tokens": 473
+    },
+    "completion_tokens_details": {
+      "text_tokens": 372
+    }
+  },
+  "_pipeline_stage": "cells"
+}

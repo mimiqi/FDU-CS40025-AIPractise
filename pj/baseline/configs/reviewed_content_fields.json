@@ -1,0 +1,23 @@
+{
+  "528": {
+    "file": "055.jpg",
+    "question": "请按表中顺序列出以下字段的答案：最低活动价、最高活动价、备注中是否含退换规则、表格下方说明条数。",
+    "source_sha256": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+    "answer": "[\"399\",\"79999\",\"是\",3]",
+    "evidence": "按整列活动价核对。加机械硬盘1000G行的活动价为399，套餐H行的79999为最高。表下有注1至注3，注2包含质量问题免费换新规则。"
+  },
+  "542": {
+    "file": "057.jpg",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "source_sha256": "152fcd6e6ba3bae663ea83beb313428287ca05904ec9d3545266ba5137233f27",
+    "answer": "CEO总薪酬",
+    "evidence": "公司和年份为左侧行标签，未印列名。数据区域从左到右的具名列为CEO总薪酬、人均工资、人均奖金。澎湃·美数课是出版标识。"
+  },
+  "725": {
+    "file": "075.jpg",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Total 行 Round 2 Shares。",
+    "source_sha256": "17b1fbbe6b59043ab97825e560a689ab3c5419e643c276c2e94bcb04076212f5",
+    "answer": "888889",
+    "evidence": "最下方加粗的 Total 行与 Round 2 下 Shares 子列交叉值为888889。同列222222属于上方 Total Round 2 行。"
+  }
+}

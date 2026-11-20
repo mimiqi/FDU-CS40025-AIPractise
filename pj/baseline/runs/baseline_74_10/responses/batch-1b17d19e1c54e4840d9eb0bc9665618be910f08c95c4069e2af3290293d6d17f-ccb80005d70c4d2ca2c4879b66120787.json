@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "319",
+    "q02": "320",
+    "q03": "321",
+    "q04": "322",
+    "q05": "323",
+    "q06": "324",
+    "q07": "325",
+    "q08": "326",
+    "q09": "327",
+    "q10": "328"
+  },
+  "response": {
+    "id": "chatcmpl-fae7e87f-75fe-9622-b64d-d4e041b2790a",
+    "object": "chat.completion",
+    "created": 1795087216,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n  {\n    \"key\": \"q01\",\n    \"answer\": \"116.03\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"面积行：房屋建筑面积116.03㎡\"\n    }\n  },\n  {\n    \"key\": \"q02\",\n    \"answer\": \"中文\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"表头及内容均为简体中文\"\n    }\n  },\n  {\n    \"key\": \"q03\",\n    \"answer\": \"2\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"左侧字段名列与右侧值列，共2列\"\n    }\n  },\n  {\n    \"key\": \"q04\",\n    \"answer\": \"权利人\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最左列第一行字段名：权利人\"\n    }\n  },\n  {\n    \"key\": \"q05\",\n    \"answer\": \"权利其他状况\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"最下侧行字段名：权利其他状况\"\n    }\n  },\n  {\n    \"key\": \"q06\",\n    \"answer\": \"共同共有\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"共有情况对应值：共同共有\"\n    }\n  },\n  {\n    \"key\": \"q07\",\n    \"answer\": \"国有建设用地使用权/房屋所有权\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"权利类型对应值：国有建设用地使用权/房屋所有权\"\n    }\n  },\n  {\n    \"key\": \"q08\",\n    \"answer\": \"出让/商品房\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"权利性质对应值：出让/商品房\"\n    }\n  },\n  {\n    \"key\": \"q09\",\n    \"answer\": \"城镇住宅用地/成套住宅\",\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"用途对应值：城镇住宅用地/成套住宅\"\n    }\n  },\n  {\n    \"key\": \"q10\",\n    \"answer\": [\n      \"46768.6㎡\",\n      \"116.03㎡\",\n      \"2077年08月31日止\",\n      \"纵向\"\n    ],\n    \"calculations\": [],\n    \"evidence\": {\n      \"page\": 1,\n      \"anchor\": \"面积行：共有宗地面积46768.6㎡/房屋建筑面积116.03㎡；使用期限行：2077年08月31日止；表格为纵向排列\"\n    }\n  }\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2839,
+      "total_tokens": 3597,
+      "completion_tokens": 758,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 611,
+        "text_tokens": 2228
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

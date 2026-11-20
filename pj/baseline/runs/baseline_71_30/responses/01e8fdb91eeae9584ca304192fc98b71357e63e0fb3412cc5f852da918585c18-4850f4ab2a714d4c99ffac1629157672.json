@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-73dd17ea-5168-957a-a954-03612d28026f",
+  "object": "chat.completion",
+  "created": 1794982192,
+  "model": "qwen3.8-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "reasoning_content": "",
+        "content": "{\"answer\":{\"cells\":[{\"text\":\"Common Stock\",\"row\":0,\"col\":1,\"rowspan\":1,\"colspan\":4},{\"text\":\"Investor Rounds\",\"row\":0,\"col\":5,\"rowspan\":1,\"colspan\":3},{\"text\":\"Exit\",\"row\":0,\"col\":8,\"rowspan\":2,\"colspan\":2},{\"text\":\"\",\"row\":1,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Founders' Shares\",\"row\":1,\"col\":1,\"rowspan\":1,\"colspan\":2},{\"text\":\"Stock Options\",\"row\":1,\"col\":3,\"rowspan\":1,\"colspan\":2},{\"text\":\"Round 1\",\"row\":1,\"col\":5,\"rowspan\":1,\"colspan\":2},{\"text\":\"Round 2\",\"row\":1,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"$20,000,000 Multiple\",\"row\":1,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"\",\"row\":2,\"col\":0,\"rowspan\":1,\"colspan\":1},{\"text\":\"Shares\",\"row\":2,\"col\":1,\"rowspan\":1,\"colspan\":1},{\"text\":\"%\",\"row\":2,\"col\":2,\"rowspan\":1,\"colspan\":1},{\"text\":\"Shares\",\"row\":2,\"col\":3,\"rowspan\":1,\"colspan\":1},{\"text\":\"%\",\"row\":2,\"col\":4,\"rowspan\":1,\"colspan\":1},{\"text\":\"$\",\"row\":2,\"col\":5,\"rowspan\":1,\"colspan\":1},{\"text\":\"Shares\",\"row\":2,\"col\":6,\"rowspan\":1,\"colspan\":1},{\"text\":\"%\",\"row\":2,\"col\":7,\"rowspan\":1,\"colspan\":1},{\"text\":\"$\",\"row\":2,\"col\":8,\"rowspan\":1,\"colspan\":1},{\"text\":\"Shares\",\"row\":2,\"col\":9,\"rowspan\":1,\"colspan\":1},{\"text\":\"%\",\"row\":2,\"col\":10,\"rowspan\":1,\"colspan\":1}]}}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2029,
+    "total_tokens": 2495,
+    "completion_tokens": 466,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 842,
+      "text_tokens": 1187
+    },
+    "completion_tokens_details": {
+      "text_tokens": 466
+    }
+  },
+  "_pipeline_stage": "cells_v2"
+}

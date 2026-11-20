@@ -1,0 +1,42 @@
+{
+  "requested_keys": {
+    "q01": "730",
+    "q02": "731",
+    "q03": "732",
+    "q04": "733",
+    "q05": "734",
+    "q06": "735",
+    "q07": "736",
+    "q08": "737",
+    "q09": "738"
+  },
+  "response": {
+    "id": "chatcmpl-d242b68c-968f-926c-abde-d03510d72ad9",
+    "object": "chat.completion",
+    "created": 1795087435,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "{\"answers\":[{\"key\":\"q01\",\"answer\":900,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Revenue: (+) Online Courses: Year 1 = $900\"}},{\"key\":\"q02\",\"answer\":100,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Revenue: (+) Resume/CV Editing and Coaching: Year 1 = 100\"}},{\"key\":\"q03\",\"answer\":1000,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total Revenue: Year 1 = 1,000\"}},{\"key\":\"q04\",\"answer\":-100,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Total Cost of Goods Sold (COGS): Year 1 = (100)\"}},{\"key\":\"q05\",\"answer\":200,\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Operating Income: Year 1 = 200\"}},{\"key\":\"q06\",\"answer\":\"15.0%\",\"calculations\":[],\"evidence\":{\"page\":1,\"anchor\":\"Net Income Margin: Year 1 = 15.0%\"}},{\"key\":\"q07\",\"answer\":900,\"calculations\":[{\"index\":null,\"expression\":\"1000-100\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Total Revenue=1,000; Total COGS=(100); Total Gross Profit=900\"}},{\"key\":\"q08\",\"answer\":700,\"calculations\":[{\"index\":null,\"expression\":\"300+250+150\",\"decimals\":null,\"suffix\":\"\"}],\"evidence\":{\"page\":1,\"anchor\":\"Sales & Marketing=(300), Research & Development=(250), General & Administrative=(150); Total Operating Expenses=(700)\"}},{\"key\":\"q09\",\"answer\":\"15.0%\",\"calculations\":[{\"index\":null,\"expression\":\"150/1000*100\",\"decimals\":1,\"suffix\":\"%\"}],\"evidence\":{\"page\":1,\"anchor\":\"Net Income=150; Total Revenue=1,000; Net Income Margin=15.0%\"}}]}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4718,
+      "total_tokens": 5218,
+      "completion_tokens": 500,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 1410,
+        "text_tokens": 3308
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

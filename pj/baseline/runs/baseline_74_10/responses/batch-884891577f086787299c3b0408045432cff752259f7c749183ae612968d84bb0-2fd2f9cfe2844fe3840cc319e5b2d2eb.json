@@ -1,0 +1,43 @@
+{
+  "requested_keys": {
+    "q01": "469",
+    "q02": "470",
+    "q03": "471",
+    "q04": "472",
+    "q05": "473",
+    "q06": "474",
+    "q07": "475",
+    "q08": "476",
+    "q09": "477",
+    "q10": "478"
+  },
+  "response": {
+    "id": "chatcmpl-06efcab2-c360-9c50-8794-bddeb36f80cd",
+    "object": "chat.completion",
+    "created": 1795087291,
+    "model": "qwen4-max",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "[\n{\"answers\": [\n{\"key\": \"q01\", \"answer\": \"商品名称\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"第一行左侧单元格\"}},\n{\"key\": \"q02\", \"answer\": \"中文\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"表头及主要内容文字\"}},\n{\"key\": \"q03\", \"answer\": 6, \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"尺码行：尺码、XS、S、M、L、XL共6列\"}},\n{\"key\": \"q04\", \"answer\": \"商品名称\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"最左侧列首行字段名\"}},\n{\"key\": \"q05\", \"answer\": \"产地1\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"最右侧列对应字段名（第二行）\"}},\n{\"key\": \"q06\", \"answer\": \"耐克\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"商品品牌对应值\"}},\n{\"key\": \"q07\", \"answer\": \"聚酯纤维\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"面料对应值\"}},\n{\"key\": \"q08\", \"answer\": \"中国829510-678\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"产地1对应值\"}},\n{\"key\": \"q09\", \"answer\": \"印尼829509-678\", \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"产地2对应值\"}},\n{\"key\": \"q10\", \"answer\": [\"冷水机洗\", \"77\", \"95\", \"175-185\"], \"calculations\": [], \"evidence\": {\"page\": 1, \"anchor\": \"洗涤建议值；XL衣长；M胸围；XL适合身高\"}}\n]}\n]"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3624,
+      "total_tokens": 4110,
+      "completion_tokens": 486,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 402,
+        "text_tokens": 3222
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "baseline_sha256": "738b80e8e7f4d0bab7dc6b7a4893975ca304355d51782bbd296ee4cd83656c69",
+  "archive_runs": [
+    "baseline_70_40",
+    "pdf_native_v1",
+    "review60_control_dev",
+    "review60_crop_dev",
+    "review60_thinking_dev",
+    "candidate_74_10_batch_replay"
+  ],
+  "pool_size": 187,
+  "excluded_scored_scope_ids": [
+    "81",
+    "97",
+    "291",
+    "332",
+    "385",
+    "388",
+    "703",
+    "876"
+  ],
+  "seed": 817362026,
+  "per_source_limit": 3,
+  "source_sha256": {
+    "002.pdf": "eb85f9bfa5695951f24e7a7d6505cc00a9f3ece8dfa97c85d08d2e3d17c75165",
+    "011.jpg": "266c74887d61dd18244e641552969a21dd6515c30e7bcbdba2ec1e4ca8edf043",
+    "013.jpg": "9871ed6ae406d89319902161a95b32b6ab4cb842d4923b9300b3d16cb7380c62",
+    "016.jpg": "aec34aeff427125f45ffb0f5942098011f33308cebacf9e9e45f8121e80ce537",
+    "022.png": "2abba87c76c3564674a18643a75a8437d1caa82565700516fe09458a52265d54",
+    "025.png": "816a1b48af92c9ef17a2d99fda0d742a6f53df8c49cd0ce56cd9e1b7f30bce0c",
+    "032.jpg": "41d1f786352ce884a0f2805800f2007274732f59e9986c91b1f354bebef91508",
+    "033.jpg": "38209aa057232d2bc756bb5e944a380405bf7367bcd7873cfc93c4ed694a2586",
+    "049.jpg": "3714b9bffcf9c5c28705af0134a5f2c5258a8ca72ebf52b6b713f14a35c2e4c1",
+    "051.jpg": "91f68148196c63322555d265613911b7bd22abcf831a6847da2848d37a95f7c8",
+    "055.jpg": "a697ae23d80fdb03d1dc011d5ada266b08870dfa2304e81c4963caef22f806ea",
+    "058.pdf": "e912aa0906e21cc5be7f4f752bf605bc0f2a9cad8566fea37a343bd572c06775",
+    "061.pdf": "6d49335e03a4fcc5f301e3dd7e9dea0cc540fc7490d99813430eea95f59ed2aa",
+    "062.pdf": "c057c53f4b9d73e25132da6704a03e58a1c932d0eb645da6bf3e47c8a631b210",
+    "063.pdf": "8e6caf836c84a37e7ff64dc584367d2ac9bea51b5b47c29be05dc242a61e4114",
+    "073.pdf": "b1d2de8fc9bc4d1553ec31ec3fb52a21f6266b71e5ac5c4b12a3d97a673a6597",
+    "081.png": "6de723d848b6b839ac5bcf523eba7db6b733baf815414749ba1e5d3ecca18b3f",
+    "089.png": "64370d58a370bd71871570a33564b1cea40ecdd66f3c318e564f26f715a7c6f0"
+  },
+  "questions": [
+    {
+      "id": "7",
+      "file": "002.pdf",
+      "question": "列出所有非流动负债的本期金额",
+      "type": "extract",
+      "answer_format": "json_array"
+    },
+    {
+      "id": "8",
+      "file": "002.pdf",
+      "question": "列出所有非流动资产的上期末金额",
+      "type": "extract",
+      "answer_format": "json_array"
+    },
+    {
+      "id": "11",
+      "file": "002.pdf",
+      "question": "非流动资产有几项",
+      "type": "thinking",
+      "answer_format": "number"
+    },
+    {
+      "id": "100",
+      "file": "011.jpg",
+      "question": "该表主要使用哪种语言或语言组合？",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "101",
+      "file": "011.jpg",
+      "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+      "type": "thinking",
+      "answer_format": "number"
+    },
+    {
+      "id": "108",
+      "file": "011.jpg",
+      "question": "请按表中顺序列出以下字段的答案：授课语言/Language of Instruction、开课院系/School、先修课程/Prerequisite、授课教师/Teacher。",
+      "type": "thinking",
+      "answer_format": "json_array"
+    },
+    {
+      "id": "120",
+      "file": "013.jpg",
+      "question": "该表主要使用哪种语言或语言组合？",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "123",
+      "file": "013.jpg",
+      "question": "该表最右侧的表头或字段名是什么？",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "124",
+      "file": "013.jpg",
+      "question": "请提取“设备名称”对应的值。",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "152",
+      "file": "016.jpg",
+      "question": "该表最左侧的表头或字段名是什么？",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "154",
+      "file": "016.jpg",
+      "question": "请提取“可见物品之一”对应的值。",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "156",
+      "file": "016.jpg",
+      "question": "请提取“Leads Set 组成”对应的值。",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "218",
+      "file": "022.png",
+      "question": "请按表中顺序列出以下字段的答案：2011-12 Cash and cash equivalents、2012-13 Receivables、2014-15 Employee provisions、估算年度列数。",
+      "type": "thinking",
+      "answer_format": "json_array"
+    },
+    {
+      "id": "240",
+      "file": "025.png",
+      "question": "住宅客户中，Inland 地区选择“Never”的比例是多少？",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "246",
+      "file": "025.png",
+      "question": "对于“Don’t know/Refused”，住宅客户和小型商业客户的 Total，哪类客户更高？",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "248",
+      "file": "025.png",
+      "question": "在小型商业客户 Total 列中，找出比例低于10%的所有频率选项。",
+      "type": "thinking",
+      "answer_format": "json_array"
+    },
+    {
+      "id": "314",
+      "file": "032.jpg",
+      "question": "请提取“第一名学生”对应的值。",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "328",
+      "file": "033.jpg",
+      "question": "请按表中顺序列出以下字段的答案：共有宗地面积、房屋建筑面积、使用期限、表格方向。",
+      "type": "thinking",
+      "answer_format": "json_array"
+    },
+    {
+      "id": "469",
+      "file": "049.jpg",
+      "question": "该表第一行的标题是什么？",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "477",
+      "file": "049.jpg",
+      "question": "请提取“产地2”对应的值。",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "479",
+      "file": "051.jpg",
+      "question": "最后一个表格的表头是什么？",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "481",
+      "file": "051.jpg",
+      "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+      "type": "extract",
+      "answer_format": "number"
+    },
+    {
+      "id": "482",
+      "file": "051.jpg",
+      "question": "该表最左侧的表头或字段名是什么？",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "521",
+      "file": "055.jpg",
+      "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+      "type": "extract",
+      "answer_format": "number"
+    },
+    {
+      "id": "557",
+      "file": "058.pdf",
+      "question": "请判断 AGIEval (EM) 三个模型中分数最高的模型名称。",
+      "type": "thinking",
+      "answer_format": "string"
+    },
+    {
+      "id": "580",
+      "file": "061.pdf",
+      "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Business Writing 的 Subtotal 行。",
+      "type": "extract",
+      "answer_format": "json_array"
+    },
+    {
+      "id": "598",
+      "file": "062.pdf",
+      "question": "请计算 Fan Fiction 的指令遵循 DS win 与写作质量 DS win 之和。",
+      "type": "thinking",
+      "answer_format": "number"
+    },
+    {
+      "id": "604",
+      "file": "063.pdf",
+      "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Cathedral Peak 3 (SA) 的 Mean annual rainfall (mm)。",
+      "type": "extract",
+      "answer_format": "number"
+    },
+    {
+      "id": "606",
+      "file": "063.pdf",
+      "question": "请计算 Cathedral Peak 2 与 Cathedral Peak 3 的 Mean annual rainfall 之和。",
+      "type": "thinking",
+      "answer_format": "number"
+    },
+    {
+      "id": "607",
+      "file": "063.pdf",
+      "question": "请找出 BFI 最高的 catchment。",
+      "type": "thinking",
+      "answer_format": "string"
+    },
+    {
+      "id": "701",
+      "file": "073.pdf",
+      "question": "请从 73.pdf 的“表2（续）”中TB6的铁含量是多少。",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "702",
+      "file": "073.pdf",
+      "question": "请从 73.pdf 的“表2（续）”中那种合金的杂质含量最多",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "705",
+      "file": "073.pdf",
+      "question": "请从 73.pdf 的““表2（续）”中Mo元素含量大于 0.5 的有多少个?",
+      "type": "extract",
+      "answer_format": "string"
+    },
+    {
+      "id": "788",
+      "file": "081.png",
+      "question": "请找出 Strength 最大的学校和班级。",
+      "type": "thinking",
+      "answer_format": "string"
+    },
+    {
+      "id": "859",
+      "file": "089.png",
+      "question": "请恢复 89.png 中红色的方块一共有多少个？",
+      "type": "thinking",
+      "answer_format": "json"
+    },
+    {
+      "id": "861",
+      "file": "089.png",
+      "question": "请从 89.png 的“colored merged-cell layout”中提取：黄色小块中位于上方的编号。",
+      "type": "extract",
+      "answer_format": "number"
+    }
+  ]
+}

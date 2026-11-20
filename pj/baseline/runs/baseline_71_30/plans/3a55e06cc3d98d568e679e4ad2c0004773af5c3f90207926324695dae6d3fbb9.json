@@ -1,0 +1,36 @@
+{
+  "row_count": 3,
+  "col_count": 24,
+  "header_rows": 3,
+  "row_labels": [
+    "化学成分/名义化学成分",
+    "主要成分杂质不大于其他元素",
+    "合金牌号TiAlSiVMnFeNiCuZrNbMoRuPdSnTaNdFeCHNO单一总和"
+  ],
+  "column_labels": [
+    "合金牌号",
+    "名义化学成分",
+    "Ti",
+    "Al",
+    "Si",
+    "V",
+    "Mn",
+    "Fe",
+    "Ni",
+    "Cu",
+    "Zr",
+    "Nb",
+    "Mo",
+    "Ru",
+    "Pd",
+    "Sn",
+    "Ta",
+    "Nd",
+    "Fe",
+    "C",
+    "N",
+    "H",
+    "O",
+    "其他元素"
+  ]
+}
