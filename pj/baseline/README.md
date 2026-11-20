@@ -2,7 +2,7 @@
 
 基于老师提供的代码，直接读取 `../multimodal_table_recognition/tests.xlsx` 和 `files/`。数据不复制、不改写。上游版本和本地适配范围见 [UPSTREAM.md](UPSTREAM.md)。
 
-换电脑时先读 [PJ 交接说明](../HANDOFF.md)。其中列出随 Git 保存的实评分工作簿、待测候选、数据校验与恢复步骤。下文也保留了过去试验的命令和当时的状态。
+换电脑时先读 [PJ 交接说明](../HANDOFF.md)。其中列出随 Git 保存的实评分工作簿、阶段复核结果、数据校验与恢复步骤。下文也保留了过去试验的命令和当时的状态。
 
 ## 当前状态
 
@@ -12,7 +12,24 @@
 
 目前已知最高为用户反馈的 **81.70** 分。按此前提供的 157 题修订版关联本次反馈，冻结快照位于 `runs/baseline_81_70/`。相对 74.10 分提升 7.60 分。历史快照位于 `runs/baseline_74_10/`，第五轮仍以冻结的 `runs/baseline_71_60/submission.xlsx` 为历史对照。第三轮 PDF 原生文字实验用户反馈 **71.00** 分，较当时 71.30 版本少 0.30 分。重跑 198 题实际改变 24 个答案。
 
-### 下一次测分的原表修订合并版
+### 81.70 分阶段复核
+
+从 `pj/baseline` 运行下列命令。新检出先准备原表复核集，取表范围试验据此避开已选题号。已有选题清单时直接从对应的 `derive` 步骤开始。
+
+```powershell
+.\run.ps1 stage-review prepare
+.\run.ps1 stage-review derive
+.\run.ps1 scope-review prepare
+.\run.ps1 scope-review derive
+```
+
+以上命令在本机生成选题清单和可追溯候选的 JSON。原表复核结合 PDF 网格、横线、OCR 与操作数。取表范围试验先绑定页码、表区与分组，再读取同一范围内的值。两轮试验均按源文件分开开发组与保留组。
+
+`compare-dev` 和 `compare-holdout` 分别读取输出目录中的 `dev.labels.json` 和 `holdout.labels.json`。参考记录按题号索引，含 `page`、`source_sha256`、`evidence` 和 `answer`，无法裁定的记录以 `status: "ambiguous"` 代替答案。保留组报告记录选题、参考和候选的 SHA-256。通过报告里的保留组门槛并批准逐题变更后，`export` 才生成完整工作簿。
+
+取表试验的 `solve-dev` 和 `solve-holdout` 是另行配置百炼后的选项。它们按文档分组，先返回表区、计入项与排除项，再读取候选答案。原始页图随请求用于读表，只有在已有相应数据使用授权时运行。汇总和已实测工作簿见 [PJ 交接说明](../HANDOFF.md#2026-11-20-阶段复核)。
+
+### 四题原表修订对照
 
 `runs/candidate_81_70_source_refined/submission.xlsx` 在三题合并版的基础上修正第 709 题的发票表头地址拼写，原图为 `Northwestershire`。相对冻结的 81.70 分版只修改第 111、122、709、879 题，完整保留其余 904 题。第 111、122 题依据题单提示选定表格，第 879 题依据混淆矩阵的外框校对。平台分数待测。
 

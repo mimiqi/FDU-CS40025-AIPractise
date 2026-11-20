@@ -109,12 +109,18 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description="本地表格识别 baseline")
     parser.add_argument("action", choices=["inspect", "offline", "smoke", "run", "round1", "round2",
                                           "round3", "round3-smoke", "round4", "round5", "round5-compare", "round5-audit", "round5-replay", "round6", "round7", "combine-rounds", "pdf-grid-audit", "pdf-row-audit",
-                                          "review-prepare", "review-score", "structure-check", "structure-source-recover", "image-ocr-prepare", "image-grid-audit", "year-cell-audit", "cell-source-audit", "literal-source-audit", "schedule-source-audit", "calculation-source-audit", "material-cell-audit", "disagreement-audit", "answer-scope-audit", "answer-consistency-audit", "source-review-audit", "ranking-source-audit", "submission-format-trial", "validate", "test"])
+                                          "review-prepare", "review-score", "stage-review", "scope-review", "structure-check", "structure-source-recover", "image-ocr-prepare", "image-grid-audit", "year-cell-audit", "cell-source-audit", "literal-source-audit", "schedule-source-audit", "calculation-source-audit", "material-cell-audit", "disagreement-audit", "answer-scope-audit", "answer-consistency-audit", "source-review-audit", "ranking-source-audit", "submission-format-trial", "validate", "test"])
     args, extra = parser.parse_known_args(argv)
     os.chdir(ROOT)
     if args.action in {"offline", "test"} and extra:
         parser.error("offline/test 不接受额外参数")
     try:
+        if args.action == "scope-review":
+            from tableqa.scope_review import main as scope_review_main
+            return scope_review_main(ROOT, DATA, extra)
+        if args.action == "stage-review":
+            from tableqa.stage_review import main as stage_review_main
+            return stage_review_main(ROOT, DATA, extra)
         if args.action == "combine-rounds":
             from tableqa.combine_rounds import main as combine_main
             return combine_main(ROOT, DATA, extra)

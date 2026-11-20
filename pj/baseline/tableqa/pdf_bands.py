@@ -83,7 +83,7 @@ def text_segments(glyphs, band):
             for left, right, text in segments]
 
 
-def extract_bands(path):
+def extract_bands(path, *, minimum_numeric_rows=3, minimum_numeric_columns=3):
     if path.suffix.lower() != ".pdf":
         return None
     pages = []
@@ -113,7 +113,9 @@ def extract_bands(path):
                         continue
                     segments = [text_segments(glyphs, region) for y, glyphs in rows if region.y0 < y < region.y1]
                     useful = [row for row in segments if row]
-                    if sum(sum(any(c.isdecimal() for c in text) for _, _, text in row) >= 3 for row in useful) < 3:
+                    numeric_rows = sum(sum(any(c.isdecimal() for c in text) for _, _, text in row)
+                                       >= minimum_numeric_columns for row in useful)
+                    if numeric_rows < minimum_numeric_rows:
                         continue
                     if any("\ufffd" in text or any("\ue000" <= c <= "\uf8ff" for c in text)
                            for row in useful for _, _, text in row):

@@ -88,12 +88,12 @@ def verified_answers(root, data, questions, base, candidate_sha):
     return verified
 
 
-def collect_disagreements(root, data, submission):
+def collect_disagreements(root, data, submission, *, verify_sources=True):
     _, questions, base = load_round(root, data)
     digest = file_hash(submission)
     candidate = answers(submission, questions)
     archived = archived_answers(root, questions)
-    verified = verified_answers(root, data, questions, base, digest)
+    verified = verified_answers(root, data, questions, base, digest) if verify_sources else {}
     _, _, unresolved = retry_inputs(root, data)
     reserved = {id_key(q.id) for q in unresolved}
     observations = []

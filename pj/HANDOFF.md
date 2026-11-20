@@ -54,9 +54,21 @@ py -3.12 -m venv .venv
 
 需要重跑模型时，按 [`.env.example`](baseline/.env.example) 在新电脑本地新建 `.env`，填入该电脑使用的百炼密钥和兼容接口地址。先运行 `.\run.ps1 smoke` 检查三题调用。真实调用会产生用量。完整运行、裁剪、批量重跑和证据配置见 [baseline 操作说明](baseline/README.md) 与 [上游来源](baseline/UPSTREAM.md)。
 
+## 2026-11-20 阶段复核
+
+两轮试验均以 [81.70 分冻结版](baseline/runs/baseline_81_70/submission.xlsx)为底稿，每轮按源文件隔开 30 道开发题和 60 道保留题。
+
+| 试验 | 有原表证据的候选 | 实质答案差异 | 保留组可裁定 | 净纠正 |
+| --- | ---: | ---: | ---: | ---: |
+| 原表定位与复算 | 145 | 0 | 53 | 0 |
+| 取表范围 | 116 | 1 | 51 | 0 |
+
+取表范围试验将页码与表区定位放在读值之前，覆盖同页编号表、重复小计、多级表头及部分日程统计。第 111 题由程序重现了已有的三列修订。阶段门槛要求高风险保留组至少净纠正 6 道、覆盖至少 3 份源文件，常规保留组零退步。本轮未达到门槛，交接继续使用已回读校验的 908 题冻结版。
+
+Git 随本次更新提供代码、测试和汇总。原始试验的选题、逐题标签、响应和对照位于本机 `baseline/runs/offline/stage_81_70/` 和 `baseline/runs/offline/scope_stage_81_70/`。换机后可按 [离线复现步骤](baseline/README.md#8170-分阶段复核)重建选题与取证结果。两轮结果来自离线验证，取表范围试跑的百炼请求未返回答案。
+
 ## 接着做什么
 
-- 下一份待测是 [原表精修版](baseline/runs/candidate_81_70_source_refined/submission.xlsx)。只改第 111、122、709、879 题，其他 904 题与 81.70 分底稿完全一致。平台分数尚未登记。
 - 测分时保留提交文件名、SHA-256 和总分的对应关系。平台每天每账号可提交 5 次。确认提分后再建立新的冻结快照。
 - 原图复核入口在 `baseline/configs/`。盲复核材料位于 [`baseline/runs/offline/blind_review36_81_70/`](baseline/runs/offline/blind_review36_81_70/)，参考集在 [`baseline/review60/`](baseline/review60/)。源码、题单和模型响应的关键指纹见校验清单。
 - 课程最终交付包括排名与分数截图、`submission.xlsx`、最终代码以及两页方案报告。竞赛和课程交付的入口以 [天池赛题页](https://tianchi.aliyun.com/competition/entrance/532510/information) 和课程平台的要求为准。
